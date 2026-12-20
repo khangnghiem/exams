@@ -78,6 +78,52 @@
     "case_study_title": "Contoso"
   },
   {
+    "discussion_id": "view-1-2",
+    "exam": "dp-800",
+    "topic": 1,
+    "question_number": 2,
+    "question_id": "991542",
+    "question_text": "DRAG DROP\nYou have an Azure SQL database that contains a table named dbo.Orders.\nYou have an application that calls a stored procedure named dbo.usp_CreateOrder to insert rows into dbo.Orders.\nWhen an insert fails, the application receives inconsistent error details.\nYou need to implement error handling to ensure that any failures inside the procedure abort the transaction and return a consistent error to the caller.\nHow should you complete the stored procedure? To answer, drag the appropriate values to the correct targets. Each value may be used once, more than once, or not at all. You may need to drag the split bar between panes or scroll to view content.\nNOTE: Each correct selection is worth one point.",
+    "choices": [],
+    "correct_answers": [],
+    "voted_answers_tally": [],
+    "most_voted_answer": "Official ExamTopics answer key (see exhibit below)",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/dp-800/view/",
+    "question_type": "drag_drop",
+    "raw_html": "                     DRAG DROP<br/>\nYou have an Azure SQL database that contains a table named dbo.Orders.<br/>\nYou have an application that calls a stored procedure named dbo.usp_CreateOrder to insert rows into dbo.Orders.<br/>\nWhen an insert fails, the application receives inconsistent error details.<br/>\nYou need to implement error handling to ensure that any failures inside the procedure abort the transaction and return a consistent error to the caller.<br/>\nHow should you complete the stored procedure? To answer, drag the appropriate values to the correct targets. Each value may be used once, more than once, or not at all. You may need to drag the split bar between panes or scroll to view content.<br/>\nNOTE: Each correct selection is worth one point.<br/>\n<img src=\"https://img.examtopics.com/dp-800/image6.png\" title=\"image7\"/>",
+    "exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/dp-800/991542_0.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/dp-800/image6.png",
+        "local_path": "assets/exhibits/dp-800/991542_0.png",
+        "downloaded": true
+      }
+    ],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "answer_exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/dp-800/991542_ans_0.png",
+        "alt": "Official answer key exhibit",
+        "original_url": "https://img.examtopics.com/dp-800/image7.png",
+        "local_path": "assets/exhibits/dp-800/991542_ans_0.png",
+        "downloaded": true
+      }
+    ],
+    "_backfill_source": {
+      "confidence": "official_view_key",
+      "upvotes": 0,
+      "pattern": "exam_view_page_1"
+    },
+    "skill_area": 1,
+    "skill_area_label": "Design and develop database solutions"
+  },
+  {
     "discussion_id": "404374",
     "exam": "dp-800",
     "topic": 1,
@@ -333,6 +379,52 @@
     "skill_area_label": "Design and develop database solutions"
   },
   {
+    "discussion_id": "view-1-6",
+    "exam": "dp-800",
+    "topic": 1,
+    "question_number": 6,
+    "question_id": "991546",
+    "question_text": "DRAG DROP\nYou have an Azure SQL database that contains a table named dbo.Orders. dbo.Orders contains a column named CreateDate that stores order creation dates.\nYou need to create a stored procedure that filters Orders by CreateDate for a single calendar day. The solution must be SARGable.\nHow should you complete the Transact-SQL code? To answer, drag the appropriate values to the correct targets. Each value may be used once, more than once, or not at all. You may need to drag the split bar between panes or scroll to view content.\nNOTE: Each correct selection is worth one point.",
+    "choices": [],
+    "correct_answers": [],
+    "voted_answers_tally": [],
+    "most_voted_answer": "Official ExamTopics answer key (see exhibit below)",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/dp-800/view/",
+    "question_type": "drag_drop",
+    "raw_html": "                     DRAG DROP<br/>\nYou have an Azure SQL database that contains a table named dbo.Orders. dbo.Orders contains a column named CreateDate that stores order creation dates.<br/>\nYou need to create a stored procedure that filters Orders by CreateDate for a single calendar day. The solution must be SARGable.<br/>\n<br/>\nHow should you complete the Transact-SQL code? To answer, drag the appropriate values to the correct targets. Each value may be used once, more than once, or not at all. You may need to drag the split bar between panes or scroll to view content.<br/>\nNOTE: Each correct selection is worth one point.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/dp-800/image13.png\" title=\"image14\"/>",
+    "exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/dp-800/991546_0.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/dp-800/image13.png",
+        "local_path": "assets/exhibits/dp-800/991546_0.png",
+        "downloaded": true
+      }
+    ],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "answer_exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/dp-800/991546_ans_0.png",
+        "alt": "Official answer key exhibit",
+        "original_url": "https://img.examtopics.com/dp-800/image14.png",
+        "local_path": "assets/exhibits/dp-800/991546_ans_0.png",
+        "downloaded": true
+      }
+    ],
+    "_backfill_source": {
+      "confidence": "official_view_key",
+      "upvotes": 0,
+      "pattern": "exam_view_page_1"
+    },
+    "skill_area": 1,
+    "skill_area_label": "Design and develop database solutions"
+  },
+  {
     "discussion_id": "404378",
     "exam": "dp-800",
     "topic": 1,
@@ -405,6 +497,55 @@
         "downloaded": true
       }
     ],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 1,
+    "skill_area_label": "Design and develop database solutions"
+  },
+  {
+    "discussion_id": "view-1-8",
+    "exam": "dp-800",
+    "topic": 1,
+    "question_number": 8,
+    "question_id": "991548",
+    "question_text": "You have an Azure SQL database.\nYou deploy Data API builder (DAB) to Azure Container Apps by using the mcr.microsoft.com/azure-databases/data-api-builder:latest image.\nYou have the following Container Apps secrets:\nMSSQL_CONNECTION_STRING that maps to the SQL connection string\nDAB_CONFIG_BASE64 that maps to the DAB configuration\nYou need to initialize the DAB configuration to read the SQL connection string.\nWhich command should you run?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "dab init --database-type mssql --connection-string “secretref:DAB_CONFIG_BASE64” --host-mode Production --config dab-config.json",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "dab init --database-type mssql --connection-string “@env(‘MSSQL_CONNECTION_STRING’)” --host-mode Production --config dab-config.json",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "dab init --database-type mssql --connection-string “secretref:mssql-connection-string” --host-mode Production --config dab-config.json",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "dab init --database-type mssql --connection-string “@env(‘DAB_CONFIG_BASE64’)” --host-mode Production --config dab-config.json",
+        "correct": false,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "voted_answers_tally": [],
+    "most_voted_answer": "B",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/dp-800/view/",
+    "question_type": "single",
+    "raw_html": "                     You have an Azure SQL database.<br/>\nYou deploy Data API builder (DAB) to Azure Container Apps by using the mcr.microsoft.com/azure-databases/data-api-builder:latest image.<br/>\nYou have the following Container Apps secrets:<br/>\nMSSQL_CONNECTION_STRING that maps to the SQL connection string<br/>\nDAB_CONFIG_BASE64 that maps to the DAB configuration<br/>\nYou need to initialize the DAB configuration to read the SQL connection string.<br/>\nWhich command should you run?",
+    "exhibits": [],
     "drag_drop_items": [],
     "drag_drop_targets": [],
     "drag_drop_error": null,
@@ -500,6 +641,61 @@
     "url": "https://www.examtopics.com/discussions/microsoft/view/403592-exam-dp-800-topic-1-question-9-discussion/",
     "question_type": "single",
     "raw_html": "\r\n                  You have a SQL database in Microsoft Fabric that contains a nvarchar (max) column named MessageText. An ID is always contained within the first paragraph of MessageText.<br>\nYou need to write a Transact-SQL query that uses REGEXP_SUBSTR to extract the ID from MessageText.<br/>\nWhat should you include in the query?",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 1,
+    "skill_area_label": "Design and develop database solutions"
+  },
+  {
+    "discussion_id": "view-1-10",
+    "exam": "dp-800",
+    "topic": 1,
+    "question_number": 10,
+    "question_id": "991550",
+    "question_text": "You have an Azure SQL database that contains database-level Data Definition Language (DDL) triggers, including a trigger named ddl_Audit.\nYou need to prevent ddl_Audit from firing during the next deployment. The trigger object must remain in place.\nWhich Transact-SQL statement should you use?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "ALTER TRIGGER",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "ALTER DATABASE",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "ALTER SERVER AUDIT SPECIFICATION",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "DISABLE TRIGGER",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "E",
+        "text": "ALTER DATABASE AUDIT SPECIFICATION",
+        "correct": false,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "voted_answers_tally": [],
+    "most_voted_answer": "D",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/dp-800/view/",
+    "question_type": "single",
+    "raw_html": "                     You have an Azure SQL database that contains database-level Data Definition Language (DDL) triggers, including a trigger named ddl_Audit.<br/>\nYou need to prevent ddl_Audit from firing during the next deployment. The trigger object must remain in place.<br/>\nWhich Transact-SQL statement should you use?",
     "exhibits": [],
     "drag_drop_items": [],
     "drag_drop_targets": [],
@@ -684,6 +880,85 @@
       "pattern": "curated",
       "upvotes": 0
     },
+    "skill_area": 1,
+    "skill_area_label": "Design and develop database solutions"
+  },
+  {
+    "discussion_id": "403597",
+    "exam": "dp-800",
+    "topic": 1,
+    "question_number": 14,
+    "question_id": "403597",
+    "question_text": "You have an Azure SQL database that contains a table named Rooms. Rooms was created by using the following Transact-SQL statement.\nYou discover that some records in the Rooms table contain NULL values for the Owner field.\nYou need to ensure that all future records have a value for the Owner field.\nWhat should you add?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "a foreign key",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "a check constraint",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "a nonclustered index",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "a unique constraint",
+        "correct": false,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "voted_answers_tally": [
+      {
+        "voted_answers": "B",
+        "vote_count": 1,
+        "is_most_voted": true
+      }
+    ],
+    "most_voted_answer": "B",
+    "comments": [
+      {
+        "comment_id": "1814761",
+        "author": "5dcd3a8",
+        "date_title": "December 14, 2026 08:32 pm",
+        "text": "B: A CHECK constraint can be written to require Owner IS NOT NULL (e.g., ADD CONSTRAINT CHK_Rooms_Owner_NotNull CHECK (Owner IS NOT NULL)). That will prevent inserts/updates that leave Owner NULL, so this option satisfies the requirement. (Note: the preferred structural change is to alter the column to NOT NULL, but among the listed choices CHECK is the practical way to prevent NULLs.)",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent",
+          "Selected Answer: B"
+        ],
+        "selected_answer": "B",
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/403597-exam-dp-800-topic-1-question-14-discussion/",
+    "question_type": "single",
+    "raw_html": "\r\n                  You have an Azure SQL database that contains a table named Rooms. Rooms was created by using the following Transact-SQL statement.<br>\n<br/>\n<img src=\"https://img.examtopics.com/dp-800/image18.png\" title=\"image19\"/><br/>\nYou discover that some records in the Rooms table contain NULL values for the Owner field.<br/>\n<br/>\nYou need to ensure that all future records have a value for the Owner field.<br/>\nWhat should you add?",
+    "exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/dp-800/403597_0.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/dp-800/image18.png",
+        "local_path": "assets/exhibits/dp-800/403597_0.png",
+        "downloaded": true
+      }
+    ],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
     "skill_area": 1,
     "skill_area_label": "Design and develop database solutions"
   },
@@ -2339,6 +2614,76 @@
     "skill_area_label": "Secure, optimize, and deploy database solutions"
   },
   {
+    "discussion_id": "403622",
+    "exam": "dp-800",
+    "topic": 2,
+    "question_number": 24,
+    "question_id": "403622",
+    "question_text": "You have a GitHub Actions workflow that builds and deploys an Azure SQL database. The schema is stored in a GitHub repository as an SDK-style SQL database project.\nFollowing a code review, you discover that you need to generate a report that shows whether the production schema has diverged from the model in source control.\nWhich action should you add to the pipeline?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "SqlPackage.exe /Action:DriftReport",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "SqlPackage.exe /Action:DeployReport",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "SqlPackage.exe /Action:Extract",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "SqlPackage.exe /Action:Script",
+        "correct": false,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "voted_answers_tally": [
+      {
+        "voted_answers": "B",
+        "vote_count": 1,
+        "is_most_voted": true
+      }
+    ],
+    "most_voted_answer": "B",
+    "comments": [
+      {
+        "comment_id": "1814976",
+        "author": "5dcd3a8",
+        "date_title": "December 15, 2026 09:08 pm",
+        "text": "https://learn.microsoft.com/en-us/sql/tools/sqlpackage/sqlpackage-deploy-drift-report?view=sql-server-ver17\nThe SqlPackage DeployReport action creates an XML report of the changes that would be made by a publish action. The SqlPackage DriftReport action creates an XML report of the changes that have been made to the registered database since it was last registered.",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent",
+          "Selected Answer: B"
+        ],
+        "selected_answer": "B",
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/403622-exam-dp-800-topic-2-question-24-discussion/",
+    "question_type": "single",
+    "raw_html": "\r\n                  You have a GitHub Actions workflow that builds and deploys an Azure SQL database. The schema is stored in a GitHub repository as an SDK-style SQL database project.<br>\nFollowing a code review, you discover that you need to generate a report that shows whether the production schema has diverged from the model in source control.<br/>\nWhich action should you add to the pipeline?",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 2,
+    "skill_area_label": "Secure, optimize, and deploy database solutions"
+  },
+  {
     "discussion_id": "403628",
     "exam": "dp-800",
     "topic": 2,
@@ -3686,5 +4031,100 @@
     "skill_area_label": "Implement AI capabilities in database solutions",
     "case_study_id": "dp-800-fabrikam",
     "case_study_title": "Fabrikam"
+  },
+  {
+    "discussion_id": "419668",
+    "exam": "dp-800",
+    "topic": 3,
+    "question_number": 25,
+    "question_id": "419668",
+    "question_text": "You have an Azure SQL database that contains a table named Tickets_Embeddings. Tickets_Embeddings contains a VECTOR(1536) column.\nEmbeddings are generated by using text-embedding-ada-002 and the /openai/v1/embeddings endpoint.\nAfter a review of the current environment, the following changes are requested:\n•\tThe AI architect has recommended switching to text-embedding-3-small.\n•\tThe security team requires authentication by using Microsoft Entra managed identities only. Storing API keys in an application is prohibited.\nWhich two actions should you include in the solution? Each correct answer presents a complete solution.\nNOTE: Each correct selection is worth one point.",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "Alter the database tables.",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "Regenerate all the embeddings.",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "Change the endpoint.",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "Change the primary keys for the tickets.",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "E",
+        "text": "Add a firewall rule.",
+        "correct": false,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "voted_answers_tally": [
+      {
+        "voted_answers": "BC",
+        "vote_count": 1,
+        "is_most_voted": true
+      },
+      {
+        "voted_answers": "AB",
+        "vote_count": 1,
+        "is_most_voted": false
+      }
+    ],
+    "most_voted_answer": "BC",
+    "comments": [
+      {
+        "comment_id": "1814874",
+        "author": "09c5f35",
+        "date_title": "December 15, 2026 11:29 am",
+        "text": "B is not in dispute: embeddings from two different models live in different vector spaces, so every existing row must be regenerated with text-embedding-3-small.\nFor the second answer, A does not hold. Altering the table would only be needed if the vector size changed. The column is VECTOR(1536) and text-embedding-3-small returns 1536 dimensions by default, same as ada-002. The new embeddings fit the existing column, so there is nothing to alter. The question gives the column size precisely so you can rule this out.\nC is loosely worded, but it covers a real change: the call to Azure OpenAI has to be reconfigured to use the new model and to authenticate with a managed identity instead of an API key. Between an option that requires no change at all (A) and one that describes a necessary change imprecisely (C), C is the better fit.",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent",
+          "Selected Answer: BC"
+        ],
+        "selected_answer": "BC",
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "1811535",
+        "author": "dabhelia",
+        "date_title": "November 24, 2026 05:51 pm",
+        "text": "Don't select C. Change the endpoint simply because the model changes.\nThe question states the existing endpoint is:\n/openai/v1/embeddings\nThe embedding operation is still an embeddings operation.\nAnd the managed identity requirement concerns authentication, not changing the embedding endpoint.",
+        "upvotes": 1,
+        "badges": [
+          "Selected Answer: AB"
+        ],
+        "selected_answer": "AB",
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/419668-exam-dp-800-topic-3-question-25-discussion/",
+    "question_type": "multiple",
+    "raw_html": "\r\n                  You have an Azure SQL database that contains a table named Tickets_Embeddings. Tickets_Embeddings contains a VECTOR(1536) column.<br>\n<br/>\nEmbeddings are generated by using text-embedding-ada-002 and the /openai/v1/embeddings endpoint.<br/>\n<br/>\nAfter a review of the current environment, the following changes are requested:<br/>\n<br/>\n•\tThe AI architect has recommended switching to text-embedding-3-small.<br/>\n•\tThe security team requires authentication by using Microsoft Entra managed identities only. Storing API keys in an application is prohibited.<br/>\n<br/>\nWhich two actions should you include in the solution? Each correct answer presents a complete solution.<br/>\n<br/>\nNOTE: Each correct selection is worth one point.",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 3,
+    "skill_area_label": "Implement AI capabilities in database solutions"
   }
 ]

@@ -1,6 +1,6 @@
 # GH-900 GitHub Foundations Study Guide
 
-_19 questions generated from ExamTopics discussions._
+_26 questions generated from ExamTopics discussions._
 
 **Official Exam & Registration:** [Register for GH-900 on Microsoft Learn](https://learn.microsoft.com/en-us/credentials/certifications/github-foundations/?practice-assessment-type=certification)
 
@@ -10,7 +10,14 @@ _19 questions generated from ExamTopics discussions._
 - [Q1.2](#q1-2)
 - [Q1.3](#q1-3)
 - [Q1.4](#q1-4)
+- [Q1.5](#q1-5)
+- [Q1.6](#q1-6)
+- [Q1.7](#q1-7)
+- [Q1.8](#q1-8)
+- [Q1.9](#q1-9)
+- [Q1.10](#q1-10)
 - [Q1.11](#q1-11)
+- [Q1.14](#q1-14)
 - [Q1.15](#q1-15)
 - [Q1.20](#q1-20)
 - [Q1.22](#q1-22)
@@ -114,6 +121,84 @@ If there are multiple README files, which of the following locations will be dis
   README files in subfolders like docs, src, or .github are not displayed by default on the main repository page; they are only shown when navigating to that folder.
 - **Vikram1710** (1 upvotes [Selected Answer: B]): It should be Root
 
+<a id="q1-5"></a>
+## Q1.5 (ID 962932)
+
+Why is branching a core concept in Git?
+
+⭕ **A.** Branching helps in automatically merging changes from different branches into the main branch.
+⭕ **B.** Branching creates physical copies of the project on disk, ensuring data redundancy and backup.
+✅ **C.** Branching creates an isolated environment to try new ideas and make changes without affecting other branches.
+⭕ **D.** Branching is necessary for organizing files and folders within a Git repository.
+
+**Correct answer:** C
+**Most voted:** C
+
+<a id="q1-6"></a>
+## Q1.6 (ID 962933)
+
+What is the difference between Git and GitHub?
+
+✅ **A.** Git is a command-line tool for tracking file changes, while GitHub is a platform for collaborating on Git repositories.
+⭕ **B.** Git and GitHub are different names for the same tool that is used for version control and collaboration.
+⭕ **C.** Git is a cloud-based hosting service, while GitHub is a distributed version control system.
+⭕ **D.** Git is a centralized version control system, while GitHub is a cloud-based collaboration platform
+
+**Correct answer:** A
+**Most voted:** A
+
+<a id="q1-7"></a>
+## Q1.7 (ID 962934)
+
+What type of operations has Git been optimized for?
+
+✅ **A.** local file manipulation and offline work
+⭕ **B.** remote collaboration and real-time editing
+⭕ **C.** cloud-based operations and synchronization
+⭕ **D.** web development and browser-based coding
+
+**Correct answer:** A
+**Most voted:** A
+
+<a id="q1-8"></a>
+## Q1.8 (ID 962935)
+
+Which version control system is GitHub built on top of?
+
+⭕ **A.** Subversion
+⭕ **B.** Mercurial
+✅ **C.** Git
+⭕ **D.** Perforce
+
+**Correct answer:** C
+**Most voted:** C
+
+<a id="q1-9"></a>
+## Q1.9 (ID 962936)
+
+What command should you type to create and switch over to a new branch?
+
+⭕ **A.** git checkout -n newBranchName
+✅ **B.** git checkout -b newBranchName
+⭕ **C.** git checkout newBranchName
+⭕ **D.** git branch newBranchName
+
+**Correct answer:** B
+**Most voted:** B
+
+<a id="q1-10"></a>
+## Q1.10 (ID 962937)
+
+The difference between GitHub Enterprise Server (GHES) and GitHub Enterprise Cloud is that GHES:
+
+⭕ **A.** includes authentication with SAML single sign-on and access provisioning with SAML or SCIM.
+⭕ **B.** can be deployed on both Windows and Linux.
+⭕ **C.** cannot enable rate limiting.
+✅ **D.** is a self-hosted solution that allows organizations to have full control over their infrastructure.
+
+**Correct answer:** D
+**Most voted:** D
+
 <a id="q1-11"></a>
 ## Q1.11 (ID 313422)
 
@@ -129,6 +214,22 @@ How can a user resume an existing Codespace that is bound to a repository? (Choo
 
 ### Top explanations
 - **J** (1 upvotes [Most Recent, Selected Answer: CD]): https://docs.github.com/en/codespaces/developing-in-a-codespace/opening-an-existing-codespace
+
+<a id="q1-14"></a>
+## Q1.14 (ID 313374)
+
+Which of the following is always true about the feature preview phases Alpha and Beta?
+
+✅ **A.** Alpha features are not available to the public.
+⭕ **B.** Beta features provide technical support.
+⭕ **C.** Alpha and Beta features offer Service Level Agreements (SLAs).
+⭕ **D.** Alpha features are documented.
+
+**Correct answer:** A
+**Most voted:** A
+
+### Top explanations
+- **amitkgupta** (1 upvotes [Most Recent, Selected Answer: A]): GitHub's release phases work like this: Usually limited or private, not the public where as Beta - Wider release, public or private
 
 <a id="q1-15"></a>
 ## Q1.15 (ID 313376)

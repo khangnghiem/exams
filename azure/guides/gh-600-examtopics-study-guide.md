@@ -1,6 +1,6 @@
 # GH-600 Developing in Agentic AI Systems Study Guide
 
-_61 questions generated from ExamTopics discussions._
+_65 questions generated from ExamTopics discussions._
 
 **Official Exam & Registration:** [Register for GH-600 on Microsoft Learn](https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-developer/?practice-assessment-type=certification)
 
@@ -14,6 +14,9 @@ _61 questions generated from ExamTopics discussions._
 - [Q2.6](#q2-6)
 - [Q2.7](#q2-7)
 - [Q2.8](#q2-8)
+- [Q2.9](#q2-9)
+- [Q2.10](#q2-10)
+- [Q2.14](#q2-14)
 - [Q3.1](#q3-1)
 - [Q3.2](#q3-2)
 - [Q3.3](#q3-3)
@@ -31,6 +34,7 @@ _61 questions generated from ExamTopics discussions._
 - [Q3.15](#q3-15)
 - [Q3.16](#q3-16)
 - [Q3.19](#q3-19)
+- [Q3.20](#q3-20)
 - [Q4.1](#q4-1)
 - [Q4.2](#q4-2)
 - [Q4.3](#q4-3)
@@ -350,6 +354,66 @@ How should you resolve the issue?
   - Acceptance criteria
   - Relevant files or components
   The issue: "Fix the login bug." is too vague.
+
+<a id="q2-9"></a>
+## Q2.9 (ID 1022616)
+
+DRAG DROP
+You have a GitHub repository that has a GitHub Actions workflow. The workflow runs an AI agent that deploys a containerized service.
+You need to update the workflow so that only one production deployment can run at a time, and any currently running production deployments are cancelled when a new run starts.
+How should you complete the workflow? To answer, drag the appropriate values to the correct targets. Each value may be used once, more than once, or not at all. You may need to drag the split bar between panes or scroll to view content.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/gh-600/1022616_0.png)
+
+_DRAG DROP — the original ExamTopics question expects you to drag and drop items; the correct targets are not published._
+
+**Most voted:** Official ExamTopics answer key (see exhibit below)
+
+**Answer exhibits**
+- Answer Exhibit 1: ![Official answer key exhibit](../assets/exhibits/gh-600/1022616_ans_0.png)
+
+<a id="q2-10"></a>
+## Q2.10 (ID 1022617)
+
+DRAG DROP
+You have a GitHub repository that uses GitHub Actions to run an autonomous coding agent workflow.
+Your team requires that session logs be captured as workflow artifacts so that agent runs can be audited and traced back to a specific execution and code state.
+How should you complete the workflow? To answer, drag the appropriate values to the correct targets. Each value may be used once, more than once, or not at all. You may need to drag the split bar between panes or scroll to view content.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/gh-600/1022617_0.png)
+
+_DRAG DROP — the original ExamTopics question expects you to drag and drop items; the correct targets are not published._
+
+**Most voted:** Official ExamTopics answer key (see exhibit below)
+
+**Answer exhibits**
+- Answer Exhibit 1: ![Official answer key exhibit](../assets/exhibits/gh-600/1022617_ans_0.png)
+
+<a id="q2-14"></a>
+## Q2.14 (ID 433959)
+
+You have a GitHub repository that uses the GitHub Copilot coding agent. The repository uses strict branch protections on the main branch.
+You maintain a long-lived branch named release/1.4 that has different dependencies and CI checks.
+You need the agent to create a hotfix that is implemented and validated against the release/1.4 branch. The solution must prevent the agent from basing its work on main.
+What should you do?
+
+⭕ **A.** Require human reviews on changes to main.
+⭕ **B.** Add concurrency: release/1.4 to .github/workflows/copilot-setup-steps.yml.
+⭕ **C.** In .github/copilot-instructions.md, instruct the agent to always check out release/1.4 instead of main when creating hotfixes.
+✅ **D.** Select the repository and the release/1.4 branch in the Copilot agents UI before you run the agent task.
+
+**Correct answer:** D
+**Most voted:** D
+
+### Top explanations
+- **simonverma** (1 upvotes [Most Recent, Selected Answer: D]): Explanation
+  Selecting release/1.4 ensures GitHub Copilot uses that branch as the base for the hotfix.
+  The agent works with the dependencies and CI configuration associated with release/1.4.
+  The resulting pull request targets release/1.4 instead of main.
 
 <a id="q3-1"></a>
 ## Q3.1 (ID 421449)
@@ -988,6 +1052,31 @@ What should you configure in the YAML frontmatter for the agent?
 ### Top explanations
 - **EnricoN** (1 upvotes [Most Recent, Selected Answer: D]): The official VS Code custom agent reference defines agents as an “Array of strings” specifying “Custom agents available as subagents.”
   By contrast, handoffs defines suggested transitions to another agent after a response—not the list of invokable subagents.
+
+<a id="q3-20"></a>
+## Q3.20 (ID 433883)
+
+You have a custom agent profile file named test-agent.agent.md that contains the following YAML frontmatter.
+In the same repository, you have a JSON configuration file named mcp.json that contains the following content.
+You need to ensure that the GitHub Model Context Protocol (MCP) server is available to test the agent. The solution must allow only the copilot toolset.
+What should you do?
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/gh-600/433883_0.png)
+- Exhibit 2: ![Exhibit 2](../assets/exhibits/gh-600/433883_1.png)
+
+✅ **A.** In test-agent.agent.md, replace line 04 with the following. tools: ['tool-a', 'tool-b', 'github/copilot']
+⭕ **B.** In test-agent.agent.md, replace line 04 with the following. tools: ['copilot/*']
+⭕ **C.** In test-agent.agent.md, replace line 04 with the following. tools: ['tool-a', 'tool-b', 'github/*']
+⭕ **D.** In mcp.json, replace "servers": with mcp-servers:.
+
+**Correct answer:** A
+**Most voted:** A
+
+### Top explanations
+- **cayenne06** (1 upvotes [Most Recent, Selected Answer: A]): I believe A is the intended answer, as it preserves the existing tools while targeting github/copilot.
+  However, according to the official GitHub documentation, MCP toolsets are configured through the server URL (e.g., /mcp/x/copilot). The github/copilot syntax is not explicitly documented as a way to enable an entire toolset in an agent's YAML configuration.
+  Therefore, A seems the most plausible choice, but the question is technically ambiguous.
 
 <a id="q4-1"></a>
 ## Q4.1 (ID 421465)

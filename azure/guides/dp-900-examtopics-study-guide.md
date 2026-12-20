@@ -1,6 +1,6 @@
 # DP-900 Microsoft Azure Data Fundamentals Study Guide
 
-_288 questions generated from ExamTopics discussions._
+_289 questions generated from ExamTopics discussions._
 
 **Official Exam & Registration:** [Register for DP-900 on Microsoft Learn](https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/?practice-assessment-type=certification)
 
@@ -171,6 +171,7 @@ _288 questions generated from ExamTopics discussions._
 - [Q1.169](#q1-169)
 - [Q1.170](#q1-170)
 - [Q1.171](#q1-171)
+- [Q1.172](#q1-172)
 - [Q1.173](#q1-173)
 - [Q1.174](#q1-174)
 - [Q1.175](#q1-175)
@@ -4272,6 +4273,26 @@ _HOTSPOT — the original ExamTopics question expects you to mark areas on the e
 - **SnakePlissken** (15 upvotes [Highly Voted]): Can people please stop giving wrong answers without any explanation or reference!
   At least show us why you think which answer is correct. I don't mind a wrong answer, as long as I can check how you came to that conclusion.
 - **AshnKiks** (7 upvotes [Highly Voted]): How is it B? batches can run multiple times a day so it cant be at most once a day
+
+<a id="q1-172"></a>
+## Q1.172 (ID 33192)
+
+HOTSPOT
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+[sampleXML/xmlfile-183_1.png]
+
+_HOTSPOT — the original ExamTopics question expects you to mark areas on the exhibit above; the correct hotspot coordinates are not published._
+
+**Most voted:** Yes, Yes, No
+
+### Top explanations
+- **jyotisc** (48 upvotes [Highly Voted]): Its yes Yes No
+- **KAYSERSOZE** (24 upvotes [Highly Voted]): Option C says it sends the "readingS" once a day, which makes me think it has multiple readings and wait to send them all once a day.  So with given information I'm more inclined to Yes, Yes, No.
+- **angelsrp** (20 upvotes [Highly Voted]): Stream data is near real time, 1 day frequency is not near real time.
+- **GraceCyborg** (6 upvotes): yes, yes, no.
+- **BrettusMaximus** (5 upvotes): Yes,Yes,Yes. An electric meter is an IOT device, with an interval of 1 day. It is real time data from the device and can flow from an IOT Hub to Azure in real time as a stream
 
 <a id="q1-173"></a>
 ## Q1.173 (ID 64616)

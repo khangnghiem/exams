@@ -1,6 +1,6 @@
 # GH-500 GitHub Advanced Security Study Guide
 
-_25 questions generated from ExamTopics discussions._
+_33 questions generated from ExamTopics discussions._
 
 **Official Exam & Registration:** [Register for GH-500 on Microsoft Learn](https://learn.microsoft.com/en-us/credentials/certifications/github-advanced-security/?practice-assessment-type=certification)
 
@@ -8,6 +8,14 @@ _25 questions generated from ExamTopics discussions._
 
 - [Q1.1](#q1-1)
 - [Q1.2](#q1-2)
+- [Q1.3](#q1-3)
+- [Q1.4](#q1-4)
+- [Q1.5](#q1-5)
+- [Q1.6](#q1-6)
+- [Q1.7](#q1-7)
+- [Q1.8](#q1-8)
+- [Q1.9](#q1-9)
+- [Q1.10](#q1-10)
 - [Q2.1](#q2-1)
 - [Q2.7](#q2-7)
 - [Q2.8](#q2-8)
@@ -64,6 +72,111 @@ What happens when you enable secret scanning on a private repository?
 ### Top explanations
 - **tdkc** (3 upvotes [Most Recent, Selected Answer: D]): A is Incorrect. Enabling secret scanning does not automatically enable Dependabot alerts (a separate feature for vulnerable dependencies). When you enable secret scanning on a private repository (which requires GitHub Advanced Security), several actions occur, one of them is an Immediate Historical Scan: GitHub immediately initiates a scan of the entire Git history across all branches in the repository for known secret patterns.
   Answer should be D. GitHub performs a read-only analysis on the repository.
+
+<a id="q1-3"></a>
+## Q1.3 (ID 959136)
+
+Which of the following statements best describes secret scanning push protection?
+
+⭕ **A.** Buttons for sensitive actions in the GitHub UI are disabled.
+✅ **B.** Commits that contain secrets are blocked before code is added to the repository.
+⭕ **C.** Users need to reply to a 2FA challenge before any push events.
+⭕ **D.** Secret scanning alerts must be closed before a branch can be merged into the repository.
+
+**Correct answer:** B
+**Most voted:** B
+
+<a id="q1-4"></a>
+## Q1.4 (ID 959137)
+
+What is a security policy?
+
+⭕ **A.** a security alert issued to a community in response to a vulnerability
+✅ **B.** a file in a GitHub repository that provides instructions to users about how to report a security vulnerability
+⭕ **C.** an alert about dependencies that are known to contain security vulnerabilities
+⭕ **D.** an automatic detection of security vulnerabilities and coding errors in new or modified code
+
+**Correct answer:** B
+**Most voted:** B
+
+<a id="q1-5"></a>
+## Q1.5 (ID 959138)
+
+Which of the following information can be found in a repository’s Security tab?
+
+✅ **A.** number of alerts per GHAS feature
+⭕ **B.** GHAS settings
+⭕ **C.** access management
+⭕ **D.** two-factor authentication (2FA) options
+
+**Correct answer:** A
+**Most voted:** A
+
+<a id="q1-6"></a>
+## Q1.6 (ID 959139)
+
+Which of the following benefits do code scanning, secret scanning, and dependency review provide?
+
+⭕ **A.** Automatically raise pull requests, which reduces your exposure to older versions of dependencies.
+⭕ **B.** View alerts about dependencies that are known to contain security vulnerabilities.
+✅ **C.** Search for potential security vulnerabilities, detect secrets, and show the full impact of changes to dependencies.
+⭕ **D.** Confidentially report security vulnerabilities and privately discuss and fix security vulnerabilities in your repository’s code.
+
+**Correct answer:** C
+**Most voted:** C
+
+<a id="q1-7"></a>
+## Q1.7 (ID 959140)
+
+Which alerts do you see in the repository’s Security tab? Each answer presents part of the solution. (Choose three.)
+
+✅ **A.** secret scanning alerts
+✅ **B.** Dependabot alerts
+✅ **C.** code scanning alerts
+⭕ **D.** security status alerts
+⭕ **E.** repository permissions
+
+**Correct answer:** A, B, C
+**Most voted:** ABC
+
+<a id="q1-8"></a>
+## Q1.8 (ID 959141)
+
+A dependency has a known vulnerability. What does the warning message include?
+
+⭕ **A.** an easily understandable visualization of dependency change
+✅ **B.** a brief description of the vulnerability
+⭕ **C.** how many projects use these components
+⭕ **D.** the security impact of these changes
+
+**Correct answer:** B
+**Most voted:** B
+
+<a id="q1-9"></a>
+## Q1.9 (ID 969758)
+
+Which features require GitHub Advanced Security to be enabled for internal and private repositories in an organization? Each correct answer presents part of the solution. (Choose two.)
+
+⭕ **A.** security policy
+✅ **B.** secret scanning
+⭕ **C.** packages
+✅ **D.** dependency review
+
+**Correct answer:** B, D
+**Most voted:** BD
+
+<a id="q1-10"></a>
+## Q1.10 (ID 969759)
+
+Which of the following is the best way to dispose of a compromised secret?
+
+⭕ **A.** Create a new secret.
+✅ **B.** Revoke the secret.
+⭕ **C.** Update any services that use the secret.
+⭕ **D.** Remove the secret from the code base.
+
+**Correct answer:** B
+**Most voted:** B
 
 <a id="q2-1"></a>
 ## Q2.1 (ID 315491)

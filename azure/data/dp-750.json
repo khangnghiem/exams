@@ -1626,6 +1626,146 @@
     "skill_area_label": "Secure and govern Unity Catalog objects"
   },
   {
+    "discussion_id": "417051",
+    "exam": "dp-750",
+    "topic": 2,
+    "question_number": 8,
+    "question_id": "417051",
+    "question_text": "You have an Azure Databricks workspace that is enabled for Unity Catalog and contains two catalogs named Catalog1 and Catalog2.\nAn external application uses a service principal named SP1 to connect to a SQL warehouse.\nYou need to ensure that SP1 can query the data in Catalog1 and Catalog2. The solution must follow the principle of least privilege.\nWhich permissions should you grant to SP1 for the catalogs?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "USE SCHEMA and SELECT",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "USE CATALOG and SELECT",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "USE CATALOG, USE SCHEMA, and SELECT",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "USE CATALOG and USE SCHEMA",
+        "correct": false,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "voted_answers_tally": [
+      {
+        "voted_answers": "C",
+        "vote_count": 1,
+        "is_most_voted": true
+      }
+    ],
+    "most_voted_answer": "C",
+    "comments": [
+      {
+        "comment_id": "1812353",
+        "author": "Ruben7536",
+        "date_title": "November 29, 2026 07:50 pm",
+        "text": "To query a table in Unity Catalog, SP1 needs three privileges at once:\nUSE CATALOG on the catalog\nUSE SCHEMA on the schema\nSELECT on the table",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent",
+          "Selected Answer: C"
+        ],
+        "selected_answer": "C",
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/417051-exam-dp-750-topic-2-question-8-discussion/",
+    "question_type": "single",
+    "raw_html": "\r\n                  You have an Azure Databricks workspace that is enabled for Unity Catalog and contains two catalogs named Catalog1 and Catalog2.<br>\nAn external application uses a service principal named SP1 to connect to a SQL warehouse.<br/>\nYou need to ensure that SP1 can query the data in Catalog1 and Catalog2. The solution must follow the principle of least privilege.<br/>\nWhich permissions should you grant to SP1 for the catalogs?",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 2,
+    "skill_area_label": "Secure and govern Unity Catalog objects"
+  },
+  {
+    "discussion_id": "417052",
+    "exam": "dp-750",
+    "topic": 2,
+    "question_number": 9,
+    "question_id": "417052",
+    "question_text": "You have an Azure Databricks workspace that is enabled for Unity Catalog and contains a catalog named Catalog1. Catalog1 contains a table named Transactions. Transactions contains the following columns:\ntransaction_id\ncustomer_name\nemail_address\ncredit_card_number\ntransaction_amount\nYou need to ensure that business analysts can query all the rows in the Transactions table. The solution must meet the following requirements:\nPrevent the analysts from seeing the full values in the email_address and credit_card_number columns.\nEnsure that the analysts can see only the values after the @ character in each email address.\nEnsure that the analysts can see only the last four digits of each credit card number.\nEnable the analysts to query the table without errors.\nFollow the principle of least privilege.\nWhat should you do?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "Grant the analysts the SELECT permission for the Transactions table and apply column-level encryption.",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "Grant the analysts the SELECT permission for columns that do NOT contain sensitive data.",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "Grant the analysts the SELECT permission for the Transactions table and implement row-level filters.",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "Grant the analysts the SELECT permission for the Transactions table and apply column masks to email_address and credit_card_number.",
+        "correct": true,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "voted_answers_tally": [
+      {
+        "voted_answers": "D",
+        "vote_count": 1,
+        "is_most_voted": true
+      }
+    ],
+    "most_voted_answer": "D",
+    "comments": [
+      {
+        "comment_id": "1812355",
+        "author": "Ruben7536",
+        "date_title": "November 29, 2026 07:52 pm",
+        "text": "A column mask is a SQL function that Unity Catalog applies to a column when it's queried. Analysts query the table normally and get the masked values, with no errors.",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent",
+          "Selected Answer: D"
+        ],
+        "selected_answer": "D",
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/417052-exam-dp-750-topic-2-question-9-discussion/",
+    "question_type": "single",
+    "raw_html": "\r\n                  You have an Azure Databricks workspace that is enabled for Unity Catalog and contains a catalog named Catalog1. Catalog1 contains a table named Transactions. Transactions contains the following columns:<br>\ntransaction_id<br/>\ncustomer_name<br/>\nemail_address<br/>\ncredit_card_number<br/>\ntransaction_amount<br/>\nYou need to ensure that business analysts can query all the rows in the Transactions table. The solution must meet the following requirements:<br/>\nPrevent the analysts from seeing the full values in the email_address and credit_card_number columns.<br/>\nEnsure that the analysts can see only the values after the @ character in each email address.<br/>\nEnsure that the analysts can see only the last four digits of each credit card number.<br/>\nEnable the analysts to query the table without errors.<br/>\nFollow the principle of least privilege.<br/>\nWhat should you do?",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 2,
+    "skill_area_label": "Secure and govern Unity Catalog objects"
+  },
+  {
     "discussion_id": "417053",
     "exam": "dp-750",
     "topic": 2,
@@ -1837,6 +1977,180 @@
     "url": "https://www.examtopics.com/discussions/microsoft/view/417055-exam-dp-750-topic-2-question-12-discussion/",
     "question_type": "single",
     "raw_html": "\r\n                  Note: This section contains one or more sets of questions with the same scenario and problem. Each question presents a unique solution to the problem. You must determine whether the solution meets the stated goals. More than one solution in the set might solve the problem. It is also possible that none of the solutions in the set solve the problem.<br>\nAfter you answer a question in this section, you will NOT be able to return. As a result, these questions do not appear on the Review Screen.<br/>\nYou have an Azure Databricks workspace named Workspace1 that contains a lakehouse and is enabled for Unity Catalog.<br/>\nYou have a connection to a Microsoft SQL Server database named DB1.<br/>\nYou need to expose the schemas and tables of DB1 to meet the following requirements:<br/>\nThe schemas and tables can be queried in Databricks.<br/>\nThe schemas and tables appear alongside other Unity Catalog objects.<br/>\nThe data is NOT copied into Databricks-managed storage.<br/>\nSolution: You create a Lakeflow Connect pipeline and connect it to DB1.<br/>\nDoes this meet the goal?",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 2,
+    "skill_area_label": "Secure and govern Unity Catalog objects"
+  },
+  {
+    "discussion_id": "417056",
+    "exam": "dp-750",
+    "topic": 2,
+    "question_number": 13,
+    "question_id": "417056",
+    "question_text": "Note: This section contains one or more sets of questions with the same scenario and problem. Each question presents a unique solution to the problem. You must determine whether the solution meets the stated goals. More than one solution in the set might solve the problem. It is also possible that none of the solutions in the set solve the problem.\nAfter you answer a question in this section, you will NOT be able to return. As a result, these questions do not appear on the Review Screen.\nYou have an Azure Databricks workspace named Workspace1 that contains a lakehouse and is enabled for Unity Catalog.\nYou have a connection to a Microsoft SQL Server database named DB1.\nYou need to expose the schemas and tables of DB1 to meet the following requirements:\nThe schemas and tables can be queried in Databricks.\nThe schemas and tables appear alongside other Unity Catalog objects.\nThe data is NOT copied into Databricks-managed storage.\nSolution: You create a Databricks access connector.\nDoes this meet the goal?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "Yes",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "No",
+        "correct": true,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "voted_answers_tally": [
+      {
+        "voted_answers": "B",
+        "vote_count": 1,
+        "is_most_voted": true
+      }
+    ],
+    "most_voted_answer": "B",
+    "comments": [
+      {
+        "comment_id": "1812356",
+        "author": "Ruben7536",
+        "date_title": "November 29, 2026 07:56 pm",
+        "text": "A Databricks access connector is a managed identity for accessing Azure Storage, for example as the credential behind an external location. It can't connect to a SQL Server database or make its schemas and tables appear in Unity Catalog.",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent",
+          "Selected Answer: B"
+        ],
+        "selected_answer": "B",
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/417056-exam-dp-750-topic-2-question-13-discussion/",
+    "question_type": "single",
+    "raw_html": "\r\n                  Note: This section contains one or more sets of questions with the same scenario and problem. Each question presents a unique solution to the problem. You must determine whether the solution meets the stated goals. More than one solution in the set might solve the problem. It is also possible that none of the solutions in the set solve the problem.<br>\nAfter you answer a question in this section, you will NOT be able to return. As a result, these questions do not appear on the Review Screen.<br/>\nYou have an Azure Databricks workspace named Workspace1 that contains a lakehouse and is enabled for Unity Catalog.<br/>\nYou have a connection to a Microsoft SQL Server database named DB1.<br/>\nYou need to expose the schemas and tables of DB1 to meet the following requirements:<br/>\nThe schemas and tables can be queried in Databricks.<br/>\nThe schemas and tables appear alongside other Unity Catalog objects.<br/>\nThe data is NOT copied into Databricks-managed storage.<br/>\nSolution: You create a Databricks access connector.<br/>\nDoes this meet the goal?",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 2,
+    "skill_area_label": "Secure and govern Unity Catalog objects"
+  },
+  {
+    "discussion_id": "417057",
+    "exam": "dp-750",
+    "topic": 2,
+    "question_number": 14,
+    "question_id": "417057",
+    "question_text": "Note: This section contains one or more sets of questions with the same scenario and problem. Each question presents a unique solution to the problem. You must determine whether the solution meets the stated goals. More than one solution in the set might solve the problem. It is also possible that none of the solutions in the set solve the problem.\nAfter you answer a question in this section, you will NOT be able to return. As a result, these questions do not appear on the Review Screen.\nYou have an Azure Databricks workspace named Workspace1 that contains a lakehouse and is enabled for Unity Catalog.\nYou have a connection to a Microsoft SQL Server database named DB1.\nYou need to expose the schemas and tables of DB1 to meet the following requirements:\nThe schemas and tables can be queried in Databricks.\nThe schemas and tables appear alongside other Unity Catalog objects.\nThe data is NOT copied into Databricks-managed storage.\nSolution: You create a foreign catalog in Catalog Explorer.\nDoes this meet the goal?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "Yes",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "No",
+        "correct": false,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "voted_answers_tally": [
+      {
+        "voted_answers": "A",
+        "vote_count": 1,
+        "is_most_voted": true
+      }
+    ],
+    "most_voted_answer": "A",
+    "comments": [
+      {
+        "comment_id": "1812357",
+        "author": "Ruben7536",
+        "date_title": "November 29, 2026 07:57 pm",
+        "text": "A foreign catalog created on the existing connection to DB1 is Lakehouse Federation, and it meets all three requirements:\nQueryable in Databricks: you query it with standard SQL, and the queries are pushed down to SQL Server.\nAlongside other Unity Catalog objects: DB1's schemas and tables appear in Unity Catalog, with UC permissions and lineage.\nNo copy: the data stays in SQL Server and is read when you query it.",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent",
+          "Selected Answer: A"
+        ],
+        "selected_answer": "A",
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/417057-exam-dp-750-topic-2-question-14-discussion/",
+    "question_type": "single",
+    "raw_html": "\r\n                  Note: This section contains one or more sets of questions with the same scenario and problem. Each question presents a unique solution to the problem. You must determine whether the solution meets the stated goals. More than one solution in the set might solve the problem. It is also possible that none of the solutions in the set solve the problem.<br>\nAfter you answer a question in this section, you will NOT be able to return. As a result, these questions do not appear on the Review Screen.<br/>\nYou have an Azure Databricks workspace named Workspace1 that contains a lakehouse and is enabled for Unity Catalog.<br/>\nYou have a connection to a Microsoft SQL Server database named DB1.<br/>\nYou need to expose the schemas and tables of DB1 to meet the following requirements:<br/>\nThe schemas and tables can be queried in Databricks.<br/>\nThe schemas and tables appear alongside other Unity Catalog objects.<br/>\nThe data is NOT copied into Databricks-managed storage.<br/>\nSolution: You create a foreign catalog in Catalog Explorer.<br/>\nDoes this meet the goal?",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 2,
+    "skill_area_label": "Secure and govern Unity Catalog objects"
+  },
+  {
+    "discussion_id": "417058",
+    "exam": "dp-750",
+    "topic": 2,
+    "question_number": 15,
+    "question_id": "417058",
+    "question_text": "Note: This section contains one or more sets of questions with the same scenario and problem. Each question presents a unique solution to the problem. You must determine whether the solution meets the stated goals. More than one solution in the set might solve the problem. It is also possible that none of the solutions in the set solve the problem.\nAfter you answer a question in this section, you will NOT be able to return. As a result, these questions do not appear on the Review Screen.\nYou have an Azure Databricks workspace named Workspace1 that contains a lakehouse and is enabled for Unity Catalog.\nYou have a connection to a Microsoft SQL Server database named DB1.\nYou need to expose the schemas and tables of DB1 to meet the following requirements:\nThe schemas and tables can be queried in Databricks.\nThe schemas and tables appear alongside other Unity Catalog objects.\nThe data is NOT copied into Databricks-managed storage.\nSolution: You create a new native catalog in Unity Catalog.\nDoes this meet the goal?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "Yes",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "No",
+        "correct": true,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "voted_answers_tally": [
+      {
+        "voted_answers": "B",
+        "vote_count": 1,
+        "is_most_voted": true
+      }
+    ],
+    "most_voted_answer": "B",
+    "comments": [
+      {
+        "comment_id": "1813305",
+        "author": "Ruben7536",
+        "date_title": "December 06, 2026 05:53 pm",
+        "text": "A native (standard) catalog in Unity Catalog holds managed or external tables. To query DB1 there, you would have to ingest or copy the data into Databricks storage, which breaks the third requirement.\nThe solution that works is Lakehouse Federation: create a foreign catalog that uses the existing SQL Server connection. A foreign catalog:\nmirrors DB1's schemas and tables, which you can query in Databricks\nappears in Unity Catalog next to your other catalogs\nruns queries against SQL Server directly, so no data is copied into Databricks-managed storage",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent",
+          "Selected Answer: B"
+        ],
+        "selected_answer": "B",
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/417058-exam-dp-750-topic-2-question-15-discussion/",
+    "question_type": "single",
+    "raw_html": "\r\n                  Note: This section contains one or more sets of questions with the same scenario and problem. Each question presents a unique solution to the problem. You must determine whether the solution meets the stated goals. More than one solution in the set might solve the problem. It is also possible that none of the solutions in the set solve the problem.<br>\nAfter you answer a question in this section, you will NOT be able to return. As a result, these questions do not appear on the Review Screen.<br/>\nYou have an Azure Databricks workspace named Workspace1 that contains a lakehouse and is enabled for Unity Catalog.<br/>\nYou have a connection to a Microsoft SQL Server database named DB1.<br/>\nYou need to expose the schemas and tables of DB1 to meet the following requirements:<br/>\nThe schemas and tables can be queried in Databricks.<br/>\nThe schemas and tables appear alongside other Unity Catalog objects.<br/>\nThe data is NOT copied into Databricks-managed storage.<br/>\nSolution: You create a new native catalog in Unity Catalog.<br/>\nDoes this meet the goal?",
     "exhibits": [],
     "drag_drop_items": [],
     "drag_drop_targets": [],
@@ -2233,6 +2547,65 @@
     "drag_drop_items": [],
     "drag_drop_targets": [],
     "drag_drop_error": null,
+    "skill_area": 3,
+    "skill_area_label": "Prepare and process data"
+  },
+  {
+    "discussion_id": "417082",
+    "exam": "dp-750",
+    "topic": 3,
+    "question_number": 19,
+    "question_id": "417082",
+    "question_text": "HOTSPOT\nYou have an Azure Databricks workspace that is enabled for Unity Catalog.\nYou plan to run the following PySpark code.\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.\nNOTE: Each correct selection is worth one point.",
+    "choices": [],
+    "correct_answers": [],
+    "voted_answers_tally": [],
+    "most_voted_answer": "depends on what element means. If it is a row the answer is yes",
+    "comments": [
+      {
+        "comment_id": "1813480",
+        "author": "ruggerofreddi",
+        "date_title": "December 07, 2026 12:35 pm",
+        "text": "depends on what element means. If it is a row the answer is yes",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent"
+        ],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/417082-exam-dp-750-topic-3-question-19-discussion/",
+    "question_type": "hotspot",
+    "raw_html": "\r\n                  HOTSPOT<br>\nYou have an Azure Databricks workspace that is enabled for Unity Catalog.<br/>\nYou plan to run the following PySpark code.<br/>\n<img src=\"https://img.examtopics.com/dp-750/image45.png\" title=\"image45\"/><br/>\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.<br/>\nNOTE: Each correct selection is worth one point.<br/>\n<img src=\"https://img.examtopics.com/dp-750/image46.png\" title=\"image46\"/><br/>\n</br>",
+    "exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/dp-750/417082_0.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/dp-750/image45.png",
+        "local_path": "assets/exhibits/dp-750/417082_0.png",
+        "downloaded": true
+      },
+      {
+        "kind": "image",
+        "src": "assets/exhibits/dp-750/417082_1.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/dp-750/image46.png",
+        "local_path": "assets/exhibits/dp-750/417082_1.png",
+        "downloaded": true
+      }
+    ],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "_backfill_source": {
+      "comment_id": "1813480",
+      "score": 110.0,
+      "pattern": "explicit_pattern",
+      "upvotes": 1
+    },
     "skill_area": 3,
     "skill_area_label": "Prepare and process data"
   },

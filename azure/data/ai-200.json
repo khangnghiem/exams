@@ -1,5 +1,210 @@
 [
   {
+    "discussion_id": "view-1-1",
+    "exam": "ai-200",
+    "topic": 1,
+    "question_number": 1,
+    "question_id": "1009066",
+    "question_text": "You maintain multiple versions of a container image in Azure Container Registry.\nThe production deployment must always run the exact same image build even if tags are changed later.\nYou need to ensure predictable and immutable image selection during deployment.\nWhat should you do?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "Tag the image as production and deploy it by using the production tag.",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "Schedule nightly rebuilds of the image.",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "Configure deployment to use the latest tag.",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "Identify the image by using its SHA digest.",
+        "correct": true,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "voted_answers_tally": [],
+    "most_voted_answer": "D",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/ai-200/view/",
+    "question_type": "single",
+    "raw_html": "                     You maintain multiple versions of a container image in Azure Container Registry.<br/>\nThe production deployment must always run the exact same image build even if tags are changed later.<br/>\nYou need to ensure predictable and immutable image selection during deployment.<br/>\nWhat should you do?",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 1,
+    "skill_area_label": "Develop containerized solutions on Azure"
+  },
+  {
+    "discussion_id": "view-1-2",
+    "exam": "ai-200",
+    "topic": 1,
+    "question_number": 2,
+    "question_id": "1009067",
+    "question_text": "A container in an AKS cluster repeatedly restarts.\nPod events show probe failures, although node-level CPU and memory metrics are normal.\nYou need to diagnose the cause of the repeating restarts.\nWhat should you do first?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "Scale the deployment to more replicas.",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "Decrease the initialDelaySeconds for the container liveness probe.",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "Drain and reboot the node hosting the pod.",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "Inspect the pod events and container logs.",
+        "correct": true,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "voted_answers_tally": [],
+    "most_voted_answer": "D",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/ai-200/view/",
+    "question_type": "single",
+    "raw_html": "                     A container in an AKS cluster repeatedly restarts.<br/>\nPod events show probe failures, although node-level CPU and memory metrics are normal.<br/>\nYou need to diagnose the cause of the repeating restarts.<br/>\nWhat should you do first?",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 1,
+    "skill_area_label": "Develop containerized solutions on Azure"
+  },
+  {
+    "discussion_id": "view-1-3",
+    "exam": "ai-200",
+    "topic": 1,
+    "question_number": 3,
+    "question_id": "1009068",
+    "question_text": "You develop a message-processing service deployed to Azure Container Apps. The service reads messages from an Azure Service Bus queue.\nThe solution must minimize costs by ensuring NO compute resources are consumed when the queue is empty.\nYou need to configure scaling for the service.\nWhich two actions should you perform? Each correct answer presents part of the solution.\nNOTE: Each correct selection is worth one point.",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "Increase the scaling rule to allow for the maximum running replica count.",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "Configure the scaling rule to allow for the termination of all active replicas.",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "Configure a Kubernetes Event-driven Autoscaler rule that monitors queue length.",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "Enable HTTP ingress concurrency scaling.",
+        "correct": false,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "voted_answers_tally": [],
+    "most_voted_answer": "BC",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/ai-200/view/",
+    "question_type": "multiple",
+    "raw_html": "                     You develop a message-processing service deployed to Azure Container Apps. The service reads messages from an Azure Service Bus queue.<br/>\nThe solution must minimize costs by ensuring NO compute resources are consumed when the queue is empty.<br/>\nYou need to configure scaling for the service.<br/>\nWhich two actions should you perform? Each correct answer presents part of the solution.<br/>\nNOTE: Each correct selection is worth one point.",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 1,
+    "skill_area_label": "Develop containerized solutions on Azure"
+  },
+  {
+    "discussion_id": "view-1-4",
+    "exam": "ai-200",
+    "topic": 1,
+    "question_number": 4,
+    "question_id": "1009069",
+    "question_text": "You configure ACR Tasks to automate image builds.\nContainer images must rebuild when:\nApplication updates occur.\nBase image updates occur, such as when the underlying OS image is updated.\nRegular scheduled rebuilds are required.\nYou need to configure ACR Tasks to support automated image rebuilds.\nWhich three triggers should you configure? Each correct answer presents part of the solution.\nNOTE: Each correct selection is worth one point.",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "Timer trigger",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "Source code commit trigger",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "Registry event trigger",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "Base image update trigger",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "E",
+        "text": "Webhook notification trigger",
+        "correct": false,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "voted_answers_tally": [],
+    "most_voted_answer": "ABD",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/ai-200/view/",
+    "question_type": "multiple",
+    "raw_html": "                     You configure ACR Tasks to automate image builds.<br/>\nContainer images must rebuild when:<br/>\nApplication updates occur.<br/>\nBase image updates occur, such as when the underlying OS image is updated.<br/>\nRegular scheduled rebuilds are required.<br/>\nYou need to configure ACR Tasks to support automated image rebuilds.<br/>\nWhich three triggers should you configure? Each correct answer presents part of the solution.<br/>\nNOTE: Each correct selection is worth one point.",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 1,
+    "skill_area_label": "Develop containerized solutions on Azure"
+  },
+  {
     "discussion_id": "421075",
     "exam": "ai-200",
     "topic": 1,
@@ -157,6 +362,267 @@
     "url": "https://www.examtopics.com/discussions/microsoft/view/426630-exam-ai-200-topic-1-question-6-discussion/",
     "question_type": "single",
     "raw_html": "\r\n                  You plan to deploy an Azure Container app.<br>\n<br/>\nYou need to configure the container app to support session affinity.<br/>\n<br/>\nWhich ingress type and revision mode should you assign to the container app?",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 1,
+    "skill_area_label": "Develop containerized solutions on Azure"
+  },
+  {
+    "discussion_id": "view-1-7",
+    "exam": "ai-200",
+    "topic": 1,
+    "question_number": 7,
+    "question_id": "1014616",
+    "question_text": "DRAG DROP\nYou deploy an API to Azure Container Apps.\nThe solution must provide the following functionality:\n•\tSupport the concurrent activation of multiple application versions.\n•\tAllocate a specific percentage of incoming requests to a secondary version.\nYou need to configure revision behavior.\nWhich configurations should you use? To answer, move the appropriate configurations to the correct requirements. You may use each configuration once, more than once, or not at all. You may need to move the split bar between panes or scroll to view content.\nNOTE: Each correct selection is worth one point.",
+    "choices": [],
+    "correct_answers": [],
+    "voted_answers_tally": [],
+    "most_voted_answer": "Official ExamTopics answer key (see exhibit below)",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/ai-200/view/",
+    "question_type": "drag_drop",
+    "raw_html": "                     DRAG DROP<br/>\n<br/>\r\nYou deploy an API to Azure Container Apps.<br/>\n<br/>\r\nThe solution must provide the following functionality:<br/>\n<br/>\r\n•\tSupport the concurrent activation of multiple application versions.<br/>\r\n•\tAllocate a specific percentage of incoming requests to a secondary version.<br/>\n<br/>\r\nYou need to configure revision behavior.<br/>\n<br/>\r\nWhich configurations should you use? To answer, move the appropriate configurations to the correct requirements. You may use each configuration once, more than once, or not at all. You may need to move the split bar between panes or scroll to view content.<br/>\n<br/>\r\nNOTE: Each correct selection is worth one point.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/ai-200/image70.png\"/>",
+    "exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/ai-200/1014616_0.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/ai-200/image70.png",
+        "local_path": "assets/exhibits/ai-200/1014616_0.png",
+        "downloaded": true
+      }
+    ],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "answer_exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/ai-200/1014616_ans_0.png",
+        "alt": "Official answer key exhibit",
+        "original_url": "https://img.examtopics.com/ai-200/image71.png",
+        "local_path": "assets/exhibits/ai-200/1014616_ans_0.png",
+        "downloaded": true
+      }
+    ],
+    "_backfill_source": {
+      "confidence": "official_view_key",
+      "upvotes": 0,
+      "pattern": "exam_view_page_1"
+    },
+    "skill_area": 1,
+    "skill_area_label": "Develop containerized solutions on Azure"
+  },
+  {
+    "discussion_id": "view-1-8",
+    "exam": "ai-200",
+    "topic": 1,
+    "question_number": 8,
+    "question_id": "1014617",
+    "question_text": "DRAG DROP\nYou plan to create a Docker image that runs an ASP.NET Core application named ContosoApp. You have a setup script named setupScript.ps1 and a series of application files including ContosoApp.dll.\nYou need to create a Dockerfile document that meets the following requirements:\n•\tCall setupScript.ps1 when the container is built.\n•\tRun ContosoApp.dll when the container starts.\nThe Dockerfile document must be created in the same folder where ContosoApp.dll and setupScript.ps1 are stored.\nWhich five commands should you use to develop the solution? To answer, move the appropriate commands from the list of commands to the answer area and arrange them in the correct order.",
+    "choices": [],
+    "correct_answers": [],
+    "voted_answers_tally": [],
+    "most_voted_answer": "Official ExamTopics answer key (see exhibit below)",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/ai-200/view/",
+    "question_type": "drag_drop",
+    "raw_html": "                     DRAG DROP<br/>\n<br/>\r\nYou plan to create a Docker image that runs an ASP.NET Core application named ContosoApp. You have a setup script named setupScript.ps1 and a series of application files including ContosoApp.dll.<br/>\n<br/>\r\nYou need to create a Dockerfile document that meets the following requirements:<br/>\n<br/>\r\n•\tCall setupScript.ps1 when the container is built.<br/>\r\n•\tRun ContosoApp.dll when the container starts.<br/>\n<br/>\r\nThe Dockerfile document must be created in the same folder where ContosoApp.dll and setupScript.ps1 are stored.<br/>\n<br/>\r\nWhich five commands should you use to develop the solution? To answer, move the appropriate commands from the list of commands to the answer area and arrange them in the correct order.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/ai-200/image72.png\"/>",
+    "exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/ai-200/1014617_0.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/ai-200/image72.png",
+        "local_path": "assets/exhibits/ai-200/1014617_0.png",
+        "downloaded": true
+      }
+    ],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "answer_exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/ai-200/1014617_ans_0.png",
+        "alt": "Official answer key exhibit",
+        "original_url": "https://img.examtopics.com/ai-200/image73.png",
+        "local_path": "assets/exhibits/ai-200/1014617_ans_0.png",
+        "downloaded": true
+      }
+    ],
+    "_backfill_source": {
+      "confidence": "official_view_key",
+      "upvotes": 0,
+      "pattern": "exam_view_page_1"
+    },
+    "skill_area": 1,
+    "skill_area_label": "Develop containerized solutions on Azure"
+  },
+  {
+    "discussion_id": "view-1-9",
+    "exam": "ai-200",
+    "topic": 1,
+    "question_number": 9,
+    "question_id": "1014618",
+    "question_text": "DRAG DROP\nYou are preparing a container image for deployment to production.\nThe container image build and deployment process must ensure the following:\n•\tThe image is uniquely versioned.\n•\tSecure authentication is used when pushing the image to Azure Container Registry (ACR).\n•\tThe image is stored in ACR for deployment.\nYou need to ensure that the container image build-and-push process meets the requirements.\nWhich action should you perform for each requirement? To answer, move the appropriate actions to the correct requirements. You may use each action once, more than once, or not at all. You may need to move the split bar between panes or scroll to view content.\nNOTE: Each correct selection is worth one point.",
+    "choices": [],
+    "correct_answers": [],
+    "voted_answers_tally": [],
+    "most_voted_answer": "Official ExamTopics answer key (see exhibit below)",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/ai-200/view/",
+    "question_type": "drag_drop",
+    "raw_html": "                     DRAG DROP<br/>\n<br/>\r\nYou are preparing a container image for deployment to production.<br/>\n<br/>\r\nThe container image build and deployment process must ensure the following:<br/>\n<br/>\r\n•\tThe image is uniquely versioned.<br/>\r\n•\tSecure authentication is used when pushing the image to Azure Container Registry (ACR).<br/>\r\n•\tThe image is stored in ACR for deployment.<br/>\n<br/>\r\nYou need to ensure that the container image build-and-push process meets the requirements.<br/>\n<br/>\r\nWhich action should you perform for each requirement? To answer, move the appropriate actions to the correct requirements. You may use each action once, more than once, or not at all. You may need to move the split bar between panes or scroll to view content.<br/>\n<br/>\r\nNOTE: Each correct selection is worth one point.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/ai-200/image74.png\"/>",
+    "exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/ai-200/1014618_0.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/ai-200/image74.png",
+        "local_path": "assets/exhibits/ai-200/1014618_0.png",
+        "downloaded": true
+      }
+    ],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "answer_exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/ai-200/1014618_ans_0.png",
+        "alt": "Official answer key exhibit",
+        "original_url": "https://img.examtopics.com/ai-200/image75.png",
+        "local_path": "assets/exhibits/ai-200/1014618_ans_0.png",
+        "downloaded": true
+      }
+    ],
+    "_backfill_source": {
+      "confidence": "official_view_key",
+      "upvotes": 0,
+      "pattern": "exam_view_page_1"
+    },
+    "skill_area": 1,
+    "skill_area_label": "Develop containerized solutions on Azure"
+  },
+  {
+    "discussion_id": "view-1-10",
+    "exam": "ai-200",
+    "topic": 1,
+    "question_number": 10,
+    "question_id": "1014619",
+    "question_text": "DRAG DROP\nYou plan to deploy a web application to AKS.\nThe solution must:\n•\tScale out the application by adding more pods during peak CPU usage.\n•\tExpose the application internally within the cluster only.\nYou need to configure a Kubernetes resource for each requirement.\nWhich resources should you configure? To answer, move the appropriate resources to the correct requirements. You may use each resource once, more than once, or not at all. You may need to move the split bar between panes or scroll to view content.\nNOTE: Each correct selection is worth one point.",
+    "choices": [],
+    "correct_answers": [],
+    "voted_answers_tally": [],
+    "most_voted_answer": "Official ExamTopics answer key (see exhibit below)",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/ai-200/view/",
+    "question_type": "drag_drop",
+    "raw_html": "                     DRAG DROP<br/>\n<br/>\r\nYou plan to deploy a web application to AKS.<br/>\n<br/>\r\nThe solution must:<br/>\n<br/>\r\n•\tScale out the application by adding more pods during peak CPU usage.<br/>\r\n•\tExpose the application internally within the cluster only.<br/>\n<br/>\r\nYou need to configure a Kubernetes resource for each requirement.<br/>\n<br/>\r\nWhich resources should you configure? To answer, move the appropriate resources to the correct requirements. You may use each resource once, more than once, or not at all. You may need to move the split bar between panes or scroll to view content.<br/>\n<br/>\r\nNOTE: Each correct selection is worth one point.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/ai-200/image76.png\"/>",
+    "exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/ai-200/1014619_0.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/ai-200/image76.png",
+        "local_path": "assets/exhibits/ai-200/1014619_0.png",
+        "downloaded": true
+      }
+    ],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "answer_exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/ai-200/1014619_ans_0.png",
+        "alt": "Official answer key exhibit",
+        "original_url": "https://img.examtopics.com/ai-200/image77.png",
+        "local_path": "assets/exhibits/ai-200/1014619_ans_0.png",
+        "downloaded": true
+      }
+    ],
+    "_backfill_source": {
+      "confidence": "official_view_key",
+      "upvotes": 0,
+      "pattern": "exam_view_page_1"
+    },
+    "skill_area": 1,
+    "skill_area_label": "Develop containerized solutions on Azure"
+  },
+  {
+    "discussion_id": "426615",
+    "exam": "ai-200",
+    "topic": 1,
+    "question_number": 11,
+    "question_id": "426615",
+    "question_text": "You deploy a new revision of an app in ACA.\nYou need to gradually shift production traffic to the revision while monitoring performance. In addition, you need to be able to quickly roll back.\nWhich two actions should you perform? Each correct answer presents part of the solution.\nNOTE: Each correct selection is worth one point.",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "Use single revision mode.",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "Restart the revision.",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "Enable multiple revision mode.",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "Increase replica count.",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "E",
+        "text": "Use traffic splitting.",
+        "correct": true,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "C",
+      "E"
+    ],
+    "voted_answers_tally": [
+      {
+        "voted_answers": "CE",
+        "vote_count": 1,
+        "is_most_voted": true
+      }
+    ],
+    "most_voted_answer": "CE",
+    "comments": [
+      {
+        "comment_id": "1813693",
+        "author": "brooke99",
+        "date_title": "December 08, 2026 06:40 am",
+        "text": "In Azure Container Apps (ACA), managing gradual deployments and rapid rollbacks requires keeping both the old and new versions running simultaneously.\n1. Enable multiple revision mode (C): By default, ACA runs in single revision mode, which automatically shifts 100% of traffic to the newest revision and deactivates the old one. Enabling multiple revision mode keeps both the previous stable revision and the newly deployed revision active at the same time.\n2. Use traffic splitting (E): Once multiple revisions are active, traffic splitting allows you to assign percentage-based weights to each revision. You can slowly increase traffic to the new revision while monitoring performance, and if an issue occurs, you can immediately route 100% of the traffic back to the previous revision for a quick rollback.\nhttps://learn.microsoft.com/en-us/azure/container-apps/traffic-splitting",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent",
+          "Selected Answer: CE"
+        ],
+        "selected_answer": "CE",
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/426615-exam-ai-200-topic-1-question-11-discussion/",
+    "question_type": "multiple",
+    "raw_html": "\r\n                  You deploy a new revision of an app in ACA.<br>\n<br/>\nYou need to gradually shift production traffic to the revision while monitoring performance. In addition, you need to be able to quickly roll back.<br/>\n<br/>\nWhich two actions should you perform? Each correct answer presents part of the solution.<br/>\n<br/>\nNOTE: Each correct selection is worth one point.",
     "exhibits": [],
     "drag_drop_items": [],
     "drag_drop_targets": [],
@@ -1086,8 +1552,8 @@
     },
     "skill_area": 3,
     "skill_area_label": "Connect to and consume Azure services",
-    "case_study_id": "ai-200-case-study-3",
-    "case_study_title": "Case Study"
+    "case_study_id": "ai-200-proseware",
+    "case_study_title": "Proseware"
   },
   {
     "discussion_id": "421104",
@@ -1526,8 +1992,8 @@
     "drag_drop_error": "drag-drop UI is rendered as a single image (see exhibit)",
     "skill_area": 4,
     "skill_area_label": "Secure, monitor, and troubleshoot Azure solutions",
-    "case_study_id": "ai-200-case-study-4",
-    "case_study_title": "Case Study",
+    "case_study_id": "ai-200-proseware",
+    "case_study_title": "Proseware",
     "_backfill_source": {
       "comment_id": "1780874",
       "upvotes": 1,
@@ -1618,8 +2084,8 @@
     },
     "skill_area": 4,
     "skill_area_label": "Secure, monitor, and troubleshoot Azure solutions",
-    "case_study_id": "ai-200-case-study-4",
-    "case_study_title": "Case Study"
+    "case_study_id": "ai-200-proseware",
+    "case_study_title": "Proseware"
   },
   {
     "discussion_id": "421122",

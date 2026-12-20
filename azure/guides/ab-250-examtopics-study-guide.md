@@ -1,6 +1,6 @@
 # AB-250 Transforming Contact Center Experiences with AI in Dynamics 365 Study Guide
 
-_10 questions generated from ExamTopics discussions._
+_18 questions generated from ExamTopics discussions._
 
 **Official Exam & Registration:** [Register for AB-250 on Microsoft Learn](https://learn.microsoft.com/en-us/credentials/certifications/d365-contact-center-ai-engineer-associate/?practice-assessment-type=certification)
 
@@ -8,9 +8,17 @@ _10 questions generated from ExamTopics discussions._
 
 - [Q1.1](#q1-1)
 - [Q1.2](#q1-2)
+- [Q1.3](#q1-3)
+- [Q1.4](#q1-4)
+- [Q1.5](#q1-5)
+- [Q1.6](#q1-6)
 - [Q1.7](#q1-7)
+- [Q1.8](#q1-8)
+- [Q1.9](#q1-9)
+- [Q1.10](#q1-10)
 - [Q1.11](#q1-11)
 - [Q1.12](#q1-12)
+- [Q1.14](#q1-14)
 - [Q1.15](#q1-15)
 - [Q2.3](#q2-3)
 - [Q2.10](#q2-10)
@@ -64,6 +72,87 @@ What should you do?
   C. Unmanaged solutions are typically used in development, not for controlled downstream releases. ❌
   D. Manual recreation is error-prone and doesn't meet the requirement to package and deploy all necessary components. ❌
 
+<a id="q1-3"></a>
+## Q1.3 (ID 1017643)
+
+HOTSPOT
+A company wants to move Dynamics 365 Contact Center customizations from a development environment to a test environment.
+The company must avoid rebuilding the customizations and hard-coding environment-specific values into the deployment package.
+You need to prepare the deployment.
+Which actions should you perform? To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ab-250/1017643_0.png)
+
+_HOTSPOT — the original ExamTopics question expects you to mark areas on the exhibit above; the correct hotspot coordinates are not published._
+
+**Most voted:** Official ExamTopics answer key (see exhibit below)
+
+**Answer exhibits**
+- Answer Exhibit 1: ![Official answer key exhibit](../assets/exhibits/ab-250/1017643_ans_0.png)
+
+<a id="q1-4"></a>
+## Q1.4 (ID 1017644)
+
+DRAG DROP
+A company uses separate development and production environments for Dynamics 365 Contact Center. The development environment includes updated communication channels and modified routing behavior for assigning work items to customer service representatives (CSRs).
+After recent updates, production does NOT reflect the expected behavior. New interaction entry points are unavailable. Work items are NOT being assigned according to the updated logic.
+The company requires a solution that ensures:
+Interaction entry points behave consistently between environments.
+Work assignment behavior reflects the latest configuration changes.
+You need to manage how omnichannel configurations are applied across environments.
+Which action should you perform for each requirement? To answer, move the appropriate actions to the correct requirements. You may use each action once, more than once, or not at all. You may need to move the split bar between panes or scroll to view content.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ab-250/1017644_0.png)
+
+_DRAG DROP — the original ExamTopics question expects you to drag and drop items; the correct targets are not published._
+
+**Most voted:** Official ExamTopics answer key (see exhibit below)
+
+**Answer exhibits**
+- Answer Exhibit 1: ![Official answer key exhibit](../assets/exhibits/ab-250/1017644_ans_0.png)
+
+<a id="q1-5"></a>
+## Q1.5 (ID 1017645)
+
+A company plans to introduce an autonomous AI agent that identifies customer intent to customer service representatives in phases.
+The rollout must be controlled and support phased adoption based on business readiness. The rollout must NOT enable the agent for all workloads at the same time.
+You need to implement the rollout.
+What are two actions you can perform? Each correct answer presents a complete solution.
+NOTE: Each correct selection is worth one point.
+
+✅ **A.** Create rollout plans with defined phases in Agent hub.
+⭕ **B.** Publish the app to all agents and track adoption metrics.
+⭕ **C.** Rework routing rules between rollout phases.
+⭕ **D.** Assign the rollout to a single wave and monitor the result.
+✅ **E.** Segment the agent into staged deployments by using lines of business.
+
+**Correct answer:** A, E
+**Most voted:** AE
+
+<a id="q1-6"></a>
+## Q1.6 (ID 1017646)
+
+DRAG DROP
+A company uses separate development, test, and production environments for Dynamics 365 Contact Center.
+The company plans to move approved customizations downstream by using a repeatable ALM process. The process must package the changes and restrict direct editing in target environments.
+You need to package Contact Center customizations for the deployment process.
+Which action should you perform for each requirement? To answer, move the appropriate actions to the correct requirements. You may use each action once, more than once, or not at all. You may need to move the split bar between panes or scroll to view content.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ab-250/1017646_0.png)
+
+_DRAG DROP — the original ExamTopics question expects you to drag and drop items; the correct targets are not published._
+
+**Most voted:** Official ExamTopics answer key (see exhibit below)
+
+**Answer exhibits**
+- Answer Exhibit 1: ![Official answer key exhibit](../assets/exhibits/ab-250/1017646_ans_0.png)
+
 <a id="q1-7"></a>
 ## Q1.7 (ID 429730)
 
@@ -82,6 +171,63 @@ What should you do?
 
 ### Top explanations
 - **andrewL** (1 upvotes [Most Recent, Selected Answer: D]): As the new feature is GA. https://learn.microsoft.com/en-us/dynamics365/release-plan/2026wave1/service/dynamics365-contact-center/manage-users-through-entra-security-groups
+
+<a id="q1-8"></a>
+## Q1.8 (ID 1017648)
+
+A company uses a third-party CRM as its primary system.
+Customer service representatives must use Dynamics 365 Contact Center features without leaving the CRM system.
+You need to set up Contact Center to meet the requirement.
+What should you do?
+
+⭕ **A.** Configure the Channel Integration Framework
+✅ **B.** Configure embedded Contact Center mode
+⭕ **C.** Synchronize the third-party CCaaS data
+
+**Correct answer:** B
+**Most voted:** B
+
+<a id="q1-9"></a>
+## Q1.9 (ID 1017649)
+
+DRAG DROP
+A company creates custom security roles for service representatives.
+Users in the same job function must have consistent permissions. One individual requires access aligned to that individual's persona.
+You need to configure access for the users.
+Which actions should you perform? To answer, move the appropriate actions to the correct requirements. Each action may be used once, more than once, or not at all. You may need to move the split bar between panes or scroll to view content.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ab-250/1017649_0.png)
+
+_DRAG DROP — the original ExamTopics question expects you to drag and drop items; the correct targets are not published._
+
+**Most voted:** Official ExamTopics answer key (see exhibit below)
+
+**Answer exhibits**
+- Answer Exhibit 1: ![Official answer key exhibit](../assets/exhibits/ab-250/1017649_ans_0.png)
+
+<a id="q1-10"></a>
+## Q1.10 (ID 1017650)
+
+A company uses Dynamics 365 Customer Service to manage knowledge articles.
+The company deploys a customer self-service portal.
+Customers report that they cannot find any knowledge articles in the portal. Customer service representatives can access articles internally.
+Customers must be able to access knowledge articles. The solution must:
+Ensure knowledge articles are visible in the portal.
+Ensure only approved and published content is exposed.
+Avoid exposing draft or internal-only articles.
+You need to ensure that knowledge articles are available in the portal according to the requirements.
+Which two actions should you perform? Each correct answer presents part of the solution.
+
+⭕ **A.** Enable federated search for external knowledge sources in the portal
+⭕ **B.** Enable knowledge article versioning and archive unpublished versions
+⭕ **C.** Configure portal search indexing for knowledge articles and rebuild the index
+✅ **D.** Configure knowledge article visibility to allow access for external users
+✅ **E.** Publish approved knowledge articles for portal use
+
+**Correct answer:** D, E
+**Most voted:** DE
 
 <a id="q1-11"></a>
 ## Q1.11 (ID 429736)
@@ -252,6 +398,149 @@ _DRAG DROP — the original ExamTopics question expects you to drag and drop ite
 ### Top explanations
 - **lastcert** (1 upvotes [Most Recent]): Question doesn't mention data, only configuration.
   The correct actions are: create a solution, export managed, and import to destination.
+
+<a id="q1-14"></a>
+## Q1.14 (ID 429739)
+
+DRAG DROP
+To start the case study.
+Background
+VanArsdel, Ltd. is a global company that provides outsourced customer support services for enterprise clients across multiple industries, including retail, healthcare, and financial services.
+VanArsdel, Ltd. is implementing Microsoft Dynamics 365 Contact Center to modernize its contact center operations. The company aims to provide a unified omnichannel experience for customers and improve customer service representative (CSR) productivity through AI-driven tools and automation.
+The implementation will support voice, chat, and digital messaging channels. The initial rollout focuses on voice capabilities and AI-assisted CSR experiences. The solution must be scalable and configurable using out-of-the-box functionality where possible.
+The company employs approximately 500 CSRs, 50 supervisors, and a small team of system administrators responsible for configuration and maintenance. Some back-office CSRs are available for consultations with frontline CSRs.
+VanArsdel, Ltd. currently operates multiple outdated CCaaS platforms across its divisions. The company is concerned about CSR adoption and therefore plans to adopt a phased approach. The company plans to use its existing CCaaS solution with Copilot Service workspace to enable adoption of the agent desktop while the voice channel and associated capabilities are developed.
+Current environment
+Contact Center channels
+VanArsdel, Ltd. currently uses an outdated telephony system integrated with a third-party CRM. The system lacks support for modern APIs and does not provide advanced analytics or AI capabilities.
+The company plans to replace the outdated system with Dynamics 365 Contact Center and Microsoft Teams Phone functionality.
+Outbound communication capabilities are limited in the current system to SMS only and must be enhanced to support proactive engagement campaigns. A third-party tool is used to manage current campaigns.
+CSR experience
+CSRs currently rely on multiple disconnected systems to manage customer interactions. This results in inefficiencies and increased handling times.
+The new solution must provide a unified interface with embedded productivity tools, including:
+AI-powered suggestions during live interactions.
+Suggested responses based on the CSR’s interaction with the agent desktop and the conversation context.
+Real-time transcription and sentiment analysis.
+Integration with company-owned knowledge bases.
+CSRs must be able to interact with customers through voice and digital channels within a single workspace. The sales director requires CSRs to be able to collect orders from their third-party order management tool from the Productivity panel. CSRs must be prevented from accessing payment information.
+Data protection and compliance
+VanArsdel, Ltd. handles sensitive customer data, including personally identifiable information (PII) and payment details.
+The company must comply with strict data protection regulations, including:
+Masking sensitive data during live interactions.
+Preventing National Identity and payment card information from being stored in transcripts and AI generated summaries.
+Ensuring secure handling of customer information across all channels.
+The current system does NOT provide adequate data masking capabilities.
+Integration requirements
+The company uses several internal systems, including:
+A customer account management system.
+A billing platform.
+A knowledge management system.
+These systems must be integrated with Dynamics 365 Contact Center to provide CSRs with relevant information during interactions.
+The company also has a third-party marketing platform. However, the company currently does NOT plan to integrate the platform and instead is evaluating Customer Insights - Journeys.
+Business requirements
+Voice channel implementation
+VanArsdel, Ltd. must implement a voice channel that meets the following requirements:
+Support inbound and outbound voice calls by using Microsoft Teams Phone.
+Enhance call controls by using SDK APIs.
+Allow supervisors to monitor and manage live calls.
+Provide real-time insights into call performance.
+The solution must support scalability to handle peak call volumes during seasonal demand.
+Proactive engagement
+The company must implement proactive outbound engagement capabilities, including:
+Proactive Dialer to adjust call pacing based on CSR availability and answer rates.
+Trigger-based engagement based on customer actions.
+Integration with customer data to personalize outreach.
+Outbound campaigns must be configurable without requiring custom code.
+Agent assist and AI capabilities
+VanArsdel, Ltd. must enhance CSR productivity by implementing AI-powered assistance features, including:
+Suggested responses during customer interactions.
+Automated knowledge article recommendations.
+Real-time transcription and summarization.
+Real-time assistance sent to the CSR in the send message box during chat conversations.
+The company also plans to extend Copilot capabilities by integrating custom plugins, tools, and connectors.
+Additionally, a bot must be implemented to support CSRs by providing interactable contextual guidance during interactions.
+Voice agent configuration
+The company must configure voice agents to support natural and efficient customer interactions.
+The solution must include:
+Real-time speech recognition.
+Accurate transcription of customer conversations.
+Configurable voice settings to optimize performance.
+Voice agents must follow best practices to ensure high-quality interactions and minimize errors.
+Technical requirements
+Channel Integration Framework
+VanArsdel, Ltd. requires a phased approach to deploying the voice channel. The company plans to use its existing CCaaS solution with Copilot Service workspace to enable adoption of the agent desktop while the voice channel and associated capabilities are developed. The company requires the Channel Integration Framework to be built to:
+Click-to-act functionality for outbound communication.
+Integration with third-party applications.
+A consistent user experience for CSRs.
+Sensitive data masking
+The solution must include sensitive data masking capabilities that:
+Automatically detect and mask sensitive information during interactions.
+Prevent exposure of sensitive data in logs and transcripts.
+Allow administrators to configure masking rules.
+Omnichannel JavaScript API
+Custom extensions must be developed by using the Omnichannel JavaScript API to:
+Provide enhanced automation during a conversation.
+Display conversation dynamically based on the defined business process.
+Provide contextual information during customer interactions.
+These extensions must be maintainable and align with best practices.
+Supervisor experience
+Supervisors must have access to advanced analytics and monitoring tools, including:
+Real-time dashboards for intraday CSR performance.
+Historical insights into call volumes and trends.
+Tools to manage and optimize CSR workloads.
+The supervisor app must be used to provide actionable insights that improve operational efficiency.
+Issues
+VanArsdel, Ltd. has identified the following issues in the current environment:
+CSRs experience delays due to switching between multiple systems.
+Sensitive customer data is exposed during interactions.
+Outbound engagement capabilities are limited and not automated.
+Supervisors lack visibility into real-time performance metrics.
+Voice interactions lack transcription and AI-assisted features.
+Problem statement
+VanArsdel, Ltd. must implement a modern contact center solution by using Dynamics 365 Contact Center to:
+Improve CSR productivity through AI and automation.
+Ensure compliance with data protection regulations.
+Enhance customer engagement through proactive outreach.
+Provide a unified and efficient CSR experience.
+Enable supervisors to monitor and optimize operations effectively.
+The solution must be scalable, secure, and aligned with best practices for configuring channels, AI capabilities, and integrations.
+You need to configure the system to send messages to the CSR.
+Which three actions should you perform in sequence? To answer, move the appropriate actions from the list of actions to the answer area and arrange them in the correct order.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ab-250/429739_0.png)
+
+_DRAG DROP — the original ExamTopics question expects you to drag and drop items; the correct targets are not published._
+
+**Most voted:**
+- Examples: Third-party telephony provider
+- Examples: Identify the current conversation
+- Microsoft's sendMessageToConversation Omnichannel JavaScript API explicitly uses: Microsoft.Omnichannel.sendMessageToConversation
+
+### Top explanations
+- **bfaisal123** (2 upvotes [Most Recent]): 1. Initialize Omnichannel API context ✅
+  ↓
+  2. Run the API to get conversationId details ✅
+  ↓
+  3. Run the API call to send messages using conversationId as a parameter ✅
+  Because the task is not about connecting a communication provider to Dynamics. It is about doing something inside an existing Omnichannel conversation, specifically sending a message.
+  Think of the two APIs this way
+  Channel Integration Framework (CIF)
+  → “How do I integrate an external channel/provider with the Dynamics agent interface?”
+  Examples:
+  Third-party telephony provider
+  Communication widget
+  Screen pop
+  Opening application/session tabs
+  Omnichannel API
+  → “How do I interact with a conversation already being handled by Omnichannel?”
+  Examples:
+  Identify the current conversation
+  Get its conversationId
+  Send a message to that conversation
+  Microsoft's sendMessageToConversation Omnichannel JavaScript API explicitly uses:
+  Microsoft.Omnichannel.sendMessageToConversation(message, toSendBox, conversationId)
+  The documentation identifies conversationId as the unique identifier of the conversation.
 
 <a id="q1-15"></a>
 ## Q1.15 (ID 429740)

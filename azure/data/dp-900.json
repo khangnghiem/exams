@@ -37512,8 +37512,8 @@
     "drag_drop_items": [],
     "drag_drop_targets": [],
     "drag_drop_error": null,
-    "skill_area": 2,
-    "skill_area_label": "Identify considerations for relational data on Azure",
+    "skill_area": 1,
+    "skill_area_label": "Describe core data concepts",
     "_backfill_source": {
       "comment_id": "688884",
       "upvotes": 7,
@@ -55680,6 +55680,384 @@
     "skill_area_label": "Describe core data concepts"
   },
   {
+    "discussion_id": "33192",
+    "exam": "dp-900",
+    "topic": 1,
+    "question_number": 172,
+    "question_id": "33192",
+    "question_text": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.\nNOTE: Each correct selection is worth one point.\nHot Area:\n[sampleXML/xmlfile-183_1.png]",
+    "choices": [],
+    "correct_answers": [],
+    "voted_answers_tally": [],
+    "most_voted_answer": "Yes, Yes, No",
+    "comments": [
+      {
+        "comment_id": "724092",
+        "author": "Dusica",
+        "date_title": "November 22, 2022 05:14 am",
+        "text": "Y Y Y is what i will tick if i get it on exam",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent"
+        ],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "630425",
+        "author": "xRiot007",
+        "date_title": "July 12, 2022 12:24 pm",
+        "text": "Yes | Yes | No\nC is No because the electric meter does not send EVERY change it registers immediately, it just gives you daily data, which might contain just one reading, or hourly readings, or readings for each minute.",
+        "upvotes": 3,
+        "badges": [],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "724091",
+        "author": "Dusica",
+        "date_title": "November 22, 2022 05:13 am",
+        "text": "it gives you cumulative value - the consumption up to date/time",
+        "upvotes": 1,
+        "badges": [],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "594913",
+        "author": "Nollz",
+        "date_title": "April 30, 2022 11:01 am",
+        "text": "Y, Y, N.\nStreaming is synonymous with low latency (usually fractions of a second). 24 hour interval/latency does not constitute streaming in this scenario.",
+        "upvotes": 2,
+        "badges": [],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "591670",
+        "author": "bfan95",
+        "date_title": "April 25, 2022 03:09 pm",
+        "text": "y,y,n is correct",
+        "upvotes": 2,
+        "badges": [],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "403183",
+        "author": "A1000",
+        "date_title": "July 10, 2021 10:12 am",
+        "text": "the device sends the readings --> so it is IOT Hub streaming. I believe if they mentioned, job reads the readings from devices over night, it would mean a batch process is triggered to read ALL devices. but here our streaming job is running and waiting any devices to send the data.",
+        "upvotes": 2,
+        "badges": [],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "372703",
+        "author": "kaleidoscope",
+        "date_title": "June 02, 2021 04:01 pm",
+        "text": "I think the answer should be Yes, yes, No. The option B says \"50 sensor readings per second\"",
+        "upvotes": 1,
+        "badges": [],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "323473",
+        "author": "AirdZhang",
+        "date_title": "March 29, 2021 04:12 pm",
+        "text": "The third is not real time process, so it is not streaming process.",
+        "upvotes": 2,
+        "badges": [],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "320782",
+        "author": "overhill",
+        "date_title": "March 26, 2021 05:42 am",
+        "text": "Agree, Yes, Yes, No!",
+        "upvotes": 3,
+        "badges": [],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "319349",
+        "author": "fufubyte",
+        "date_title": "March 24, 2021 05:26 pm",
+        "text": "yes yes no",
+        "upvotes": 2,
+        "badges": [],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "311239",
+        "author": "AlfuryDB",
+        "date_title": "March 15, 2021 08:50 am",
+        "text": "Read the sentences carefully. They give different solutions architecture scenarios. Where capturing data from devices and batch the information once per day is one thing, another is to stream data in real time to be processed. The electric meter is a typical example of batch. The sensors as being critical in real time is streaming (if something fails you need to provision a solution in real time). The payments one is a typical example of processing in batch by querying a big amount of information. I agree with the responses.",
+        "upvotes": 4,
+        "badges": [],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "302168",
+        "author": "sierrodc",
+        "date_title": "March 02, 2021 06:52 pm",
+        "text": "In my opinions... \"it sends readingS\". Plural means multiple values. So imho the answer is correct.",
+        "upvotes": 3,
+        "badges": [],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "365804",
+        "author": "MaxBlanche",
+        "date_title": "May 24, 2021 09:09 pm",
+        "text": "And if the readings are sent once per week, or per month? No, the readings are sent IN BATCHES, so it's not real time.",
+        "upvotes": 2,
+        "badges": [],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "298092",
+        "author": "vince60370",
+        "date_title": "February 24, 2021 11:13 am",
+        "text": "Yes I agree with tinjoh, the data is sent once a day with no processing at all. It is a real time information at the time the device sends it.",
+        "upvotes": 1,
+        "badges": [],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "227715",
+        "author": "faust0",
+        "date_title": "November 25, 2020 05:59 pm",
+        "text": "When buffering is involved its batch processing. Should be yes yes no",
+        "upvotes": 4,
+        "badges": [],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "298091",
+        "author": "vince60370",
+        "date_title": "February 24, 2021 11:13 am",
+        "text": "There is no buffering in electricity metrics. The data is sent once a day with no processing at all. It is a real time information at the time the device sends it.",
+        "upvotes": 2,
+        "badges": [],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "365804",
+        "author": "MaxBlanche",
+        "date_title": "May 24, 2021 09:09 pm",
+        "text": "And if the readings are sent once per week, or per month? No, the readings are sent IN BATCHES, so it's not real time.",
+        "upvotes": 2,
+        "badges": [],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "207704",
+        "author": "GraceCyborg",
+        "date_title": "October 28, 2020 11:58 am",
+        "text": "yes, yes, no.",
+        "upvotes": 6,
+        "badges": [],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "207701",
+        "author": "jyotisc",
+        "date_title": "October 28, 2020 11:56 am",
+        "text": "Its yes Yes No",
+        "upvotes": 48,
+        "badges": [
+          "Highly Voted"
+        ],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "205173",
+        "author": "KAYSERSOZE",
+        "date_title": "October 24, 2020 06:48 pm",
+        "text": "Option C says it sends the \"readingS\" once a day, which makes me think it has multiple readings and wait to send them all once a day.  So with given information I'm more inclined to Yes, Yes, No.",
+        "upvotes": 24,
+        "badges": [
+          "Highly Voted"
+        ],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "198840",
+        "author": "Psycho",
+        "date_title": "October 13, 2020 01:27 am",
+        "text": "I think the answer should be Yes, Yes, Yes. The option C is talking about a device that sends data once a day but it is the frequency in which that device works, it is not accumulating data and then sending it. When the data is received it should be processed in real time.",
+        "upvotes": 2,
+        "badges": [],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "260324",
+        "author": "apgl",
+        "date_title": "January 05, 2021 03:55 pm",
+        "text": "Streaming assume that you can do aggregates and simple operations, commonly in time windows, 1 update per day doesn't allow you to keep enough data in memory to do some statistics. Probably a likewise scenario is more to store daily recaps than reacting near real-time to events.",
+        "upvotes": 2,
+        "badges": [],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "420561",
+        "author": "viking1",
+        "date_title": "August 06, 2021 06:24 am",
+        "text": "It is when you have several hundred thousand meters sending once per day.",
+        "upvotes": 1,
+        "badges": [],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "288717",
+        "author": "tinjoh",
+        "date_title": "February 12, 2021 07:44 am",
+        "text": "near real time only means available at target immediately when produced, not related to frequency.",
+        "upvotes": 2,
+        "badges": [],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "298092",
+        "author": "vince60370",
+        "date_title": "February 24, 2021 11:13 am",
+        "text": "Yes I agree with tinjoh, the data is sent once a day with no processing at all. It is a real time information at the time the device sends it.",
+        "upvotes": 1,
+        "badges": [],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "189535",
+        "author": "BrettusMaximus",
+        "date_title": "September 29, 2020 11:29 am",
+        "text": "Yes,Yes,Yes. An electric meter is an IOT device, with an interval of 1 day. It is real time data from the device and can flow from an IOT Hub to Azure in real time as a stream",
+        "upvotes": 5,
+        "badges": [],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "724090",
+        "author": "Dusica",
+        "date_title": "November 22, 2022 05:10 am",
+        "text": "AGREE WITH REASONING",
+        "upvotes": 1,
+        "badges": [],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "190549",
+        "author": "angelsrp",
+        "date_title": "September 30, 2020 10:12 pm",
+        "text": "Stream data is near real time, 1 day frequency is not near real time.",
+        "upvotes": 20,
+        "badges": [
+          "Highly Voted"
+        ],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "420561",
+        "author": "viking1",
+        "date_title": "August 06, 2021 06:24 am",
+        "text": "It is when you have several hundred thousand meters sending once per day.",
+        "upvotes": 1,
+        "badges": [],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "288717",
+        "author": "tinjoh",
+        "date_title": "February 12, 2021 07:44 am",
+        "text": "near real time only means available at target immediately when produced, not related to frequency.",
+        "upvotes": 2,
+        "badges": [],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "298092",
+        "author": "vince60370",
+        "date_title": "February 24, 2021 11:13 am",
+        "text": "Yes I agree with tinjoh, the data is sent once a day with no processing at all. It is a real time information at the time the device sends it.",
+        "upvotes": 1,
+        "badges": [],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/33192-exam-dp-900-topic-1-question-172-discussion/",
+    "question_type": "hotspot",
+    "raw_html": "\r\n                  HOTSPOT<br>\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.<br/>\nNOTE: Each correct selection is worth one point.<br/>\nHot Area:<br/>\n[sampleXML/xmlfile-183_1.png]<br/>\n<br/>\n</br>",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "_backfill_source": {
+      "comment_id": "207704",
+      "score": 129.0,
+      "pattern": "loose:yes_no_comma_list",
+      "upvotes": 6
+    },
+    "skill_area": 1,
+    "skill_area_label": "Describe core data concepts"
+  },
+  {
     "discussion_id": "64616",
     "exam": "dp-900",
     "topic": 1,
@@ -61981,8 +62359,8 @@
     "drag_drop_items": [],
     "drag_drop_targets": [],
     "drag_drop_error": null,
-    "skill_area": 2,
-    "skill_area_label": "Identify considerations for relational data on Azure",
+    "skill_area": 1,
+    "skill_area_label": "Describe core data concepts",
     "_backfill_source": {
       "comment_id": "864437",
       "upvotes": 5,
@@ -70443,8 +70821,8 @@
     "drag_drop_items": [],
     "drag_drop_targets": [],
     "drag_drop_error": null,
-    "skill_area": 2,
-    "skill_area_label": "Identify considerations for relational data on Azure",
+    "skill_area": 1,
+    "skill_area_label": "Describe core data concepts",
     "_backfill_source": {
       "comment_id": "1149222",
       "upvotes": 6,
@@ -71110,8 +71488,8 @@
     "drag_drop_items": [],
     "drag_drop_targets": [],
     "drag_drop_error": null,
-    "skill_area": 4,
-    "skill_area_label": "Describe an analytics workload on Azure",
+    "skill_area": 1,
+    "skill_area_label": "Describe core data concepts",
     "_backfill_source": {
       "comment_id": "1078428",
       "upvotes": 2,

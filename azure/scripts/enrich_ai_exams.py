@@ -60,12 +60,32 @@ DP_800_SKILL_AREAS: dict[int, str] = {
     3: "Implement AI capabilities in database solutions",
 }
 
+PL_300_SKILL_AREAS: dict[int, str] = {
+    1: "Prepare the data",
+    2: "Model the data",
+    3: "Visualize and analyze the data",
+    4: "Manage and secure Power BI",
+}
+
+AZ_900_SKILL_AREAS: dict[int, str] = {
+    1: "Describe cloud concepts",
+    2: "Describe Azure architecture and services",
+    3: "Describe Azure management and governance",
+}
+
 # Verified MCQ consensus overrides for legacy 2022-2023 threads lacking voter badges.
 CURATED_MCQ_ANSWERS: dict[str, list[str]] = {
     # DP-900 Q1.144 ("option C" + 24-upvote "It has to be OLAP")
     "36231": ["C"],
     # DP-900 Q1.280 ("SELECT, INSERT, and UPDATE" -> C: Data Manipulation Language (DML))
     "127008": ["C"],
+    # AZ-900 legacy 2022-2024 threads lacking voter badges
+    "61336": ["A"],   # Q1.278: Conditional Access policy
+    "45710": ["B"],   # Q1.313: Premier support plan retired -> No
+    "9057": ["A"],    # Q1.318: Professional Direct includes phone & email -> Yes
+    "17297": ["B"],   # Q1.370: Removing unused Entra groups does not reduce cost -> No
+    "85491": ["A"],   # Q1.376: LRS maintains 3 copies
+    "84576": ["B"],   # Q1.384: RBAC roles grant permission to AVD resources
 }
 
 META_CHATTER_RE = re.compile(
@@ -244,6 +264,137 @@ def classify_dp_800_skill_area(q: dict[str, Any]) -> tuple[int, str]:
     return best_area, DP_800_SKILL_AREAS[best_area]
 
 
+def classify_pl_300_skill_area(q: dict[str, Any]) -> tuple[int, str]:
+    """Deterministically map a PL-300 question to Microsoft's 4 official skill areas."""
+    _, preamble, prompt = bsg.split_question_text(q.get("question_text", ""))
+    choices_txt = " ".join(
+        (c.get("text") or "") + " " + re.sub(r"<[^>]+>", " ", c.get("text_html") or "")
+        for c in (q.get("choices") or [])
+    )
+    mv_txt = str(q.get("most_voted_answer") or "")
+    comments_txt = " ".join((c.get("text") or "") for c in (q.get("comments") or [])[:2])
+    primary = f"{prompt} {choices_txt} {mv_txt}".lower()
+    secondary = comments_txt.lower()
+    if not preamble:
+        primary = f"{q.get('question_text', '')} {choices_txt} {mv_txt}".lower()
+
+    scores: dict[int, float] = {1: 0.0, 2: 0.0, 3: 0.0, 4: 0.0}
+
+    def _add(area: int, patterns: list[tuple[str, float]]) -> None:
+        for pat, weight in patterns:
+            if re.search(pat, primary, flags=re.IGNORECASE):
+                scores[area] += weight
+            elif re.search(pat, secondary, flags=re.IGNORECASE):
+                scores[area] += weight * 0.35
+
+    # Area 1: Prepare the data
+    _add(
+        1,
+        [
+            (r"\b(?:power\s+query|applied\s+steps|advanced\s+editor|m\s+code|table\.|query\s+folding|enable\s+load|reference\s+query|duplicate\s+query)\b", 6.5),
+            (r"\b(?:column\s+quality|column\s+distribution|column\s+profile|data\s+profiling|data\s+preview|replace\s+values|remove\s+duplicates|remove\s+errors)\b", 6.0),
+            (r"\b(?:unpivot|pivot\s+column|merge\s+queries|append\s+queries|split\s+column|group\s+by|transpose|promote\s+headers|data\s+type|locale)\b", 5.5),
+            (r"\b(?:storage\s+mode|directquery|import\s+mode|dual\s+mode|composite\s+model|privacy\s+level|data\s+source\s+settings|parameters?\s+in\s+power\s+query|native\s+database\s+query)\b", 5.5),
+        ],
+    )
+
+    # Area 2: Model the data
+    _add(
+        2,
+        [
+            (r"\b(?:dax|calculate\s*\(|calculatetable|sameperiodlastyear|dateadd|totalytd|datesytd|parallelperiod|all\s*\(|allexcept|allselected|filter\s*\(|related\s*\(|relatedtable|userelationship|crossfilter|sumx|averagex|rankx|summarize|addcolumns|divide\s*\(|coalesce|selectedvalue|hasonevalue|var\s+\w+\s*=)\b", 7.0),
+            (r"\b(?:star\s+schema|snowflake\s+schema|fact\s+table|dimension\s+table|role-playing|cardinality|many-to-many|one-to-many|cross-filter\s+direction|both\s+directions|active\s+relationship|inactive\s+relationship|bridge\s+table|date\s+table|mark\s+as\s+date\s+table)\b", 6.5),
+            (r"\b(?:performance\s+analyzer|dax\s+studio|vertipaq|columnstore|aggregations?|incremental\s+refresh|rangestart|rangeend|query\s+reduction|calculated\s+column|calculated\s+table|quick\s+measure|hierarchy|summarization|sort\s+by\s+column|display\s+folder|format\s+string)\b", 5.5),
+        ],
+    )
+
+    # Area 3: Visualize and analyze the data
+    _add(
+        3,
+        [
+            (r"\b(?:bookmark|selection\s+pane|drill-?through|drill-?down|sync\s+slicers?|report\s+tooltip|tooltip\s+page|edit\s+interactions|button\s+action|page\s+navigation|mobile\s+layout|tab\s+order|alt\s+text|accessibility|report\s+theme)\b", 6.5),
+            (r"\b(?:key\s+influencers|decomposition\s+tree|q&a\s+visual|smart\s+narrative|anomaly\s+detection|forecasting|clustering|trend\s+line|reference\s+line|analytics\s+pane|scatter\s+chart|waterfall|ribbon\s+chart|treemap|funnel|gauge|kpi\s+visual|matrix\s+visual|stacked\s+column|conditional\s+formatting|small\s+multiples|field\s+parameters?)\b", 6.0),
+            (r"\b(?:paginated\s+report|report\s+builder|pin\s+(?:to\s+a\s+)?dashboard|dashboard\s+tile|data\s+alert|quick\s+insights|analyze\s+in\s+excel|export\s+to\s+powerpoint|pdf)\b", 5.5),
+        ],
+    )
+
+    # Area 4: Manage and secure Power BI
+    _add(
+        4,
+        [
+            (r"\b(?:row-level\s+security|\brls\b|object-level\s+security|\bols\b|userprincipalname|username\s*\(|manage\s+roles|view\s+as|dynamic\s+rls|sensitivity\s+label|microsoft\s+purview|endorsement|promoted|certified\s+dataset|data\s+protection)\b", 7.0),
+            (r"\b(?:workspace\s+role|admin\s+role|member\s+role|contributor\s+role|viewer\s+role|power\s+bi\s+app|audience|deployment\s+pipeline|scheduled\s+refresh|on-premises\s+data\s+gateway|personal\s+gateway|standard\s+gateway|gateway\s+cluster|data\s+source\s+credential|oauth2|single\s+sign-on|\bsso\b|subscriptions?)\b", 6.5),
+            (r"\b(?:build\s+permission|reshare|share\s+a\s+(?:report|dashboard|semantic\s+model)|usage\s+metrics|lineage\s+view|impact\s+analysis|tenant\s+setting|audit\s+log|semantic\s+model\s+settings|xmla\s+endpoint|premium\s+per\s+user|pro\s+license)\b", 5.5),
+        ],
+    )
+
+    best_area = max(scores, key=lambda k: (scores[k], k == 2))
+    if scores[best_area] == 0.0:
+        best_area = 1
+    return best_area, PL_300_SKILL_AREAS[best_area]
+
+
+def classify_az_900_skill_area(q: dict[str, Any]) -> tuple[int, str]:
+    """Deterministically map an AZ-900 question to Microsoft's 3 official skill areas."""
+    _, preamble, prompt = bsg.split_question_text(q.get("question_text", ""))
+    choices_txt = " ".join(
+        (c.get("text") or "") + " " + re.sub(r"<[^>]+>", " ", c.get("text_html") or "")
+        for c in (q.get("choices") or [])
+    )
+    mv_txt = str(q.get("most_voted_answer") or "")
+    comments_txt = " ".join((c.get("text") or "") for c in (q.get("comments") or [])[:2])
+    primary = f"{prompt} {choices_txt} {mv_txt}".lower()
+    secondary = comments_txt.lower()
+    if not preamble:
+        primary = f"{q.get('question_text', '')} {choices_txt} {mv_txt}".lower()
+
+    scores: dict[int, float] = {1: 0.0, 2: 0.0, 3: 0.0}
+
+    def _add(area: int, patterns: list[tuple[str, float]]) -> None:
+        for pat, weight in patterns:
+            if re.search(pat, primary, flags=re.IGNORECASE):
+                scores[area] += weight
+            elif re.search(pat, secondary, flags=re.IGNORECASE):
+                scores[area] += weight * 0.35
+
+    # Area 1: Describe cloud concepts
+    _add(
+        1,
+        [
+            (r"\b(?:capex|opex|capital\s+expenditure|operational\s+expenditure|consumption-based|fixed\s+cost|pay-as-you-go|economies\s+of\s+scale)\b", 7.0),
+            (r"\b(?:iaas|paas|saas|infrastructure\s+as\s+a\s+service|platform\s+as\s+a\s+service|software\s+as\s+a\s+service|shared\s+responsibility)\b", 7.0),
+            (r"\b(?:public\s+cloud|private\s+cloud|hybrid\s+cloud|multi-?cloud|cloud\s+computing|serverless\s+computing\s+benefit)\b", 6.5),
+            (r"\b(?:high\s+availability|scalability|elasticity|vertical\s+scaling|horizontal\s+scaling|fault\s+tolerance|disaster\s+recovery|reliability|predictability|agility|manageability|scale\s+up|scale\s+out)\b", 6.0),
+        ],
+    )
+
+    # Area 2: Describe Azure architecture and services
+    _add(
+        2,
+        [
+            (r"\b(?:availability\s+zone|region\s+pair|paired\s+region|sovereign\s+region|geography|resource\s+group|management\s+group|azure\s+subscription|azure\s+hierarchy|datacenter)\b", 6.5),
+            (r"\b(?:virtual\s+machine|vm\s+scale\s+set|virtual\s+desktop|azure\s+container\s+instance|\baci\b|azure\s+kubernetes|\baks\b|container\s+apps|app\s+service|azure\s+functions|logic\s+apps|vnet|virtual\s+network|subnet|vpn\s+gateway|expressroute|private\s+endpoint|public\s+ip|network\s+security\s+group|\bnsg\b|azure\s+dns|azure\s+bastion|load\s+balancer)\b", 6.5),
+            (r"\b(?:blob\s+storage|azure\s+files|queue\s+storage|table\s+storage|disk\s+storage|storage\s+account|hot\s+tier|cool\s+tier|cold\s+tier|archive\s+tier|\blrs\b|\bzrs\b|\bgrs\b|\bgzrs\b|\bra-grs\b|azcopy|storage\s+explorer|data\s+box|azure\s+file\s+sync)\b", 6.5),
+            (r"\b(?:microsoft\s+entra|azure\s+ad|active\s+directory|multi-factor|\bmfa\b|single\s+sign-on|\bsso\b|conditional\s+access|zero\s+trust|defense\s+in\s+depth|defender\s+for\s+cloud|ddos\s+protection|azure\s+firewall|key\s+vault|external\s+id|b2c|b2b)\b", 6.5),
+        ],
+    )
+
+    # Area 3: Describe Azure management and governance
+    _add(
+        3,
+        [
+            (r"\b(?:pricing\s+calculator|tco\s+calculator|total\s+cost\s+of\s+ownership|cost\s+management|azure\s+budget|resource\s+tag|tags?|reserved\s+instance|spot\s+vm|savings\s+plan|azure\s+hybrid\s+benefit|billing|sla\b|service-level\s+agreement|composite\s+sla)\b", 7.0),
+            (r"\b(?:azure\s+policy|initiative|resource\s+lock|read-only\s+lock|cannotdelete|canNotDelete|rbac|role-based\s+access|microsoft\s+purview|service\s+trust\s+portal|compliance\s+manager|azure\s+blueprints?|landing\s+zone|cloud\s+adoption\s+framework|caf|privacy\s+statement)\b", 7.0),
+            (r"\b(?:azure\s+portal|cloud\s+shell|azure\s+cli|azure\s+powershell|azure\s+arc|azure\s+resource\s+manager|\barm\b\s+template|bicep|infrastructure\s+as\s+code|\biac\b|azure\s+advisor|service\s+health|resource\s+health|azure\s+monitor|log\s+analytics|application\s+insights|activity\s+log)\b", 6.5),
+        ],
+    )
+
+    best_area = max(scores, key=lambda k: (scores[k], k == 2))
+    if scores[best_area] == 0.0:
+        best_area = 2
+    return best_area, AZ_900_SKILL_AREAS[best_area]
+
+
 def classify_generic_skill_area(q: dict[str, Any], skill_map: dict[int, str]) -> tuple[int, str]:
     """Classify a single-topic ('Exam A') or overflow-topic question into one of
     its official Microsoft Learn ``skill_map`` areas using domain & label tokens.
@@ -318,7 +469,7 @@ def detect_case_study_group(q: dict[str, Any]) -> tuple[str | None, str | None]:
         return None, None
     exam = (q.get("exam") or "").lower()
     m = re.search(
-        r"\b(Contoso(?:,\s*Ltd\.?)?|Fabrikam(?:\s+Inc\.?)?|Litware(?:,\s*Inc\.?)?|Tailspin\s+Toys|Northwind\s+Traders|Wide\s+World\s+Importers|Adatum(?:\s+Corporation)?|Relecloud)\b",
+        r"\b(Contoso(?:,\s*Ltd\.?)?|Fabrikam(?:\s+Inc\.?)?|Litware(?:,\s*Inc\.?)?|Tailspin\s+Toys|Northwind\s+Traders|Wide\s+World\s+Importers|Adatum(?:\s+Corporation)?|Relecloud|Tailwind\s+Traders|Proseware(?:,\s*Inc\.?)?|Adventure\s+Works|Alpine\s+Ski\s+House|Humongous\s+Insurance|Woodgrove\s+Bank|Margie'?s\s+Travel)\b",
         preamble,
     )
     if m:
@@ -443,6 +594,10 @@ def enrich_exam_records(exam: str, records: list[dict[str, Any]]) -> dict[str, i
                 area_id, area_label = t, DP_800_SKILL_AREAS[t]
             else:
                 area_id, area_label = classify_dp_800_skill_area(q)
+        elif exam == "pl-300":
+            area_id, area_label = classify_pl_300_skill_area(q)
+        elif exam == "az-900":
+            area_id, area_label = classify_az_900_skill_area(q)
         elif skill_map:
             t = int(q.get("topic") or 0)
             if has_multi_domain_topics and t in skill_map:
@@ -464,7 +619,7 @@ def enrich_exam_records(exam: str, records: list[dict[str, Any]]) -> dict[str, i
             stats["case_studies"] += 1
 
         # 4. Backfill remaining non-MCQ answers from substantive comments
-        if not q.get("choices") and not q.get("most_voted_answer"):
+        if not q.get("choices") and not q.get("most_voted_answer") and not (q.get("answer_exhibits") and q.get("most_voted_answer")):
             note, meta = _extract_community_note(q)
             if note and meta:
                 q["most_voted_answer"] = note

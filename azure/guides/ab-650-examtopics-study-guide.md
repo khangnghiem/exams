@@ -1,6 +1,6 @@
 # AB-650 Administering Microsoft 365 and AI Services Study Guide
 
-_60 questions generated from ExamTopics discussions._
+_62 questions generated from ExamTopics discussions._
 
 **Official Exam & Registration:** [Register for AB-650 on Microsoft Learn](https://learn.microsoft.com/en-us/credentials/certifications/ai-services-administrator-associate/?practice-assessment-type=certification)
 
@@ -9,8 +9,10 @@ _60 questions generated from ExamTopics discussions._
 - [Q1.1](#q1-1)
 - [Q1.2](#q1-2)
 - [Q1.3](#q1-3)
+- [Q1.4](#q1-4)
 - [Q1.5](#q1-5)
 - [Q1.6](#q1-6)
+- [Q1.7](#q1-7)
 - [Q1.8](#q1-8)
 - [Q1.9](#q1-9)
 - [Q1.10](#q1-10)
@@ -200,6 +202,25 @@ What should you use?
   Explanation:
   The Microsoft 365 Admin mobile app is built for administrators to monitor service health notifications, track active incidents, and manage tenant health from a mobile device. Intune apps and Authenticator do not provide service health monitoring capabilities.
 
+<a id="q1-4"></a>
+## Q1.4 (ID 1018749)
+
+HOTSPOT
+Your company has a Microsoft 365 subscription that contains the domains shown in the following exhibit.
+Use the drop-down menus to select the answer choice that completes each statement based on the information presented in the graphic.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ab-650/1018749_0.png)
+- Exhibit 2: ![Exhibit 2](../assets/exhibits/ab-650/1018749_1.png)
+
+_HOTSPOT — the original ExamTopics question expects you to mark areas on the exhibit above; the correct hotspot coordinates are not published._
+
+**Most voted:** Official ExamTopics answer key (see exhibit below)
+
+**Answer exhibits**
+- Answer Exhibit 1: ![Official answer key exhibit](../assets/exhibits/ab-650/1018749_ans_0.png)
+
 <a id="q1-5"></a>
 ## Q1.5 (ID 430867)
 
@@ -246,6 +267,26 @@ What should you configure?
 - **linux_admin** (1 upvotes [Most Recent, Selected Answer: A]): Update the Branch1 web proxy policy to allow required protocols for the hosts in *.cloud.microsoft.
   Explanation:
   Microsoft 365 Copilot requires persistent WebSocket (WSS) connections to endpoints under *.cloud.microsoft. Because HTTPS traffic already succeeds, the connectivity issue occurs at the proxy level where non-HTTP/1.1 protocol upgrades are restricted, requiring the Branch1 web proxy policy to explicitly allow the WebSocket protocol for *.cloud.microsoft.
+
+<a id="q1-7"></a>
+## Q1.7 (ID 1018752)
+
+You have a Microsoft 365 subscription that has an initial domain named contoso.onmicrosoft.com and two verified custom domains named contoso.com and fabrikam.com.
+The contoso.com domain is NOT the default domain. No users, groups, or applications reference contoso.com.
+The subscription contains the administrator accounts shown in the following table.
+You need to delete contoso.com by using an account that is assigned the minimum required Microsoft Entra role.
+Which account should you use?
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ab-650/1018752_0.png)
+
+⭕ **A.** [email protected]
+⭕ **B.** [email protected]
+⭕ **C.** [email protected]
+✅ **D.** [email protected]
+
+**Correct answer:** D
+**Most voted:** D
 
 <a id="q1-8"></a>
 ## Q1.8 (ID 430870)

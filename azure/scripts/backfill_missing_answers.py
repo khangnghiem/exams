@@ -40,10 +40,10 @@ TARGETS = [
     for slug in (
         "ai-500", "ab-100", "az-401",
         "ai-103", "ai-200", "ai-300",
-        "dp-600", "dp-700", "dp-750", "dp-800",
+        "dp-600", "dp-700", "dp-750", "dp-800", "pl-300",
         "ab-620", "ab-410", "ab-400", "ab-210", "ab-250", "ab-650", "ab-730", "ab-731", "sc-500",
         "gh-300", "gh-600", "gh-200", "gh-500", "gh-100", "gh-900",
-        "ai-901", "dp-900", "ab-900",
+        "az-900", "ai-901", "dp-900", "ab-900",
     )
 ]
 
@@ -84,6 +84,11 @@ CURATED_ANSWERS: dict[str, str] = {
     "421549": (
         "--kind: OpenAI\n"
         "Parameter: --encryption"
+    ),
+    # AI-300 Q3.66 (embedding categorization + LLM semantic similarity benchmarks)
+    "424451": (
+        "Embedding model benchmark: V-measure\n"
+        "General-purpose LLM benchmark: GptSimilarity"
     ),
     # DP-800 Q1.1 (Contoso FeedbackJson full-text + fuzzy similarity query)
     "404372": (
@@ -788,6 +793,7 @@ def process_file(
         for q in data
         if not q.get("choices")
         and (reprocess or not q.get("most_voted_answer"))
+        and not (q.get("answer_exhibits") and not q.get("comments"))
     ]
     logger.info(
         "%s: %d eligible non-MCQ questions (reprocess=%s, comments_unescaped=%d)",

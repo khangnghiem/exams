@@ -67,6 +67,7 @@ DEFAULT_EXAMS = (
     "dp-700",
     "dp-750",
     "dp-800",
+    "pl-300",
     "ab-620",
     "ab-410",
     "ab-400",
@@ -84,6 +85,7 @@ DEFAULT_EXAMS = (
     "gh-100",
     "gh-900",
     # Beginner / Fundamentals
+    "az-900",
     "ai-901",
     "dp-900",
     "ab-900",
@@ -161,12 +163,14 @@ class Question:
     question_type: str = "unknown"
     raw_html: str = ""
     exhibits: list[dict[str, Any]] = field(default_factory=list)
+    answer_exhibits: list[dict[str, Any]] = field(default_factory=list)
+    _backfill_source: dict[str, Any] | None = None
     drag_drop_items: list[Any] = field(default_factory=list)
     drag_drop_targets: list[Any] = field(default_factory=list)
     drag_drop_error: str | None = None
 
     def to_dict(self) -> dict[str, Any]:
-        return {
+        payload: dict[str, Any] = {
             "discussion_id": self.discussion_id,
             "exam": self.exam,
             "topic": self.topic,
@@ -186,6 +190,11 @@ class Question:
             "drag_drop_targets": list(self.drag_drop_targets),
             "drag_drop_error": self.drag_drop_error,
         }
+        if self.answer_exhibits:
+            payload["answer_exhibits"] = list(self.answer_exhibits)
+        if self._backfill_source is not None:
+            payload["_backfill_source"] = dict(self._backfill_source)
+        return payload
 
 
 def is_multiselect_prompt(question_text: str) -> bool:
@@ -767,6 +776,7 @@ class Crawler:
         start_page: int = 1,
         stop_after_empty_pages: int | None = None,
         rescan_list_pages: bool = False,
+        include_view_page_1: bool = True,
     ) -> None:
         self.output_dir = output_dir
         self.max_concurrent = max_concurrent
@@ -778,6 +788,8 @@ class Crawler:
         self.start_page = max(1, start_page)
         self.stop_after_empty_pages = stop_after_empty_pages
         self.rescan_list_pages = rescan_list_pages
+        self.include_view_page_1 = include_view_page_1
+        self._view_cards_cache: dict[str, list[dict[str, Any]]] = {}
         self.state: dict[str, Any] = self._load_state()
         self.client: httpx.AsyncClient | None = None
         self.sem = asyncio.Semaphore(max_concurrent)
@@ -1164,39 +1176,55 @@ class Crawler:
 
     async def _crawl_list_page(self, page: int) -> tuple[dict[str, list[dict[str, Any]]], int | None]:
         url = LIST_URL.format(page=page)
-        html = await self._fetch(url)
-        soup = BeautifulSoup(html, "html.parser")
-
         found: dict[str, list[dict[str, Any]]] = {exam: [] for exam in self.exams}
-        for a in soup.find_all("a", href=True):
-            href = str(a.get("href", "")).strip()
-            m = DISCUSSION_RE.match(href)
-            if not m:
-                continue
-            exam = m.group("exam").lower()
-            if exam not in self.exams:
-                continue
-            norm_path = m.group("path")
-            if not norm_path.endswith("/"):
-                norm_path += "/"
-            meta = {
-                "id": m.group("id"),
-                "exam": exam,
-                "topic": int(m.group("topic")),
-                "qnum": int(m.group("qnum")),
-                "path": norm_path,
-                "title": a.get_text(strip=True),
-            }
-            found[exam].append(meta)
+        last_page: int | None = None
+        for attempt in range(3):
+            html = await self._fetch(url)
+            soup = BeautifulSoup(html, "html.parser")
 
-        last_page = None
-        page_indicator = soup.find("span", class_="discussion-list-page-indicator")
-        if page_indicator:
-            m = re.search(r"of\s+<strong>(\d+)</strong>", str(page_indicator))
-            if m:
-                last_page = int(m.group(1))
+            all_discussion_links = 0
+            found = {exam: [] for exam in self.exams}
+            for a in soup.find_all("a", href=True):
+                href = str(a.get("href", "")).strip()
+                m = DISCUSSION_RE.match(href)
+                if not m:
+                    continue
+                all_discussion_links += 1
+                exam = m.group("exam").lower()
+                if exam not in self.exams:
+                    continue
+                norm_path = m.group("path")
+                if not norm_path.endswith("/"):
+                    norm_path += "/"
+                meta = {
+                    "id": m.group("id"),
+                    "exam": exam,
+                    "topic": int(m.group("topic")),
+                    "qnum": int(m.group("qnum")),
+                    "path": norm_path,
+                    "title": a.get_text(strip=True),
+                }
+                found[exam].append(meta)
 
-        return found, last_page
+            last_page = None
+            page_indicator = soup.find("span", class_="discussion-list-page-indicator")
+            if page_indicator:
+                m = re.search(r"of\s+<strong>(\d+)</strong>", str(page_indicator))
+                if m:
+                    last_page = int(m.group(1))
+
+            if all_discussion_links > 0 or last_page is not None:
+                return found, last_page
+
+            logger.warning(
+                "List page %d returned HTTP 200 with 0 discussion links and no page indicator (attempt %d/3); backing off",
+                page,
+                attempt + 1,
+            )
+            if attempt < 2:
+                await asyncio.sleep(3 * (attempt + 1) + random.uniform(0.5, 1.5))
+
+        raise RuntimeError(f"Soft-empty list page {page} (0 discussion links and no page indicator after 3 attempts)")
 
     async def discover_urls(self, max_pages: int | None = None) -> int:
         logger.info("Phase 1: Discovering discussion URLs for %s...", sorted(self.exams))
@@ -1265,7 +1293,7 @@ class Crawler:
                     raise outcome
 
                 found, detected_last = outcome
-                if detected_last and last_page is None:
+                if detected_last and (last_page is None or detected_last > last_page):
                     last_page = detected_last
                     self.state["total_list_pages"] = last_page
                     logger.info("Detected total discussion list pages: %d", last_page)
@@ -1311,37 +1339,78 @@ class Crawler:
             logger.info("  %s: %d", exam.upper(), len(self.state["urls_collected"].get(exam, [])))
         return total
 
-    async def _fetch_exam_view_enrichment(self, exam: str) -> dict[str, dict[str, Any]]:
-        """Fetch public page 1 of ``/exams/microsoft/{exam}/view/`` to harvest
-        official ``correct_answers`` and ``voted_answers_tally`` for its 10 cards.
-        """
-        url = EXAM_VIEW_URL.format(exam=exam)
-        enrichment: dict[str, dict[str, Any]] = {}
-        try:
-            html = await self._fetch(url)
-        except Exception as e:
-            logger.warning("Could not fetch exam view page %s: %s", url, e)
-            return enrichment
+    def _parse_exam_view_html(
+        self,
+        html: str,
+        exam: str,
+        view_url: str,
+    ) -> list[dict[str, Any]]:
+        """Parse public page 1 of ``/exams/microsoft/{exam}/view/``.
 
-        soup = BeautifulSoup(html, "html.parser")
-        for card in soup.select(".exam-question-card"):
+        Handles both legacy ``correct-hidden`` / ``voted-answers-tally`` markup
+        and 2026 ``.question-answer`` blocks (including official answer-key
+        images for non-MCQ HOTSPOT / DRAG DROP items).
+        """
+        soup = BeautifulSoup(html or "", "html.parser")
+        parsed_cards: list[dict[str, Any]] = []
+
+        for idx, card in enumerate(soup.select(".exam-question-card"), 1):
+            header = card.find("div", class_="card-header")
+            header_text = header.get_text(" ", strip=True) if header else ""
+            m_qnum = re.search(r"Question\s*#(\d+)", header_text, re.IGNORECASE)
+            qnum = int(m_qnum.group(1)) if m_qnum else idx
+
+            topic_el = card.find("span", class_="question-title-topic")
+            topic_text = topic_el.get_text(" ", strip=True) if topic_el else header_text
+            m_topic = re.search(r"Topic\s+(\d+)", topic_text, re.IGNORECASE) or re.search(
+                r"Topic\s+(\d+)", header_text, re.IGNORECASE
+            )
+            topic = int(m_topic.group(1)) if m_topic else 1
+
             q_body = card.find("div", class_="question-body")
+            raw_qid = str(q_body.get("data-id", "")).strip() if q_body else ""
+            qid = raw_qid if raw_qid not in PLACEHOLDER_QUESTION_IDS else f"{topic}00{qnum}"
+
             p = q_body.find("p", class_="card-text") if q_body else None
             if not p:
                 continue
-            stem_text = p.get_text(separator="\n", strip=True)
-            key = _normalize_stem_key(stem_text)
-            if not key:
-                continue
+            full_card_html = str(p.decode_contents())
 
-            correct_letters: list[str] = []
+            choices: list[Choice] = []
+            correct_answers: list[str] = []
             container = card.find("div", class_="question-choices-container")
             if container:
+                stem_html = full_card_html
                 for li in container.find_all("li", class_="multi-choice-item"):
-                    if "correct-hidden" in (li.get("class") or []):
-                        ls = li.find("span", class_="multi-choice-letter")
-                        if ls and ls.get("data-choice-letter"):
-                            correct_letters.append(str(ls.get("data-choice-letter")).strip().upper())
+                    letter_span = li.find("span", class_="multi-choice-letter")
+                    letter = (
+                        str(letter_span.get("data-choice-letter", "")).strip().upper()
+                        if letter_span
+                        else ""
+                    )
+                    text = html_lib.unescape(li.get_text(strip=True))
+                    text = re.sub(r"^[A-Z]\.\s*", "", text).strip()
+
+                    text_html = ""
+                    li_copy = BeautifulSoup(str(li), "html.parser").find("li")
+                    if li_copy is not None:
+                        chip = li_copy.find("span", class_="multi-choice-letter")
+                        if chip:
+                            chip.decompose()
+                        inner_raw = li_copy.decode_contents().strip()
+                        if RICH_CHOICE_HTML_RE.search(inner_raw):
+                            text_html = sanitize_exhibit_html(inner_raw)
+
+                    is_corr = "correct-hidden" in (li.get("class") or [])
+                    choices.append(
+                        Choice(letter=letter, text=text, correct=is_corr, text_html=text_html)
+                    )
+                    if is_corr and letter:
+                        correct_answers.append(letter)
+            else:
+                stem_html, choices = _extract_inline_choices(full_card_html)
+
+            valid_letters = {ch.letter.upper() for ch in choices if ch.letter}
 
             tally: list[dict[str, Any]] = []
             most_voted: str | None = None
@@ -1358,13 +1427,267 @@ class Crawler:
                     except json.JSONDecodeError:
                         pass
 
-            if correct_letters or tally or most_voted:
-                enrichment[key] = {
-                    "correct_answers": sorted(set(correct_letters)),
+            # 2026 .question-answer block parsing
+            answer_image_urls: list[str] = []
+            ans_text_fallback: str | None = None
+            ans_box = card.select_one(".question-answer")
+            if ans_box is not None:
+                for img in ans_box.find_all("img"):
+                    src = str(img.get("src", "")).strip()
+                    if src:
+                        answer_image_urls.append(_resolve_url(view_url, src))
+
+                ans_text = html_lib.unescape(re.sub(r"\s+", " ", ans_box.get_text(" ", strip=True))).strip()
+
+                # Official answer letters for MCQs
+                if choices and not correct_answers:
+                    m_corr_el = re.search(
+                        r"Correct\s+Answer\s*:\s*([A-Z](?:\s*(?:,|and|&|\s)\s*[A-Z])*)(?=\s*(?:Community\s+vote|$))",
+                        ans_text,
+                        re.IGNORECASE,
+                    )
+                    if m_corr_el:
+                        raw_letters = m_corr_el.group(1).strip()
+                        cand = _normalize_selected_letters(raw_letters, valid_letters)
+                        if cand:
+                            correct_answers = list(cand)
+                    else:
+                        strongs = ans_box.find_all("strong")
+                        for st in strongs:
+                            st_txt = st.get_text(" ", strip=True).strip()
+                            if "correct answer" in st_txt.lower():
+                                continue
+                            cand = _normalize_selected_letters(st_txt, valid_letters)
+                            if cand and re.fullmatch(r"[A-Za-z](?:\s*,\s*[A-Za-z]|[A-Za-z])*", st_txt):
+                                correct_answers = list(cand)
+                                break
+
+                # Community vote support line
+                if not most_voted:
+                    m_cv = re.search(
+                        r"Community\s+vote\s+currently\s+supports\s+Answer\s+([A-Z](?:\s*(?:,|and|&)\s*[A-Z]|[A-Z])*)",
+                        ans_text,
+                        re.IGNORECASE,
+                    )
+                    if m_cv:
+                        cand_mv = _normalize_selected_letters(
+                            m_cv.group(1), valid_letters if valid_letters else None
+                        )
+                        if cand_mv:
+                            most_voted = cand_mv
+
+                # Plain-text non-MCQ fallback when neither letters nor images are present
+                if not choices and not answer_image_urls and not most_voted:
+                    m_plain = re.search(
+                        r"Correct\s+Answer\s*:\s*(.+?)(?=\s*Community\s+vote|$)",
+                        ans_text,
+                        re.IGNORECASE,
+                    )
+                    if m_plain:
+                        cleaned_plain = m_plain.group(1).strip(" :-–—")
+                        if cleaned_plain:
+                            ans_text_fallback = cleaned_plain
+
+            if correct_answers:
+                correct_answers = sorted(set(correct_answers))
+                for ch in choices:
+                    ch.correct = ch.letter.upper() in correct_answers
+
+            if not most_voted and ans_text_fallback:
+                most_voted = ans_text_fallback
+
+            question_text = (
+                html_lib.unescape(
+                    BeautifulSoup(stem_html, "html.parser").get_text(separator="\n", strip=True)
+                )
+                if stem_html
+                else ""
+            )
+
+            question_type = infer_question_type(
+                question_text=question_text,
+                has_choices=bool(choices),
+                correct_answers=correct_answers,
+            )
+
+            parsed_cards.append(
+                {
+                    "discussion_id": f"view-{topic}-{qnum}",
+                    "exam": exam,
+                    "topic": topic,
+                    "question_number": qnum,
+                    "question_id": qid,
+                    "question_text": question_text,
+                    "choices": [asdict(ch) for ch in choices],
+                    "correct_answers": correct_answers,
                     "voted_answers_tally": tally,
                     "most_voted_answer": most_voted,
+                    "comments": [],
+                    "url": view_url,
+                    "question_type": question_type,
+                    "raw_html": stem_html,
+                    "exhibits": [],
+                    "answer_image_urls": answer_image_urls,
+                    "drag_drop_items": [],
+                    "drag_drop_targets": [],
+                    "drag_drop_error": None,
                 }
+            )
+
+        return parsed_cards
+
+    async def _fetch_exam_view_cards(self, exam: str) -> list[dict[str, Any]]:
+        """Fetch public page 1 of ``/exams/microsoft/{exam}/view/`` and download exhibits."""
+        if exam in self._view_cards_cache:
+            return self._view_cards_cache[exam]
+
+        view_url = EXAM_VIEW_URL.format(exam=exam)
+        try:
+            html = await self._fetch(view_url)
+        except Exception as e:
+            logger.warning("Could not fetch exam view page %s: %s", view_url, e)
+            self._view_cards_cache[exam] = []
+            return []
+
+        cards = self._parse_exam_view_html(html, exam, view_url)
+        if not cards:
+            self._view_cards_cache[exam] = []
+            return []
+
+        if self.client is not None:
+            for card in cards:
+                qid = str(card.get("question_id") or card.get("discussion_id"))
+                raw_html = str(card.get("raw_html") or "")
+                if raw_html:
+                    try:
+                        card["exhibits"] = await _extract_exhibits(
+                            raw_html,
+                            view_url,
+                            exam=exam,
+                            question_id=qid,
+                            client=self.client,
+                            sem=self.sem,
+                        )
+                    except Exception as e:
+                        logger.warning("View exhibit extraction failed for %s %s: %s", exam, qid, e)
+
+                if card.get("choices"):
+                    ch_objs = [
+                        Choice(
+                            letter=c.get("letter", ""),
+                            text=c.get("text", ""),
+                            correct=bool(c.get("correct")),
+                            text_html=c.get("text_html", ""),
+                        )
+                        for c in card["choices"]
+                    ]
+                    try:
+                        await _download_choice_images(
+                            ch_objs,
+                            view_url,
+                            exam=exam,
+                            question_id=qid,
+                            client=self.client,
+                            sem=self.sem,
+                        )
+                        card["choices"] = [asdict(c) for c in ch_objs]
+                    except Exception as e:
+                        logger.warning("View choice image download failed for %s %s: %s", exam, qid, e)
+
+                ans_urls = card.pop("answer_image_urls", [])
+                answer_exhibits: list[dict[str, Any]] = []
+                if ans_urls:
+                    target_dir = DEFAULT_EXHIBITS_DIR / exam
+                    for idx, orig_url in enumerate(ans_urls):
+                        ext = _guess_image_extension(orig_url)
+                        filename = f"{qid}_ans_{idx}{ext}"
+                        local_path = target_dir / filename
+                        rel_src = f"assets/exhibits/{exam}/{filename}"
+                        ok = await _download_one_image(self.client, self.sem, orig_url, local_path)
+                        answer_exhibits.append(
+                            {
+                                "kind": "image",
+                                "src": rel_src,
+                                "alt": "Official answer key exhibit",
+                                "original_url": orig_url,
+                                "local_path": rel_src,
+                                "downloaded": bool(ok),
+                            }
+                        )
+                if answer_exhibits:
+                    card["answer_exhibits"] = answer_exhibits
+                    if not card.get("choices") and not card.get("most_voted_answer"):
+                        card["most_voted_answer"] = "Official ExamTopics answer key (see exhibit below)"
+                        card["_backfill_source"] = {
+                            "confidence": "official_view_key",
+                            "upvotes": 0,
+                            "pattern": "exam_view_page_1",
+                        }
+                elif card.get("choices") and card.get("correct_answers") and not card.get("most_voted_answer"):
+                    card["most_voted_answer"] = "".join(card["correct_answers"])
+        else:
+            for card in cards:
+                card.pop("answer_image_urls", None)
+
+        self._view_cards_cache[exam] = cards
+        return cards
+
+    async def _fetch_exam_view_enrichment(self, exam: str) -> dict[str, dict[str, Any]]:
+        """Build stem-keyed enrichment map from public page 1 of ``/exams/microsoft/{exam}/view/``."""
+        enrichment: dict[str, dict[str, Any]] = {}
+        cards = await self._fetch_exam_view_cards(exam)
+        for card in cards:
+            key = _normalize_stem_key(str(card.get("question_text") or ""))
+            if not key:
+                continue
+            if (
+                card.get("correct_answers")
+                or card.get("voted_answers_tally")
+                or card.get("most_voted_answer")
+                or card.get("answer_exhibits")
+            ):
+                payload: dict[str, Any] = {
+                    "correct_answers": list(card.get("correct_answers") or []),
+                    "voted_answers_tally": list(card.get("voted_answers_tally") or []),
+                    "most_voted_answer": card.get("most_voted_answer"),
+                }
+                if card.get("answer_exhibits"):
+                    payload["answer_exhibits"] = list(card["answer_exhibits"])
+                if card.get("_backfill_source") is not None:
+                    payload["_backfill_source"] = dict(card["_backfill_source"])
+                enrichment[key] = payload
         return enrichment
+
+    async def harvest_public_view_cards(self, results: dict[str, list[dict[str, Any]]]) -> None:
+        """Append missing public page-1 ``/view/`` cards without overwriting discussion threads."""
+        if not self.include_view_page_1:
+            return
+        for exam in sorted(self.exams):
+            existing = self._load_existing_records(exam)
+            current_new = results.get(exam, [])
+            existing_slots = {
+                (int(r.get("topic", 0)), int(r.get("question_number", 0)))
+                for r in (existing + current_new)
+            }
+            cards = await self._fetch_exam_view_cards(exam)
+            added = 0
+            for card in cards:
+                slot = (int(card.get("topic", 0)), int(card.get("question_number", 0)))
+                if slot in existing_slots:
+                    continue
+                if not (card.get("question_text") or card.get("raw_html")):
+                    continue
+                if not (
+                    card.get("correct_answers")
+                    or card.get("most_voted_answer")
+                    or card.get("answer_exhibits")
+                ):
+                    continue
+                results.setdefault(exam, []).append(card)
+                existing_slots.add(slot)
+                added += 1
+            if added:
+                logger.info("Harvested %d public page-1 /view/ card(s) for %s", added, exam.upper())
 
     async def crawl_discussions(self) -> dict[str, list[dict[str, Any]]]:
         logger.info("Phase 2: Crawling individual discussions...")
@@ -1427,6 +1750,8 @@ class Crawler:
                     q.question_type = infer_question_type(
                         q.question_text, bool(q.choices), q.correct_answers
                     )
+                if enrich and enrich.get("answer_exhibits") and not q.answer_exhibits:
+                    q.answer_exhibits = list(enrich["answer_exhibits"])
 
                 results[exam].append(q.to_dict())
                 self.state["urls_processed"].add(meta["path"])
@@ -1528,6 +1853,7 @@ class Crawler:
             self.client = client
             await self.discover_urls(max_pages=max_list_pages)
             results = await self.crawl_discussions()
+            await self.harvest_public_view_cards(results)
             self.consolidate_json(results=results)
 
 
@@ -1560,6 +1886,11 @@ def main() -> None:
         "--rescan-list-pages",
         action="store_true",
         help="Re-scan list pages even if marked completed in state (useful for refreshing page 1..N)",
+    )
+    parser.add_argument(
+        "--skip-view-page-1",
+        action="store_true",
+        help="Skip harvesting missing public page-1 cards from /exams/microsoft/{exam}/view/",
     )
     parser.add_argument(
         "--merge-state-files",
@@ -1607,6 +1938,7 @@ def main() -> None:
         start_page=args.start_page,
         stop_after_empty_pages=args.stop_after_empty_pages,
         rescan_list_pages=args.rescan_list_pages,
+        include_view_page_1=not args.skip_view_page_1,
     )
     try:
         asyncio.run(crawler.run(max_list_pages=args.max_list_pages))

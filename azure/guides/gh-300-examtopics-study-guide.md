@@ -1,6 +1,6 @@
 # GH-300 GitHub Copilot Study Guide
 
-_103 questions generated from ExamTopics discussions._
+_107 questions generated from ExamTopics discussions._
 
 **Official Exam & Registration:** [Register for GH-300 on Microsoft Learn](https://learn.microsoft.com/en-us/credentials/certifications/github-copilot/?practice-assessment-type=certification)
 
@@ -18,6 +18,7 @@ _103 questions generated from ExamTopics discussions._
 - [Q1.10](#q1-10)
 - [Q1.11](#q1-11)
 - [Q1.12](#q1-12)
+- [Q1.13](#q1-13)
 - [Q2.1](#q2-1)
 - [Q2.2](#q2-2)
 - [Q2.3](#q2-3)
@@ -73,6 +74,7 @@ _103 questions generated from ExamTopics discussions._
 - [Q4.6](#q4-6)
 - [Q4.7](#q4-7)
 - [Q4.8](#q4-8)
+- [Q4.11](#q4-11)
 - [Q5.1](#q5-1)
 - [Q5.2](#q5-2)
 - [Q5.3](#q5-3)
@@ -109,6 +111,8 @@ _103 questions generated from ExamTopics discussions._
 - [Q7.9](#q7-9)
 - [Q7.10](#q7-10)
 - [Q7.12](#q7-12)
+- [Q7.19](#q7-19)
+- [Q7.23](#q7-23)
 
 <a id="q1-1"></a>
 ## Q1.1 (ID 311769)
@@ -388,6 +392,25 @@ What should developers consider when relying on GitHub Copilot for generating co
 - **damodarann** (3 upvotes [Selected Answer: D]): GitHub Copilot’s suggestions are based on statistical trends and may not always apply accurately to specific datasets.
 - **amatoug** (3 upvotes [Selected Answer: D]): I think D is the best answer
 - **Michael2023** (1 upvotes [Most Recent, Selected Answer: D]): Best option is D. The other options arent really satisfying the question.
+
+<a id="q1-13"></a>
+## Q1.13 (ID 439958)
+
+You have a GitHub Enterprise Cloud Organization that uses GitHub Copilot in an IDE and during pull request reviews.
+The developers at your company frequently apply GitHub Copilot-suggested changes to application code before they commit and merge the changes.
+You need to ensure that the company’s engineering policy aligns with GitHub terms for Copilot output.
+Which statement should you include in the policy?
+
+✅ **A.** GitHub does not own Copilot suggestions, and developers are responsible for reviewing and deciding whether to include the suggestions in their code.
+⭕ **B.** GitHub and the user share ownership of Copilot suggestions, and responsibility is shared when the suggestions are accepted.
+⭕ **C.** GitHub does not own Copilot suggestions, and the responsibility for those suggestions transfers to GitHub when they are generated from repository code.
+⭕ **D.** GitHub owns Copilot suggestions until the suggestions are committed to a repository, and the repository owner becomes responsible after the commit.
+
+**Correct answer:** A
+**Most voted:** A
+
+### Top explanations
+- **sameul** (2 upvotes [Most Recent, Selected Answer: A]): cause it's obvious
 
 <a id="q2-1"></a>
 ## Q2.1 (ID 311394)
@@ -1620,6 +1643,27 @@ Which of the following describes role prompting?
   “Act as a senior Python developer and review this function for performance issues.”
 - **zapi** (1 upvotes [Selected Answer: B]): Your personal role doestn't matter for the prompt. The role you want copilot to take is important. So it's B.
 
+<a id="q4-11"></a>
+## Q4.11 (ID 439959)
+
+HOTSPOT
+You are working in an interactive GitHub Copilot CLI session.
+You have a file named src/app.js.
+The file contains code that causes an error.
+You need to ensure that GitHub Copilot corrects the code and uses the content of src/app.js as context.
+How should you complete the prompt? To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/gh-300/439959_0.png)
+
+_HOTSPOT — the original ExamTopics question expects you to mark areas on the exhibit above; the correct hotspot coordinates are not published._
+
+**Most voted:** The answer is likely incorrect - user is supposed to be asking to fix, not analyze, explain, or optimize + referece to the file should be prefixed sith @
+
+### Top explanations
+- **v399015** (2 upvotes [Most Recent]): The answer is likely incorrect - user is supposed to be asking to fix, not analyze, explain, or optimize + referece to the file should be prefixed sith @
+
 <a id="q5-1"></a>
 ## Q5.1 (ID 314069)
 
@@ -2407,3 +2451,67 @@ What GitHub Copilot feature can be configured at the organization level to preve
 
 ### Top explanations
 - **LazLol74** (2 upvotes [Most Recent, Selected Answer: C]): This feature is also referred to in GitHub settings as “Suggestions matching public code”. It can be configured at the organization level to control whether Copilot should allow or block suggestions that match publicly available code.
+
+<a id="q7-19"></a>
+## Q7.19 (ID 439966)
+
+HOTSPOT
+You have a GitHub repository named repo1 that uses GitHub Secret Protection and has generic secret detection enabled. repo1 has the following structure:
+app.py contains the following code:
+backup.txt contains the following:
+temporary password for vendor portal: Vendor#7781
+web.js contains the following code:
+docs/incident.md contains the following:
+The old test password was Password123! and was removed from production last week.
+A developer at your company pastes Spring2025! from backup.txt into a GitHub issue named Issue1.
+The security team at your company reviews the generic alerts list on the Secret scanning alerts page and closes verified false positives by selecting False positive on the GitHub UI.
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/gh-300/439966_0.png)
+- Exhibit 2: ![Exhibit 2](../assets/exhibits/gh-300/439966_1.png)
+- Exhibit 3: ![Exhibit 3](../assets/exhibits/gh-300/439966_2.png)
+- Exhibit 4: ![Exhibit 4](../assets/exhibits/gh-300/439966_3.png)
+
+_HOTSPOT — the original ExamTopics question expects you to mark areas on the exhibit above; the correct hotspot coordinates are not published._
+
+**Most voted:**
+- Yes
+- Yes
+- No
+
+### Top explanations
+- **Wasamela** (1 upvotes [Most Recent]): Correct answer should be:
+  Yes
+  Yes
+  No
+
+<a id="q7-23"></a>
+## Q7.23 (ID 439974)
+
+HOTSPOT
+You have a GitHub repository that contains application code and a folder named designs that stores proprietary architecture documents.
+You use a GitHub Copilot cloud agent on github.com to troubleshoot issues and create pull requests. Some agent tasks run tests that require an API key at runtime.
+You need to ensure that Copilot can complete the tasks, while handling sensitive repository content and secrets responsibly. The solution must meet the following requirements:
+•	Prevent proprietary documents from influencing Copilot suggestions, while preserving access to the application source files.
+•	Provide the API key to the Copilot cloud agent at runtime.
+What should you do for each requirement? To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/gh-300/439974_0.png)
+
+_HOTSPOT — the original ExamTopics question expects you to mark areas on the exhibit above; the correct hotspot coordinates are not published._
+
+**Most voted:**
+- Prevent proprietary documents from influencing Copilot suggestions, while preserving access to the application source files:
+- Configure content exclusions for the designs path.
+- Provide the API key to the Copilot cloud agent at runtime: Add the secrets to the copilot environment.
+
+### Top explanations
+- **Wasamela** (1 upvotes [Most Recent]): Correct answer should be:
+  Prevent proprietary documents from influencing Copilot suggestions, while preserving access to the application source files:
+  Configure content exclusions for the designs path.
+  Provide the API key to the Copilot cloud agent at runtime:
+  Add the secrets to the copilot environment.

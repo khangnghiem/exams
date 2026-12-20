@@ -5163,6 +5163,107 @@
     }
   },
   {
+    "discussion_id": "433247",
+    "exam": "ab-100",
+    "topic": 1,
+    "question_number": 46,
+    "question_id": "433247",
+    "question_text": "Your company has a business solution that uses Microsoft Dynamics 365 Customer Service and Power Platform.\nYou plan to design an AI strategy for the business solution.\nYou need to recommend a process that supports the adoption of AI solutions and includes steps for managing, securing, and governing AI workloads.\nWhat should you include in the recommendation?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "Microsoft Power Platform Center of Excellence (CoE)",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "Microsoft Cloud Adoption Framework for Azure",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "Success by Design",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "Microsoft Foundry Control Plane",
+        "correct": false,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "voted_answers_tally": [
+      {
+        "voted_answers": "B",
+        "vote_count": 2,
+        "is_most_voted": true
+      },
+      {
+        "voted_answers": "A",
+        "vote_count": 1,
+        "is_most_voted": false
+      }
+    ],
+    "most_voted_answer": "B",
+    "comments": [
+      {
+        "comment_id": "1815486",
+        "author": "Wasamela",
+        "date_title": "December 18, 2026 02:30 pm",
+        "text": "Microsoft Cloud Adoption Framework for Azure provides a  step-by-step path for AI adoption that includes stages and standards for governing, securing, and managing AI workloads.",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent",
+          "Selected Answer: B"
+        ],
+        "selected_answer": "B",
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "1815252",
+        "author": "JimmyC",
+        "date_title": "December 17, 2026 04:26 am",
+        "text": "The correct answer is B. Microsoft Cloud Adoption Framework for Azure.\nWhy this is correct:\n* End-to-end AI adoption process: The Microsoft Cloud Adoption Framework for Azure (CAF) includes dedicated AI adoption guidance organized into structured lifecycle phases—explicitly covering strategy, planning, readiness, adoption, and ongoing steps for managing, securing, and governing AI workloads across the organization.\nWhy the other options are incorrect:\n* A. Microsoft Power Platform Center of Excellence (CoE): Provides a starter kit of tools and templates for monitoring and administering Power Platform apps/environments, rather than a comprehensive process for enterprise AI strategy and workload adoption.\n* C. Success by Design: A Microsoft implementation methodology focused on delivering Dynamics 365 and Power Platform projects successfully, not an AI adoption and governance framework.\n* D. Microsoft Foundry Control Plane: A platform capability for monitoring and governing deployed models and agents in Microsoft Foundry, rather than a business-level adoption process.",
+        "upvotes": 2,
+        "badges": [
+          "Selected Answer: B"
+        ],
+        "selected_answer": "B",
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "1811376",
+        "author": "awees",
+        "date_title": "November 23, 2026 05:21 pm",
+        "text": "The question requires a process that supports AI adoption within an environment using Dynamics 365 Customer Service and Power Platform, while covering management, security, and governance of AI workloads. So, naturally the answer is A.",
+        "upvotes": 2,
+        "badges": [
+          "Selected Answer: A"
+        ],
+        "selected_answer": "A",
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/433247-exam-ab-100-topic-1-question-46-discussion/",
+    "question_type": "single",
+    "raw_html": "\r\n                  Your company has a business solution that uses Microsoft Dynamics 365 Customer Service and Power Platform.<br>\n<br/>\nYou plan to design an AI strategy for the business solution.<br/>\n<br/>\nYou need to recommend a process that supports the adoption of AI solutions and includes steps for managing, securing, and governing AI workloads.<br/>\n<br/>\nWhat should you include in the recommendation?",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 1,
+    "skill_area_label": "Plan AI-powered business solutions"
+  },
+  {
     "discussion_id": "384389",
     "exam": "ab-100",
     "topic": 2,
@@ -13734,6 +13835,127 @@
     "url": "https://www.examtopics.com/discussions/microsoft/view/433236-exam-ab-100-topic-3-question-47-discussion/",
     "question_type": "single",
     "raw_html": "\r\n                  Your company extends Copilot capabilities in Microsoft Dynamics 365 Finance.<br>\n<br/>\nYou plan to use Azure DevOps for application lifecycle management (ALM).<br/>\n<br/>\nYou need to recommend a management solution for the ALM process.<br/>\n<br/>\nWhat should you include in the recommendation?",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 3,
+    "skill_area_label": "Deploy AI-powered business solutions"
+  },
+  {
+    "discussion_id": "433386",
+    "exam": "ab-100",
+    "topic": 3,
+    "question_number": 48,
+    "question_id": "433386",
+    "question_text": "HOTSPOT\nYour company is deploying customer support agents in Microsoft Foundry for a claims business group that uses sensitive grounding data. The group has a production project that connects to a data source by using a project-scoped connection that uses Microsoft Entra pass-through authentication.\nThe solution has the following requirements:\n•\tFor grounding data changes, the company must log data ingestion events, sensitivity label changes, and data movement across geographical regions. Audit records must preserve traceability for investigations, and only capture metadata.\n•\tThe solution must use a DataZone deployment in a Foundry resource located in the United States for the Azure Direct Model of the production project.\n•\tPrompts and responses must only be processed within the United States.\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.\nNOTE: Each correct selection is worth one point.",
+    "choices": [],
+    "correct_answers": [],
+    "voted_answers_tally": [],
+    "most_voted_answer": "Yes / No / Yes matches my answers",
+    "comments": [
+      {
+        "comment_id": "1815385",
+        "author": "JimmyC",
+        "date_title": "December 18, 2026 02:12 am",
+        "text": "Yes / No / Yes matches my answers",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent"
+        ],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/433386-exam-ab-100-topic-3-question-48-discussion/",
+    "question_type": "hotspot",
+    "raw_html": "\r\n                  HOTSPOT<br>\n<br/>\r\nYour company is deploying customer support agents in Microsoft Foundry for a claims business group that uses sensitive grounding data. The group has a production project that connects to a data source by using a project-scoped connection that uses Microsoft Entra pass-through authentication.<br/>\n<br/>\r\nThe solution has the following requirements:<br/>\n<br/>\r\n•\tFor grounding data changes, the company must log data ingestion events, sensitivity label changes, and data movement across geographical regions. Audit records must preserve traceability for investigations, and only capture metadata.<br/>\r\n•\tThe solution must use a DataZone deployment in a Foundry resource located in the United States for the Azure Direct Model of the production project.<br/>\r\n•\tPrompts and responses must only be processed within the United States.<br/>\n<br/>\r\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.<br/>\n<br/>\r\nNOTE: Each correct selection is worth one point.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/ab-100/image71.png\"/><br/>\n</br>",
+    "exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/ab-100/433386_0.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/ab-100/image71.png",
+        "local_path": "assets/exhibits/ab-100/433386_0.png",
+        "downloaded": true
+      }
+    ],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "_backfill_source": {
+      "comment_id": "1815385",
+      "score": 109.0,
+      "pattern": "loose:yes_no_comma_list",
+      "upvotes": 1
+    },
+    "skill_area": 3,
+    "skill_area_label": "Deploy AI-powered business solutions"
+  },
+  {
+    "discussion_id": "433254",
+    "exam": "ab-100",
+    "topic": 3,
+    "question_number": 49,
+    "question_id": "433254",
+    "question_text": "Your company has an AI solution that uses a Microsoft Copilot Studio agent.\nYou need to analyze user feedback to the agent responses.\nWhich metric should you use?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "survey results",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "reactions",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "conversation outcomes",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "tool use",
+        "correct": false,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "voted_answers_tally": [
+      {
+        "voted_answers": "B",
+        "vote_count": 1,
+        "is_most_voted": true
+      }
+    ],
+    "most_voted_answer": "B",
+    "comments": [
+      {
+        "comment_id": "1812100",
+        "author": "rockmonster",
+        "date_title": "November 28, 2026 12:51 am",
+        "text": "The Reactions section shows user feedback gathered from reactions to agent responses. The chart counts the number of times users selected either the thumbs up (positive) or thumbs down (negative) buttons available on each response they received from your agent.\nhttps://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-improve-agent-effectiveness",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent",
+          "Selected Answer: B"
+        ],
+        "selected_answer": "B",
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/433254-exam-ab-100-topic-3-question-49-discussion/",
+    "question_type": "single",
+    "raw_html": "\r\n                  Your company has an AI solution that uses a Microsoft Copilot Studio agent.<br>\n<br/>\nYou need to analyze user feedback to the agent responses.<br/>\n<br/>\nWhich metric should you use?",
     "exhibits": [],
     "drag_drop_items": [],
     "drag_drop_targets": [],

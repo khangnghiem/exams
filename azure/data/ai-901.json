@@ -863,6 +863,52 @@
     "skill_area_label": "Implement AI solutions by using Microsoft Foundry"
   },
   {
+    "discussion_id": "view-1-10",
+    "exam": "ai-901",
+    "topic": 1,
+    "question_number": 10,
+    "question_id": "1003604",
+    "question_text": "HOTSPOT\nSelect the answer that correctly completes the sentence.",
+    "choices": [],
+    "correct_answers": [],
+    "voted_answers_tally": [],
+    "most_voted_answer": "Official ExamTopics answer key (see exhibit below)",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/ai-901/view/",
+    "question_type": "hotspot",
+    "raw_html": "                     HOTSPOT<br/>\nSelect the answer that correctly completes the sentence.<br/>\n<img src=\"https://img.examtopics.com/ai-901/image11.png\" title=\"image11\"/>",
+    "exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/ai-901/1003604_0.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/ai-901/image11.png",
+        "local_path": "assets/exhibits/ai-901/1003604_0.png",
+        "downloaded": true
+      }
+    ],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "answer_exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/ai-901/1003604_ans_0.png",
+        "alt": "Official answer key exhibit",
+        "original_url": "https://img.examtopics.com/ai-901/image12.png",
+        "local_path": "assets/exhibits/ai-901/1003604_ans_0.png",
+        "downloaded": true
+      }
+    ],
+    "_backfill_source": {
+      "confidence": "official_view_key",
+      "upvotes": 0,
+      "pattern": "exam_view_page_1"
+    },
+    "skill_area": 2,
+    "skill_area_label": "Implement AI solutions by using Microsoft Foundry"
+  },
+  {
     "discussion_id": "415691",
     "exam": "ai-901",
     "topic": 1,
@@ -1928,6 +1974,61 @@
     "skill_area_label": "Identify AI concepts and capabilities"
   },
   {
+    "discussion_id": "415709",
+    "exam": "ai-901",
+    "topic": 1,
+    "question_number": 29,
+    "question_id": "415709",
+    "question_text": "HOTSPOT\nSelect the answer that correctly completes the sentence.",
+    "choices": [],
+    "correct_answers": [],
+    "voted_answers_tally": [],
+    "most_voted_answer": null,
+    "comments": [
+      {
+        "comment_id": "1815089",
+        "author": "Magster",
+        "date_title": "December 16, 2026 01:52 pm",
+        "text": "Asynchronous:\nWhen you send content to Azure Content Understanding, the analyze request starts a long-running job and returns right away with an operation ID. It does not return the results in that first response.\nYou then check that operation until its status shows it has finished, and then you get the results. That submit-then-poll pattern is what makes it asynchronous.\nThe service works this way because it handles documents, images, audio and video, and those can take a while to process.",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent"
+        ],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/415709-exam-ai-901-topic-1-question-29-discussion/",
+    "question_type": "hotspot",
+    "raw_html": "\r\n                  HOTSPOT<br>\nSelect the answer that correctly completes the sentence.<br/>\n<img src=\"https://img.examtopics.com/ai-901/image39.png\" title=\"image39\"/><br/>\n</br>",
+    "exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/ai-901/415709_0.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/ai-901/image39.png",
+        "local_path": "assets/exhibits/ai-901/415709_0.png",
+        "downloaded": true
+      }
+    ],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "answer_exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/ai-901/1003604_ans_0.png",
+        "alt": "Official answer key exhibit",
+        "original_url": "https://img.examtopics.com/ai-901/image12.png",
+        "local_path": "assets/exhibits/ai-901/1003604_ans_0.png",
+        "downloaded": true
+      }
+    ],
+    "skill_area": 1,
+    "skill_area_label": "Identify AI concepts and capabilities"
+  },
+  {
     "discussion_id": "415710",
     "exam": "ai-901",
     "topic": 1,
@@ -2011,6 +2112,67 @@
     "skill_area_label": "Implement AI solutions by using Microsoft Foundry"
   },
   {
+    "discussion_id": "415711",
+    "exam": "ai-901",
+    "topic": 1,
+    "question_number": 31,
+    "question_id": "415711",
+    "question_text": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.\nNOTE: Each correct selection is worth one point.",
+    "choices": [],
+    "correct_answers": [],
+    "voted_answers_tally": [],
+    "most_voted_answer": "No, Yes, Yes",
+    "comments": [
+      {
+        "comment_id": "1811172",
+        "author": "aothman",
+        "date_title": "November 22, 2026 10:40 am",
+        "text": "No, Yes, Yes\nContent Understanding can analyze only PDF documents: No. It's a multimodal service. It handles documents (PDF, Office files, images of documents), standalone images, audio and video.\nResults are returned in the JSON format: Yes. The analyze API returns a structured JSON response with the extracted fields, confidence scores and content. Document and text content inside that JSON is also given as Markdown.\nIt can extract structured fields from documents and forms by using OCR to read text: Yes. For documents it runs OCR and layout analysis to read the text. It then applies a schema, either from a prebuilt analyzer or one you define, to pull out structured fields such as invoice number, date or totals.",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent"
+        ],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/415711-exam-ai-901-topic-1-question-31-discussion/",
+    "question_type": "hotspot",
+    "raw_html": "\r\n                  HOTSPOT<br>\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.<br/>\nNOTE: Each correct selection is worth one point.<br/>\n<img src=\"https://img.examtopics.com/ai-901/image41.png\" title=\"image41\"/><br/>\n</br>",
+    "exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/ai-901/415711_0.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/ai-901/image41.png",
+        "local_path": "assets/exhibits/ai-901/415711_0.png",
+        "downloaded": true
+      }
+    ],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "answer_exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/ai-901/1003600_ans_0.png",
+        "alt": "Official answer key exhibit",
+        "original_url": "https://img.examtopics.com/ai-901/image6.png",
+        "local_path": "assets/exhibits/ai-901/1003600_ans_0.png",
+        "downloaded": true
+      }
+    ],
+    "_backfill_source": {
+      "comment_id": "1811172",
+      "score": 122.0,
+      "pattern": "loose:label_pair",
+      "upvotes": 1
+    },
+    "skill_area": 1,
+    "skill_area_label": "Identify AI concepts and capabilities"
+  },
+  {
     "discussion_id": "415712",
     "exam": "ai-901",
     "topic": 1,
@@ -2060,6 +2222,70 @@
     },
     "skill_area": 1,
     "skill_area_label": "Identify AI concepts and capabilities"
+  },
+  {
+    "discussion_id": "415713",
+    "exam": "ai-901",
+    "topic": 1,
+    "question_number": 33,
+    "question_id": "415713",
+    "question_text": "You have a Microsoft Foundry project that contains an agent named Agent1.\nYou need to ensure that Agent1 always calls an Azure function when the agent responds to user input.\nTo what should you set tool_choice for Agent1?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "required",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "auto",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "none",
+        "correct": false,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "voted_answers_tally": [
+      {
+        "voted_answers": "A",
+        "vote_count": 1,
+        "is_most_voted": true
+      }
+    ],
+    "most_voted_answer": "A",
+    "comments": [
+      {
+        "comment_id": "1811721",
+        "author": "VladThe",
+        "date_title": "November 25, 2026 09:37 pm",
+        "text": "required - the model must call a tool(function) at every response",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent",
+          "Selected Answer: A"
+        ],
+        "selected_answer": "A",
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/415713-exam-ai-901-topic-1-question-33-discussion/",
+    "question_type": "single",
+    "raw_html": "\r\n                  You have a Microsoft Foundry project that contains an agent named Agent1.<br>\nYou need to ensure that Agent1 always calls an Azure function when the agent responds to user input.<br/>\nTo what should you set tool_choice for Agent1?",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 2,
+    "skill_area_label": "Implement AI solutions by using Microsoft Foundry"
   },
   {
     "discussion_id": "415715",
@@ -2421,6 +2647,76 @@
       "pattern": "explicit_pattern",
       "upvotes": 1
     },
+    "skill_area": 2,
+    "skill_area_label": "Implement AI solutions by using Microsoft Foundry"
+  },
+  {
+    "discussion_id": "415728",
+    "exam": "ai-901",
+    "topic": 1,
+    "question_number": 48,
+    "question_id": "415728",
+    "question_text": "You need to convert written customer notifications into natural-sounding spoken audio that can be played over a phone system.\nWhich Azure Speech in Foundry Tools capability should you use?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "speech recognition",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "speech synthesis",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "speaker recognition",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "speech translation",
+        "correct": false,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "voted_answers_tally": [
+      {
+        "voted_answers": "B",
+        "vote_count": 1,
+        "is_most_voted": true
+      }
+    ],
+    "most_voted_answer": "B",
+    "comments": [
+      {
+        "comment_id": "1813096",
+        "author": "Zarzarel",
+        "date_title": "December 05, 2026 01:31 pm",
+        "text": "Capability :\tPurpose\nSpeech recognition :\tSpeech → Text\nSpeech synthesis\t: Text → Speech\nSpeaker recognition  :\tIdentifies or verifies a speaker.\nSpeech translation :\tTranslates spoken language.",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent",
+          "Selected Answer: B"
+        ],
+        "selected_answer": "B",
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/415728-exam-ai-901-topic-1-question-48-discussion/",
+    "question_type": "single",
+    "raw_html": "\r\n                  You need to convert written customer notifications into natural-sounding spoken audio that can be played over a phone system.<br>\nWhich Azure Speech in Foundry Tools capability should you use?",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
     "skill_area": 2,
     "skill_area_label": "Implement AI solutions by using Microsoft Foundry"
   },
@@ -2995,6 +3291,78 @@
     "skill_area_label": "Identify AI concepts and capabilities"
   },
   {
+    "discussion_id": "426707",
+    "exam": "ai-901",
+    "topic": 1,
+    "question_number": 71,
+    "question_id": "426707",
+    "question_text": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.\nNOTE: Each correct selection is worth one point.",
+    "choices": [],
+    "correct_answers": [],
+    "voted_answers_tally": [],
+    "most_voted_answer": "Yes, No, Yes",
+    "comments": [
+      {
+        "comment_id": "1813695",
+        "author": "chetanpatil_2184",
+        "date_title": "December 08, 2026 07:10 am",
+        "text": "Yes: Multimodal models can process both text and images, unlike text-only models.\nYes: Microsoft Foundry supports providing images through file uploads or publicly accessible image URLs.\nYes: Supported multimodal models can analyse multiple images within a single prompt.",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent"
+        ],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "1811177",
+        "author": "aothman",
+        "date_title": "November 22, 2026 11:08 am",
+        "text": "Yes, No, Yes\nTo process prompts that contain images, you must deploy a multimodal generative AI model: Yes. To handle prompts that include images, you need to deploy a multimodal model, meaning one that accepts image input as well as text.\nIn the Foundry playground, you can provide an image by uploading a local file or by specifying a publicly accessible URL: No. The playground lets you attach an image from your computer. In the chat playground, you upload an image from a local file and add text to the message. The portal steps describe the same thing: select the attachment button, then Upload image, and choose your image. Providing an image as a URL is something you do in code through the API, not in the playground. The \"or by URL\" part is what makes this statement false.\nA multimodal model can interpret multiple images included in a single prompt: Yes. The message content can be an array containing text and images, each given as a publicly accessible URL or a base64-encoded image. There is a limit of 10 images per chat request.\nReferences:\nhttps://learn.microsoft.com/en-us/training/modules/develop-generative-ai-vision-apps/2-deploy-multimodal-model\nhttps://learn.microsoft.com/en-us/azure/ai-foundry/openai/how-to/gpt-with-vision",
+        "upvotes": 2,
+        "badges": [],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/426707-exam-ai-901-topic-1-question-71-discussion/",
+    "question_type": "hotspot",
+    "raw_html": "\r\n                  HOTSPOT<br>\n<br/>\r\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.<br/>\n<br/>\r\nNOTE: Each correct selection is worth one point.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/ai-901/image77.png\"/><br/>\n</br>",
+    "exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/ai-901/426707_0.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/ai-901/image77.png",
+        "local_path": "assets/exhibits/ai-901/426707_0.png",
+        "downloaded": true
+      }
+    ],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "answer_exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/ai-901/1003600_ans_0.png",
+        "alt": "Official answer key exhibit",
+        "original_url": "https://img.examtopics.com/ai-901/image6.png",
+        "local_path": "assets/exhibits/ai-901/1003600_ans_0.png",
+        "downloaded": true
+      }
+    ],
+    "_backfill_source": {
+      "comment_id": "1811177",
+      "score": 124.0,
+      "pattern": "loose:label_pair",
+      "upvotes": 2
+    },
+    "skill_area": 1,
+    "skill_area_label": "Identify AI concepts and capabilities"
+  },
+  {
     "discussion_id": "426733",
     "exam": "ai-901",
     "topic": 1,
@@ -3552,6 +3920,57 @@
     "drag_drop_error": null,
     "_backfill_source": {
       "comment_id": "1801237",
+      "score": 110.0,
+      "pattern": "explicit_pattern",
+      "upvotes": 1
+    },
+    "skill_area": 1,
+    "skill_area_label": "Identify AI concepts and capabilities"
+  },
+  {
+    "discussion_id": "430909",
+    "exam": "ai-901",
+    "topic": 1,
+    "question_number": 143,
+    "question_id": "430909",
+    "question_text": "DRAG DROP\nYou are designing a system that will generate insurance quotes automatically.\nMatch the Microsoft responsible AI principles to the appropriate requirements.\nTo answer, drag the appropriate principle from the column on the left to its requirement on the right. Each principle may be used once, more than once, or not at all.\nNOTE: Each correct match is worth one point.",
+    "choices": [],
+    "correct_answers": [],
+    "voted_answers_tally": [],
+    "most_voted_answer": "About first definition I believe the correct answer is Accountability, not Transparency. Transparency is about explaining AI decisions to end users and making the system's behavior understandable to them. In this scenario, the reasoning behind each quote is recorded so that staff can review, audit, and justify the decision-making process. This creates an...",
+    "comments": [
+      {
+        "comment_id": "1811546",
+        "author": "Feliphus",
+        "date_title": "November 24, 2026 08:23 pm",
+        "text": "About first definition I believe the correct answer is Accountability, not Transparency. Transparency is about explaining AI decisions to end users and making the system's behavior understandable to them. In this scenario, the reasoning behind each quote is recorded so that staff can review, audit, and justify the decision-making process. This creates an audit trail and enables human oversight, which are key aspects of Accountability rather than Transparency.\nNo comments for the other two definitions",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent"
+        ],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/430909-exam-ai-901-topic-1-question-143-discussion/",
+    "question_type": "drag_drop",
+    "raw_html": "\r\n                  DRAG DROP<br>\n<br/>\r\nYou are designing a system that will generate insurance quotes automatically.<br/>\n<br/>\r\nMatch the Microsoft responsible AI principles to the appropriate requirements.<br/>\n<br/>\r\nTo answer, drag the appropriate principle from the column on the left to its requirement on the right. Each principle may be used once, more than once, or not at all.<br/>\n<br/>\r\nNOTE: Each correct match is worth one point.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/ai-901/image156.png\"/><br/>\n</br>",
+    "exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/ai-901/430909_0.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/ai-901/image156.png",
+        "local_path": "assets/exhibits/ai-901/430909_0.png",
+        "downloaded": true
+      }
+    ],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": "drag-drop UI is rendered as a single image (see exhibit)",
+    "_backfill_source": {
+      "comment_id": "1811546",
       "score": 110.0,
       "pattern": "explicit_pattern",
       "upvotes": 1

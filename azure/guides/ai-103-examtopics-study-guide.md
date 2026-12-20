@@ -1,6 +1,6 @@
 # AI-103 Developing AI Apps and Agents on Azure Study Guide
 
-_161 questions generated from ExamTopics discussions._
+_168 questions generated from ExamTopics discussions._
 
 **Official Exam & Registration:** [Register for AI-103 on Microsoft Learn](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/?practice-assessment-type=certification)
 
@@ -164,9 +164,16 @@ _161 questions generated from ExamTopics discussions._
 - [Q1.159](#q1-159)
 - [Q1.160](#q1-160)
 - [Q1.161](#q1-161)
+- [Q1.162](#q1-162)
+- [Q1.163](#q1-163)
+- [Q1.164](#q1-164)
 - [Q1.172](#q1-172)
+- [Q1.173](#q1-173)
 - [Q1.174](#q1-174)
+- [Q1.177](#q1-177)
 - [Q1.178](#q1-178)
+- [Q1.186](#q1-186)
+- [Q1.187](#q1-187)
 
 <a id="q1-1"></a>
 ## Q1.1 (ID 412433)
@@ -5094,6 +5101,76 @@ _HOTSPOT — the original ExamTopics question expects you to mark areas on the e
   Billing=http://contoso.cognitiveservices.azure.com \
   ApiKey=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 
+<a id="q1-162"></a>
+## Q1.162 (ID 435982)
+
+You need to measure the public perception of your brand on social media by using natural language processing.
+Which Azure service should you use?
+
+✅ **A.** Azure Language in Foundry Tools
+⭕ **B.** Azure Vision in Foundry Tools
+⭕ **C.** Content Safety in Foundry Control Plane
+⭕ **D.** Azure Document Intelligence in Foundry Tools
+
+**Correct answer:** A
+**Most voted:** A
+
+### Top explanations
+- **siwycode** (2 upvotes [Most Recent, Selected Answer: A]): a: azure language
+
+<a id="q1-163"></a>
+## Q1.163 (ID 434737)
+
+HOTSPOT
+You have a Python application that uses Azure OpenAI structured outputs to extract fields from unstructured receipt text and support ticket text. The application uses the following schema.
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ai-103/434737_0.png)
+- Exhibit 2: ![Exhibit 2](../assets/exhibits/ai-103/434737_1.png)
+
+_HOTSPOT — the original ExamTopics question expects you to mark areas on the exhibit above; the correct hotspot coordinates are not published._
+
+**Most voted:**
+- Here are the answers for each of the three statements based on Azure OpenAI Structured Outputs (strict: True) rules and the provided JSON schema:
+- | Statement | Answer | Explanation |
+
+### Top explanations
+- **JimmyC** (2 upvotes [Most Recent]): Here are the answers for each of the three statements based on Azure OpenAI Structured Outputs (strict: True) rules and the provided JSON schema:
+  | Statement | Answer | Explanation |
+  |---|---|---|
+  | The schema requires that a receipt has a discount_code value. | No | Although "discount_code" is listed in the "required" array (which strict: True mandates for all properties), its type is defined with "anyOf": [{"type": "string"}, {"type": "null"}]. Because null is permitted, a receipt does not need to have an actual discount code value. |
+  | The schema can be used as is for Azure OpenAI structured outputs. | Yes | Every requirement for strict: True mode is satisfied: "additionalProperties": False is set on every object (both the root object and the line_items item object), every property in "properties" is included in "required", and optionality is properly modeled using "anyOf" with "type": "null". |
+  | The generated JSON object will preserve the schema property order of merchant, order_number, discount_code, line_items, and total. | Yes | A key feature of Azure OpenAI's Structured Outputs (json_schema with strict: True) is that the constrained decoding grammar enforces the exact key ordering defined in the schema's "properties" object. |
+
+<a id="q1-164"></a>
+## Q1.164 (ID 435381)
+
+DRAG DROP
+You have an Azure Custom Vision service project that performs object detection. The project uses the General domain for classification and contains a trained model.
+You need to export the model for use on a network that is disconnected from the internet.
+Which three actions should you perform in sequence? To answer, move the appropriate actions from the list of actions to the answer area and arrange them in the correct order.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ai-103/435381_0.png)
+
+_DRAG DROP — the original ExamTopics question expects you to drag and drop items; the correct targets are not published._
+
+**Most voted:**
+1. Change Domains to General (compact).
+2. Retrain the model.
+3. Export the model.
+
+### Top explanations
+- **dome123** (1 upvotes [Most Recent]): The three steps
+  1. Change Domains to General (compact).
+  In the project settings, switch the domain. You can change the domain of an existing project without starting over, and your tagged images and bounding boxes are kept.
+  2. Retrain the model.
+  Changing the domain doesn't change models you've already trained. The current iteration was still built on the General domain. You need a new training iteration so the model is rebuilt on the compact domain.
+  3. Export the model.
+  Now the Export option becomes available. Pick a format for the target environment:
+
 <a id="q1-172"></a>
 ## Q1.172 (ID 435372)
 
@@ -5131,6 +5208,43 @@ _HOTSPOT — the original ExamTopics question expects you to mark areas on the e
   Microsoft documentation:
   https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/structured-outputs
 
+<a id="q1-173"></a>
+## Q1.173 (ID 435443)
+
+HOTSPOT
+You have an Azure subscription that contains an Azure Language in Foundry Tools resource named Resource1.
+You run the following cURL command, and then play the Output.mp3 file.
+For each of the following statements, select Yes if the statement is true. Otherwise select No.
+NOTE: Each correct selection is worth point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ai-103/435443_0.png)
+- Exhibit 2: ![Exhibit 2](../assets/exhibits/ai-103/435443_1.png)
+
+_HOTSPOT — the original ExamTopics question expects you to mark areas on the exhibit above; the correct hotspot coordinates are not published._
+
+**Most voted:**
+- •. You hear three sentences in different voices → Yes
+- •. You hear three sentences in different accents → Yes
+- •. You hear three sentences expressed in a neutral tone → No
+- The third sentence uses mstts: express-as style="advertisement_upbeat", so it is not neutral.
+- •. en-US-JennyNeural → US English accent
+- •. en-GB-RyanNeural → British English accent
+- •. en-US-ChristopherNeural → US English accent
+
+### Top explanations
+- **JimmyC** (2 upvotes [Most Recent]): Regarding mahensen's assertion that "So across the three sentences, you hear at least two accents (US and UK)."
+  That is an extremely literal interpretation of the question - I believe the intended answer should be No.  I also find it difficult to believe that MS expects you to memorize the accent of each voice option - my instinctive answer was 'No, how could you prove that?'
+- **[email protected]** (2 upvotes): •	You hear three sentences in different voices. → Yes
+  •	You hear three sentences in different accents. → Yes
+  •	You hear three sentences expressed in a neutral tone. → No
+  The third sentence uses mstts:express-as style="advertisement_upbeat", so it is not neutral.
+  SSML uses voices from different locales:
+  •	en-US-JennyNeural → US English accent
+  •	en-GB-RyanNeural → British English accent
+  •	en-US-ChristopherNeural → US English accent
+  So across the three sentences, you hear at least two accents (US and UK).
+
 <a id="q1-174"></a>
 ## Q1.174 (ID 436013)
 
@@ -5150,6 +5264,26 @@ _HOTSPOT — the original ExamTopics question expects you to mark areas on the e
 ### Top explanations
 - **niau** (1 upvotes): found in exam today
 - **vvvvvqw** (1 upvotes [Most Recent]): How many questions you got from this set?
+
+<a id="q1-177"></a>
+## Q1.177 (ID 433783)
+
+You successfully run the following HTTP request.
+What is the result of the request?
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ai-103/433783_0.png)
+
+⭕ **A.** A new query key was generated.
+✅ **B.** A new secondary subscription key was created.
+⭕ **C.** A key for Azure AI Services was generated in Azure Key Vault.
+⭕ **D.** The primary subscription key and the secondary subscription key were rotated.
+
+**Correct answer:** B
+**Most voted:** B
+
+### Top explanations
+- **CRdumps** (2 upvotes [Most Recent, Selected Answer: B]): with the body {"keyName":"Key2"}.
 
 <a id="q1-178"></a>
 ## Q1.178 (ID 433809)
@@ -5180,3 +5314,111 @@ NOTE: Each correct selection is worth one point.
   This provides private network connectivity but is not required for Entra ID authentication.
   E. Request an X.509 certificate
   Certificates are not required to authenticate to Azure Speech using Microsoft Entra ID.
+
+<a id="q1-186"></a>
+## Q1.186 (ID 434070)
+
+You have a factory that produces food products.
+You need to build a monitoring solution for staff compliance with personal protective equipment (PPE) requirements. The solution must meet the following requirements:
+•	Identify staff who have removed masks or safety glasses.
+•	Perform a compliance check every 15 minutes.
+•	Minimize development effort.
+•	Minimize costs.
+Which service should you use?
+
+⭕ **A.** Azure AI Face
+✅ **B.** Azure Vision in Foundry Tools
+⭕ **C.** Azure Video Analyzer for Media (formerly Video Indexer)
+
+**Correct answer:** B
+**Most voted:** B
+
+### Top explanations
+- **JimmyC** (1 upvotes [Most Recent, Selected Answer: B]): The correct answer is B. Azure Vision in Foundry Tools.
+  Why this is correct:
+  * Object & PPE Detection (Custom Vision / Image Analysis): Azure Vision in Foundry Tools (formerly Azure AI Vision / Custom Vision) enables you to detect specific objects—such as masks, safety glasses, and helmets—in images captured from camera feeds.
+  * Periodic Checks (Minimize Costs): Because the compliance check only needs to happen every 15 minutes, you can capture periodic still snapshots rather than streaming continuous video, which significantly reduces compute and API costs.
+  * Minimal Development Effort: Using pre-built object detection or training a custom object detection model in Vision Studio requires minimal code and setup compared to building custom ML pipelines.
+  Why the other options are incorrect:
+  * A. Azure AI Face: Focuses on facial detection, verification, and identification, rather than general object/PPE detection like safety glasses or clothing items.
+  * C. Azure Video Analyzer for Media (formerly Video Indexer): Designed for extracting deep insights (transcripts, faces, topics, sentiment) from stored audio/video files rather than lightweight, periodic 15-minute image compliance checks, making it unnecessarily expensive and complex for this scenario.
+
+<a id="q1-187"></a>
+## Q1.187 (ID 434116)
+
+Overview
+Company Information
+Contoso, Ltd is a multinational retail company that builds, deploys, and manages generative AI and agent-based solutions by using Microsoft Foundry.
+Existing Environment
+Identity Environment
+Contoso uses Microsoft Entra ID for identity management, authentication, and authorization capabilities that enable agents to access organizational resources and services.
+Contoso recently formed a new AI engineering team named Agent1Dev Team to optimize and maintain existing AI solutions.
+The team collaborates with solution architects, DevOps engineers, and security engineers to design, implement, monitor, and secure AI applications.
+Contoso also has a team named Agent1Test Team that is responsible for validating AI solutions before the solution deployments.
+Generative Environment
+Contoso has a Microsoft Foundry deployment that contains two projects named Project1 and Project2.
+Project1
+Project1 contains a customer support agent named Agent1 that assists customers with product inquiries and troubleshooting requests.
+Agent1 has the following configurations:
+•	Agent1 uses a base model deployment.
+•	A safety evaluation pipeline is NOT enabled.
+•	Tool invocation approval workflows are NOT enabled.
+•	Conversation memory constraints are NOT configured.
+Agent1 interacts with customers by using digital support channels and answers general questions about Contoso products.
+Project1 is deployed to an Azure region located in the European Union (EU).
+Agent1Dev Team will use Project1 to optimize and maintain Agent1.
+Project2
+Project2 contains a deployed video generation model. The marketing department at Contoso has access to Project2 and plans to use the model to develop a video creation solution.
+Development of the solution is incomplete.
+Data Environment
+Contoso stores product-related information in Azure resources that support AI applications.
+The Azure environment contains an Azure Blob Storage account named storage1 that stores product detail sheets for all the Contoso products.
+The product sheets include specifications, feature descriptions, and product support information that Agent1 can use to answer customer questions. The product sheets are stored in the PDF format.
+Problem Statements
+Contoso identifies the following issues:
+•	Agent1 has only general knowledge of the Contoso products.
+•	A recent chat interaction with Agent1 was analyzed for sentiment. The results of the analysis have NOT been processed yet.
+•	Agent1 does NOT use the detailed product information in the product sheets stored in storage1 when responding to customer questions.
+•	The finance department at Contoso reports that vendor invoices must be reviewed manually to ensure that the invoices match the terms defined in the vendor contracts. The invoices contain tables, logos, and varied layouts that make the documents difficult to process consistently.
+Requirements
+Planned Changes
+Contoso plans to implement the following changes:
+•	Implement a solution for Project1 that analyzes the vendor invoices by evaluating both the visual layout and the textual content of the invoices, so that the invoice details can be verified against the vendor contract terms.
+•	Update the base model deployment used by Agent1 and standardize the model version to ensure continuity and consistent responses.
+•	Enable Agent1 to retrieve and use the detailed product information from the product sheets stored in storage1.
+•	Implement an indexing solution for the product sheets that Agent1 can use to answer customer questions.
+•	Complete the development of the video creation solution.
+Technical Requirements
+Contoso identifies the following technical requirements:
+•	The model deployment used by Agent1 must support scalable, high-throughput generative AI workloads and dynamically scale to handle variable customer support traffic, without requiring reserved throughput capacity.
+•	The product sheets must be processed by using an indexing pipeline that enables semantic and vector search, so that Agent1 can retrieve the relevant product information.
+•	Responses generated by using the product sheet information must be relevant, complete, and accurate.
+•	Agent1 must be able to use the product sheets to answer natural language questions about product details.
+•	The model version used by Agent1 must remain consistent to ensure stable responses.
+•	The data processed by the model must remain within the EU.
+Security and Compliance Requirements
+Contoso identifies the following security and compliance requirements:
+•	API keys must NOT be used to access Foundry-deployed models.
+•	Access to the Azure resources must follow the principle of least privilege.
+•	The developers at Contoso must authenticate to Microsoft Foundry resources by using Microsoft Entra authentication.
+•	Access to Project1 must be assigned to the members of Agent1Dev Team by using a security group named SC_Agent1_Dev.
+•	Access to Project1 must be assigned to the members of Agent1Test Team by using a security group named SC_Agent1_Test.
+•	Agent1 must never reveal customer information, even if a document that contains customer data is added erroneously to the product sheet repository in storage1.
+•	The product sheets might contain images that include embedded text. Agent1 must be protected from malicious instructions potentially hidden within the images.
+Business Requirements
+Contoso identifies the following business requirements:
+•	Users that interact with Agent1 must have a personalized experience in future interactions, including the ability for Agent1 to retain conversation context and recall relevant information from previous interactions.
+•	Agent1 must answer questions only about the products sold by Contoso.
+You need to recommend a solution to assess the responses generated by Agent1 when the agent uses the product information stored in storage1. The solution must meet the technical requirements.
+What should you include in the recommendation?
+
+✅ **A.** a Retrieval Augmented Generation (RAG) evaluator
+⭕ **B.** a custom guardrail
+⭕ **C.** a coherence evaluator
+⭕ **D.** model fine-tuning
+
+**Correct answer:** A
+**Most voted:** A
+
+### Top explanations
+- **Fadoua24** (2 upvotes [Most Recent, Selected Answer: A]): Repite la 27 cambiando distractores. ,

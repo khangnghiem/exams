@@ -1,6 +1,6 @@
 # AB-620 Designing and Building Integrated AI Solutions in Copilot Studio Study Guide
 
-_55 questions generated from ExamTopics discussions._
+_68 questions generated from ExamTopics discussions._
 
 **Official Exam & Registration:** [Register for AB-620 on Microsoft Learn](https://learn.microsoft.com/en-us/credentials/certifications/ai-agent-builder-associate/?practice-assessment-type=certification)
 
@@ -9,6 +9,13 @@ _55 questions generated from ExamTopics discussions._
 - [Q1.1](#q1-1)
 - [Q1.2](#q1-2)
 - [Q1.3](#q1-3)
+- [Q1.4](#q1-4)
+- [Q1.5](#q1-5)
+- [Q1.6](#q1-6)
+- [Q1.7](#q1-7)
+- [Q1.8](#q1-8)
+- [Q1.9](#q1-9)
+- [Q1.10](#q1-10)
 - [Q1.27](#q1-27)
 - [Q1.28](#q1-28)
 - [Q1.29](#q1-29)
@@ -32,6 +39,7 @@ _55 questions generated from ExamTopics discussions._
 - [Q2.17](#q2-17)
 - [Q2.18](#q2-18)
 - [Q2.19](#q2-19)
+- [Q2.20](#q2-20)
 - [Q2.21](#q2-21)
 - [Q2.22](#q2-22)
 - [Q2.23](#q2-23)
@@ -42,16 +50,21 @@ _55 questions generated from ExamTopics discussions._
 - [Q2.34](#q2-34)
 - [Q2.35](#q2-35)
 - [Q2.37](#q2-37)
+- [Q2.38](#q2-38)
 - [Q2.40](#q2-40)
 - [Q2.41](#q2-41)
 - [Q2.43](#q2-43)
 - [Q2.44](#q2-44)
 - [Q2.46](#q2-46)
+- [Q2.49](#q2-49)
+- [Q2.50](#q2-50)
 - [Q2.53](#q2-53)
 - [Q2.54](#q2-54)
+- [Q2.57](#q2-57)
 - [Q3.1](#q3-1)
 - [Q4.1](#q4-1)
 - [Q4.3](#q4-3)
+- [Q4.6](#q4-6)
 - [Q4.11](#q4-11)
 - [Q4.12](#q4-12)
 - [Q4.14](#q4-14)
@@ -229,6 +242,372 @@ _DRAG DROP — the original ExamTopics question expects you to drag and drop ite
   Sign in and create a new connection or reuse an existing connection.
   Select the tables to include as the knowledge source.
   Add the connector to the agent.
+
+<a id="q1-4"></a>
+## Q1.4 (ID 1007779)
+
+Background
+Blue Yonder Airlines is a global carrier headquartered in Los Angeles, California, operating domestic and international flights. The company serves millions of passengers annually through its website, mobile app, and call centers. To improve customer service efficiency and reduce call center volume, Blue Yonder is deploying an AI agent in Microsoft Copilot Studio.
+The agent will handle customer inquiries across multiple channels – web chat, mobile app, and Microsoft Teams (for internal support staff). It will answer questions, retrieve data from enterprise systems, and escalate to human agents when needed.
+The project is led by a cross-function team:
+Product manager: Defines requirements and success metrics.
+Lead agent author: Designs topics, intents, and generative behavior.
+Flow designers: Build agent flows and integrations.
+IT/security and compliance: Oversees identity, data protection, and Responsible AI (RAI) compliance.
+Current environment
+Channels
+Public website: Embedded web chat
+Mobile app: In-app chatbot
+Microsoft Teams: Internal support agent access
+Identity and access
+Customers: Anonymous access for general inquiries (e.g., flight status, baggage policy).
+Authentication is required for personal data access (e.g., bookings, loyalty points).
+Internal staff: Authenticate via Microsoft Entra ID.
+Data sources
+Reservation and Ticketing System (internal): REST API, no prebuilt connector with custom enterprise database.
+Flight Status and Weather APIs (external): REST APIs with API keys.
+Customer Support Knowledge Base: SharePoint library with PDFs and policy documents.
+Loyalty Program Data: Stored in Dynamics 365 and Dataverse.
+Travel Advisory Content: Uses REST API with partner services.
+Integration mechanisms
+Custom connectors must be used for internal APIs that lack prebuilt connectors.
+HTTP request nodes may be used for lightweight external APIs.
+Knowledge sources must be used for unstructured content.
+Agent flows must be used to encapsulate reusable logic (e.g., rebooking).
+Business requirements
+Omnichannel support
+Deploy the agent across web, mobile, and Teams with a consistent user experience. The Teams deployment must also support internal staff.
+Self-service capabilities
+The agent must handle common inquiries such as:
+Flight status
+Booking and rebooking
+Loyalty program questions
+Travel policies and baggage rules
+Human escalation
+If the agent cannot resolve an issue or the user requests help, it must:
+Escalate to a human agent.
+Transfer the conversation transcript and relevant context.
+Redact any sensitive personal data before escalation.
+Knowledge integration
+The agent must use scalable methods for knowledge integration and must not rely on manually authored Q&A topics for each document.
+Performance metrics
+First-contact resolution: +25%
+Tier-1 call deflection: ≥20%
+Response time: 90% of queries answered within 30 seconds
+Accuracy: ≥95% for known FAQs
+CSAT: ≥85% for AI-handled interactions
+Technical requirements
+Platform constraints
+No custom code is permitted; only Copilot Studio's built-in tools may be used.
+All backend logic must be implemented using agent flows.
+Markdown must be used for formatting (e.g., bold, bullet points); HTML is not supported.
+Authentication
+Sign-in is required for personal data access.
+Anonymous access is allowed for general inquiries.
+User identity must be used for data access; shared or builder credentials must not be used.
+Compliance and security
+Power Platform DLP policies must be enforced to block unauthorized data flows.
+Responsible AI content moderation filters must be enabled.
+Prompt modifications must be added to enforce tone, disclaimers, and refusal behavior.
+Disclaimers must be applied consistently across all generative responses. Manual edits to individual topics must be avoided.
+Monitoring and maintenance
+All conversations and actions must be logged for auditing.
+Weekly reviews of transcripts and metrics must be conducted.
+Issues and constraints
+API rate limits: External APIs (e.g., flight status) have usage limits. Agent flows must handle retries and caching to avoid exceeding quotas.
+Knowledge base limits: Copilot Studio has limits on the number and size of indexed documents. Large files must be split or summarized.
+Generative answer risks: Generative responses must be constrained to avoid policy violations. Prompt modifications and filters must be used to enforce tone, safety, and compliance.
+User input variability: Users phrase questions in diverse ways. Topics must include varied trigger phrases and fallback handling.
+Authentication UX: The agent must clearly explain when sign-in is required and handle transitions smoothly across channels.
+Problem statement
+Blue Yonder Airlines must deploy a secure, scalable, and policy-compliant AI agent using Microsoft Copilot Studio. The agent must deliver accurate, helpful, and safe responses across multiple channels, integrate with enterprise systems, and support both anonymous and authenticated users. It must adhere to strict data protection and Responsible AI standards while improving customer service efficiency and satisfaction.
+You need to configure the agent in Copilot Studio to use internal and external partner knowledge sources to answer user questions about the airline services.
+Which two actions should you perform? Each correct answer presents part of the solution.
+NOTE: Each correct selection is worth one point.
+
+✅ **A.** Use a Microsoft Graph connector to index the partner's travel advisory content.
+⭕ **B.** Write individual Q&A pairs for each document as separate topics.
+⭕ **C.** Enable unrestricted web search for the agent.
+✅ **D.** Add the internal policy documents as a knowledge source.
+
+**Correct answer:** A, D
+**Most voted:** AD
+
+<a id="q1-5"></a>
+## Q1.5 (ID 1007780)
+
+Background
+Blue Yonder Airlines is a global carrier headquartered in Los Angeles, California, operating domestic and international flights. The company serves millions of passengers annually through its website, mobile app, and call centers. To improve customer service efficiency and reduce call center volume, Blue Yonder is deploying an AI agent in Microsoft Copilot Studio.
+The agent will handle customer inquiries across multiple channels – web chat, mobile app, and Microsoft Teams (for internal support staff). It will answer questions, retrieve data from enterprise systems, and escalate to human agents when needed.
+The project is led by a cross-function team:
+Product manager: Defines requirements and success metrics.
+Lead agent author: Designs topics, intents, and generative behavior.
+Flow designers: Build agent flows and integrations.
+IT/security and compliance: Oversees identity, data protection, and Responsible AI (RAI) compliance.
+Current environment
+Channels
+Public website: Embedded web chat
+Mobile app: In-app chatbot
+Microsoft Teams: Internal support agent access
+Identity and access
+Customers: Anonymous access for general inquiries (e.g., flight status, baggage policy).
+Authentication is required for personal data access (e.g., bookings, loyalty points).
+Internal staff: Authenticate via Microsoft Entra ID.
+Data sources
+Reservation and Ticketing System (internal): REST API, no prebuilt connector with custom enterprise database.
+Flight Status and Weather APIs (external): REST APIs with API keys.
+Customer Support Knowledge Base: SharePoint library with PDFs and policy documents.
+Loyalty Program Data: Stored in Dynamics 365 and Dataverse.
+Travel Advisory Content: Uses REST API with partner services.
+Integration mechanisms
+Custom connectors must be used for internal APIs that lack prebuilt connectors.
+HTTP request nodes may be used for lightweight external APIs.
+Knowledge sources must be used for unstructured content.
+Agent flows must be used to encapsulate reusable logic (e.g., rebooking).
+Business requirements
+Omnichannel support
+Deploy the agent across web, mobile, and Teams with a consistent user experience. The Teams deployment must also support internal staff.
+Self-service capabilities
+The agent must handle common inquiries such as:
+Flight status
+Booking and rebooking
+Loyalty program questions
+Travel policies and baggage rules
+Human escalation
+If the agent cannot resolve an issue or the user requests help, it must:
+Escalate to a human agent.
+Transfer the conversation transcript and relevant context.
+Redact any sensitive personal data before escalation.
+Knowledge integration
+The agent must use scalable methods for knowledge integration and must not rely on manually authored Q&A topics for each document.
+Performance metrics
+First-contact resolution: +25%
+Tier-1 call deflection: ≥20%
+Response time: 90% of queries answered within 30 seconds
+Accuracy: ≥95% for known FAQs
+CSAT: ≥85% for AI-handled interactions
+Technical requirements
+Platform constraints
+No custom code is permitted; only Copilot Studio's built-in tools may be used.
+All backend logic must be implemented using agent flows.
+Markdown must be used for formatting (e.g., bold, bullet points); HTML is not supported.
+Authentication
+Sign-in is required for personal data access.
+Anonymous access is allowed for general inquiries.
+User identity must be used for data access; shared or builder credentials must not be used.
+Compliance and security
+Power Platform DLP policies must be enforced to block unauthorized data flows.
+Responsible AI content moderation filters must be enabled.
+Prompt modifications must be added to enforce tone, disclaimers, and refusal behavior.
+Disclaimers must be applied consistently across all generative responses. Manual edits to individual topics must be avoided.
+Monitoring and maintenance
+All conversations and actions must be logged for auditing.
+Weekly reviews of transcripts and metrics must be conducted.
+Issues and constraints
+API rate limits: External APIs (e.g., flight status) have usage limits. Agent flows must handle retries and caching to avoid exceeding quotas.
+Knowledge base limits: Copilot Studio has limits on the number and size of indexed documents. Large files must be split or summarized.
+Generative answer risks: Generative responses must be constrained to avoid policy violations. Prompt modifications and filters must be used to enforce tone, safety, and compliance.
+User input variability: Users phrase questions in diverse ways. Topics must include varied trigger phrases and fallback handling.
+Authentication UX: The agent must clearly explain when sign-in is required and handle transitions smoothly across channels.
+Problem statement
+Blue Yonder Airlines must deploy a secure, scalable, and policy-compliant AI agent using Microsoft Copilot Studio. The agent must deliver accurate, helpful, and safe responses across multiple channels, integrate with enterprise systems, and support both anonymous and authenticated users. It must adhere to strict data protection and Responsible AI standards while improving customer service efficiency and satisfaction.
+You need to ensure that every AI-generated response from the agent in Copilot Studio includes a disclaimer that complies with the company's security and governance policies.
+Which two actions should you perform? Each correct answer presents part of the solution.
+NOTE: Each correct selection is worth one point.
+
+⭕ **A.** Add a greeting message that includes the disclaimer.
+✅ **B.** Add a prompt modification in the generative answers node settings.
+✅ **C.** Create a disclaimer topic that always runs first.
+⭕ **D.** Disable generative answers and use only pre-authored responses.
+⭕ **E.** Edit every topic's first message to include the disclaimer.
+
+**Correct answer:** B, C
+**Most voted:** BC
+
+<a id="q1-6"></a>
+## Q1.6 (ID 1007781)
+
+DRAG DROP
+Background
+Blue Yonder Airlines is a global carrier headquartered in Los Angeles, California, operating domestic and international flights. The company serves millions of passengers annually through its website, mobile app, and call centers. To improve customer service efficiency and reduce call center volume, Blue Yonder is deploying an AI agent in Microsoft Copilot Studio.
+The agent will handle customer inquiries across multiple channels – web chat, mobile app, and Microsoft Teams (for internal support staff). It will answer questions, retrieve data from enterprise systems, and escalate to human agents when needed.
+The project is led by a cross-function team:
+Product manager: Defines requirements and success metrics.
+Lead agent author: Designs topics, intents, and generative behavior.
+Flow designers: Build agent flows and integrations.
+IT/security and compliance: Oversees identity, data protection, and Responsible AI (RAI) compliance.
+Current environment
+Channels
+Public website: Embedded web chat
+Mobile app: In-app chatbot
+Microsoft Teams: Internal support agent access
+Identity and access
+Customers: Anonymous access for general inquiries (e.g., flight status, baggage policy).
+Authentication is required for personal data access (e.g., bookings, loyalty points).
+Internal staff: Authenticate via Microsoft Entra ID.
+Data sources
+Reservation and Ticketing System (internal): REST API, no prebuilt connector with custom enterprise database.
+Flight Status and Weather APIs (external): REST APIs with API keys.
+Customer Support Knowledge Base: SharePoint library with PDFs and policy documents.
+Loyalty Program Data: Stored in Dynamics 365 and Dataverse.
+Travel Advisory Content: Uses REST API with partner services.
+Integration mechanisms
+Custom connectors must be used for internal APIs that lack prebuilt connectors.
+HTTP request nodes may be used for lightweight external APIs.
+Knowledge sources must be used for unstructured content.
+Agent flows must be used to encapsulate reusable logic (e.g., rebooking).
+Business requirements
+Omnichannel support
+Deploy the agent across web, mobile, and Teams with a consistent user experience. The Teams deployment must also support internal staff.
+Self-service capabilities
+The agent must handle common inquiries such as:
+Flight status
+Booking and rebooking
+Loyalty program questions
+Travel policies and baggage rules
+Human escalation
+If the agent cannot resolve an issue or the user requests help, it must:
+Escalate to a human agent.
+Transfer the conversation transcript and relevant context.
+Redact any sensitive personal data before escalation.
+Knowledge integration
+The agent must use scalable methods for knowledge integration and must not rely on manually authored Q&A topics for each document.
+Performance metrics
+First-contact resolution: +25%
+Tier-1 call deflection: ≥20%
+Response time: 90% of queries answered within 30 seconds
+Accuracy: ≥95% for known FAQs
+CSAT: ≥85% for AI-handled interactions
+Technical requirements
+Platform constraints
+No custom code is permitted; only Copilot Studio's built-in tools may be used.
+All backend logic must be implemented using agent flows.
+Markdown must be used for formatting (e.g., bold, bullet points); HTML is not supported.
+Authentication
+Sign-in is required for personal data access.
+Anonymous access is allowed for general inquiries.
+User identity must be used for data access; shared or builder credentials must not be used.
+Compliance and security
+Power Platform DLP policies must be enforced to block unauthorized data flows.
+Responsible AI content moderation filters must be enabled.
+Prompt modifications must be added to enforce tone, disclaimers, and refusal behavior.
+Disclaimers must be applied consistently across all generative responses. Manual edits to individual topics must be avoided.
+Monitoring and maintenance
+All conversations and actions must be logged for auditing.
+Weekly reviews of transcripts and metrics must be conducted.
+Issues and constraints
+API rate limits: External APIs (e.g., flight status) have usage limits. Agent flows must handle retries and caching to avoid exceeding quotas.
+Knowledge base limits: Copilot Studio has limits on the number and size of indexed documents. Large files must be split or summarized.
+Generative answer risks: Generative responses must be constrained to avoid policy violations. Prompt modifications and filters must be used to enforce tone, safety, and compliance.
+User input variability: Users phrase questions in diverse ways. Topics must include varied trigger phrases and fallback handling.
+Authentication UX: The agent must clearly explain when sign-in is required and handle transitions smoothly across channels.
+Problem statement
+Blue Yonder Airlines must deploy a secure, scalable, and policy-compliant AI agent using Microsoft Copilot Studio. The agent must deliver accurate, helpful, and safe responses across multiple channels, integrate with enterprise systems, and support both anonymous and authenticated users. It must adhere to strict data protection and Responsible AI standards while improving customer service efficiency and satisfaction.
+You need to determine which authentication model should be applied to each Blue Yonder Copilot interaction scenario to comply with the company's security and governance requirements.
+Which authentication requirement should you apply to each scenario? To answer, move the appropriate authentication requirements to the correct user scenarios. You may use each authentication requirement once, more than once, or not at all. You may need to move the split bar between panes or scroll to view content.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ab-620/1007781_0.png)
+
+_DRAG DROP — the original ExamTopics question expects you to drag and drop items; the correct targets are not published._
+
+**Most voted:** Official ExamTopics answer key (see exhibit below)
+
+**Answer exhibits**
+- Answer Exhibit 1: ![Official answer key exhibit](../assets/exhibits/ab-620/1007781_ans_0.png)
+
+<a id="q1-7"></a>
+## Q1.7 (ID 1007782)
+
+DRAG DROP
+A company has an existing custom connector that is approved and available in the environment. A builder wants an agent in Copilot Studio to call the connector during a conversation to retrieve information from an internal system.
+To meet the business needs, the solution must meet the following requirements:
+The agent must make the connector available for topic steps.
+The agent must run the connector call with a valid connection.
+The connector call must receive the required input values at runtime.
+You need to configure the agent so the custom connector can be used as a tool.
+What should you configure for each requirement? To answer, move the appropriate configurations to the correct requirements. You may use each configuration once, more than once, or not at all. You may need to move the split bar between panes or scroll to view content.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ab-620/1007782_0.png)
+
+_DRAG DROP — the original ExamTopics question expects you to drag and drop items; the correct targets are not published._
+
+**Most voted:** Official ExamTopics answer key (see exhibit below)
+
+**Answer exhibits**
+- Answer Exhibit 1: ![Official answer key exhibit](../assets/exhibits/ab-620/1007782_ans_0.png)
+
+<a id="q1-8"></a>
+## Q1.8 (ID 1007783)
+
+DRAG DROP
+A company needs to ground an agent in Copilot Studio answers using live enterprise data from a supported system via a Microsoft Power Platform connector.
+To meet the business needs, the builder must meet the following requirements:
+Authenticate using a valid connection.
+Add the connector as a real-time knowledge source.
+Select the tables for knowledge grounding.
+You need to add a Power Platform connector as a real-time knowledge source for the agent.
+In which order should you perform the actions? To answer, move all actions from the list of actions to the answer area and arrange them in the correct order.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ab-620/1007783_0.png)
+
+_DRAG DROP — the original ExamTopics question expects you to drag and drop items; the correct targets are not published._
+
+**Most voted:** Official ExamTopics answer key (see exhibit below)
+
+**Answer exhibits**
+- Answer Exhibit 1: ![Official answer key exhibit](../assets/exhibits/ab-620/1007783_ans_0.png)
+
+<a id="q1-9"></a>
+## Q1.9 (ID 1007784)
+
+HOTSPOT
+You deploy an agent in Microsoft Copilot Studio that triggers a cloud flow to update customer records in Microsoft Dataverse.
+You observe the following after deploying the agent:
+Several runs fail due to a temporary authentication issue.
+The flow continues to trigger and generate additional failed runs.
+You must:
+Stop additional failed executions while troubleshooting.
+Process a failed execution after resolving the authentication issue.
+Validate if the most recent executions succeeded immediately after resolution.
+You need to use the appropriate monitoring and management actions to restore normal flow operation and validate successful execution.
+Which action should you perform for each requirement? To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ab-620/1007784_0.png)
+
+_HOTSPOT — the original ExamTopics question expects you to mark areas on the exhibit above; the correct hotspot coordinates are not published._
+
+**Most voted:** Official ExamTopics answer key (see exhibit below)
+
+**Answer exhibits**
+- Answer Exhibit 1: ![Official answer key exhibit](../assets/exhibits/ab-620/1007784_ans_0.png)
+
+<a id="q1-10"></a>
+## Q1.10 (ID 1007785)
+
+DRAG DROP
+A company is preparing an agent flow so that it can be invoked by an agent during conversations.
+The agent flow must meet the following requirements:
+The agent must be able to trigger the flow.
+The agent flow must be verified.
+You need to prepare an agent flow so that it can be used by the agent.
+In which order should you perform the actions to prepare the agent flow? To answer, move all actions from the list of actions to the answer area and arrange them in the correct order.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ab-620/1007785_0.png)
+
+_DRAG DROP — the original ExamTopics question expects you to drag and drop items; the correct targets are not published._
+
+**Most voted:** Official ExamTopics answer key (see exhibit below)
+
+**Answer exhibits**
+- Answer Exhibit 1: ![Official answer key exhibit](../assets/exhibits/ab-620/1007785_ans_0.png)
 
 <a id="q1-27"></a>
 ## Q1.27 (ID 433137)
@@ -1395,6 +1774,32 @@ NOTE: Each correct selection is worth one point.
 - **harshagracy** (1 upvotes [Most Recent, Selected Answer: CE]): E. Create a custom solution and add the existing agent to the solution: To use the Application Lifecycle Management (ALM) capabilities of the Power Platform, you must first create a custom unmanaged solution in your development environment and add your existing Copilot Studio agent (along with its required components) into it.
   C. Export the unmanaged solution that contains the agent: Once the agent is packaged in your custom solution, you initiate the export process from that unmanaged solution. (During the export wizard, you will choose to export it as a managed package to import into your production environment, but the solution you select to export must be unmanaged).
 
+<a id="q2-20"></a>
+## Q2.20 (ID 419330)
+
+HOTSPOT
+A company wants to use content from a non-Microsoft enterprise knowledge base to ground agent responses.
+To meet the business needs, the knowledge source must meet the following requirements:
+Support grounding from indexed data.
+Use existing access controls from the source system.
+Support read-only operations.
+You need to determine the correct behavior to meet the requirements.
+Which behavior meets each requirement? To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ab-620/419330_0.png)
+
+_HOTSPOT — the original ExamTopics question expects you to mark areas on the exhibit above; the correct hotspot coordinates are not published._
+
+**Most voted:** This is a dropdown question regarding Microsoft Graph Connector (now known as Copilot Connector) knowledge source behaviors. When integrating a non-Microsoft enterprise knowledge base via a Copilot Connector, the system pre-indexes external data, enforces existing source-system permissions, and restricts interactions strictly to read-only retrieval.  ...
+
+### Top explanations
+- **cicia198411** (1 upvotes [Most Recent]): This is a dropdown question regarding Microsoft Graph Connector (now known as Copilot Connector) knowledge source behaviors. When integrating a non-Microsoft enterprise knowledge base via a Copilot Connector, the system pre-indexes external data, enforces existing source-system permissions, and restricts interactions strictly to read-only retrieval.   Correct Option Matching
+  Requirement 1: Support grounding from indexed data.Correct Option: Retrieve indexed contentExplanation: Copilot Connectors (Graph Connectors) work by periodically crawling external systems and indexing the content into Microsoft Graph. During a conversation, the agent grounds its responses directly from this pre-indexed content rather than executing live runtime operations or retrieving live data on the fly.
+  Requirement 2: Use existing access controls from the source system.Correct Option: Respect existing permissions.Explanation: During data ingestion, the connector synchronizes Access Control Lists (ACLs) from the source repository. This enforces security trimming so end users only receive answers grounded in content they are explicitly authorized to view—rather than bypassing permissions or inheriting the permissions of the agent authors.
+  Requirement 3: Support read-only operations.Correct Option: Prevent transactional updates.Explanation: Copilot Connectors configured as knowledge sources are strictly read-only for information retrieval and grounding. They cannot perform create, update, or delete actions (transactional updates) against the external system; modifying external records requires configuring a Tool / Action (such as a Power Platform connector) instead
+
 <a id="q2-21"></a>
 ## Q2.21 (ID 419283)
 
@@ -1862,6 +2267,39 @@ NOTE: Each correct selection is worth one point.
   Why: The reusable instruction template must remain in use, and adding the model-governance instruction ensures prompt-driven responses are directed to approved models. Citations, grounding, or publishing do not enforce the approved-model requirement.
 - **massnonn** (1 upvotes [Selected Answer: CE]): it' the correct answer
 
+<a id="q2-38"></a>
+## Q2.38 (ID 419339)
+
+A team has an agent in Copilot Studio that handles user intake. For some requests, the team wants the agent to delegate work to a Microsoft Foundry agent that performs specialized processing. The Foundry agent already exists.
+To meet the business needs, the solution must meet the following requirements:
+The primary agent must be able to call the Foundry agent.
+The external agent connection must reference the correct Foundry project and agent.
+You need to integrate the primary agent with the Foundry agent.
+Which two actions should you take? Each correct answer presents part of the solution.
+NOTE: Each correct selection is worth one point.
+
+✅ **A.** Add an external agent.
+⭕ **B.** Configure the Copilot Studio endpoint URL.
+✅ **C.** Configure the project endpoint URL.
+⭕ **D.** Add an indexed knowledge source.
+⭕ **E.** Publish the Copilot Studio agent.
+
+**Correct answer:** A, C
+**Most voted:** AC
+
+### Top explanations
+- **Arcadiuz** (2 upvotes [Most Recent, Selected Answer: AC]): ✅ A. Add an external agent.
+  This allows the Copilot Studio agent to delegate tasks to the existing Microsoft Foundry agent.
+  ✅ C. Configure the project endpoint URL.
+  This connects the external agent to the correct Microsoft Foundry project.
+  ❌ Incorrect Answers
+  ❌ B. Configure the Copilot Studio endpoint URL.
+  The integration requires the Foundry project endpoint, not the Copilot Studio endpoint.
+  ❌ D. Add an indexed knowledge source.
+  Knowledge sources provide information, not agent-to-agent communication.
+  ❌ E. Publish the Copilot Studio agent.
+  Publishing makes the configured agent available to users but does not establish the external agent connection.
+
 <a id="q2-40"></a>
 ## Q2.40 (ID 419351)
 
@@ -2044,6 +2482,66 @@ NOTE: Each correct selection is worth one point.
 ### Top explanations
 - **Snoopy70** (1 upvotes [Most Recent, Selected Answer: AE]): https://learn.microsoft.com/en-us/microsoft-copilot-studio/add-agent-copilot-studio-agent
 
+<a id="q2-49"></a>
+## Q2.49 (ID 419327)
+
+DRAG DROP
+A company configures an agent flow that interacts with multiple systems to complete user requests.
+The company must integrate external services, retrieve data, and notify users as part of the same automated flow run. To support this scenario, the agent flow must be able to do the following:
+Call an external API.
+Retrieve stored data from a supported internal data source.
+Send a Teams message.
+You need to select a connector or action type for each requirement.
+What should you use? To answer, move the appropriate connectors or actions to the correct requirements. You may use each connector or action once, more than once, or not at all. You may need to move the split bar between panes or scroll to view content.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ab-620/419327_0.png)
+
+_DRAG DROP — the original ExamTopics question expects you to drag and drop items; the correct targets are not published._
+
+**Most voted:** The answer is correct, but Send a Teams message is in my opinion a standard connector. There is no connector or action "Trigger a notification" and there are multiple notification types, one of which is the Teams standard connector.
+
+### Top explanations
+- **certinfra** (1 upvotes [Most Recent]): The answer is correct, but Send a Teams message is in my opinion a standard connector. There is no connector or action "Trigger a notification" and there are multiple notification types, one of which is the Teams standard connector.
+
+<a id="q2-50"></a>
+## Q2.50 (ID 419305)
+
+An agent in Copilot Studio must retrieve real-time data from an external system that exposes a REST API.
+The API returns structured JSON data and requires authentication.
+The agent must call the API during conversations to fulfill user requests.
+The agent must retrieve real-time data from the external system by calling an authenticated REST API during a conversation.
+The solution must use a supported mechanism that executes the REST API call and the call must be explicitly configured to run at runtime.
+You need to determine which approaches add the REST API to the agent.
+Which two solutions meet the goal? Each correct answer is a complete solution.
+NOTE: Each correct selection is worth one point.
+
+✅ **A.** Configure an HTTP action and invoke it from a topic during the conversation.
+⭕ **B.** Create a topic variable and use a Formula to parse the API endpoint string.
+✅ **C.** Add the REST API as a tool and call it either by using a topic or agent instruction.
+⭕ **D.** Add the REST API as a knowledge source so the agent can query it during conversations.
+⭕ **E.** Enable generative answers and rely on the model to fetch the REST API data automatically.
+⭕ **F.** Create a global variable to store the API URL and call it using a Redirect node.
+
+**Correct answer:** A, C
+**Most voted:** AC
+
+### Top explanations
+- **Arcadiuz** (1 upvotes [Most Recent, Selected Answer: AC]): ✅A. Configure an HTTP action and invoke it from a topic.
+  • An HTTP action executes REST API requests during conversations.
+  • Supports authentication and structured JSON responses.
+  • The developer explicitly controls when the API is called.
+  ✅C. Add the REST API as a tool.
+  • Allows the agent to interact with external REST APIs.
+  • Can be invoked from a topic or through agent orchestration.
+  • Supports authenticated, real-time data retrieval.
+  ❌ Why the others are incorrect
+  • B. Topic variable + Formula: Variables store values, and formulas manipulate data. Neither executes an HTTP request.
+  • D. Knowledge source: Used for grounding answers, not explicitly executing authenticated REST API calls.
+  • E. Generative answers: Generates grounded responses but does not automatically execute arbitrary REST API requests.
+  • F. Global variable + Redirect: Variables store data, while Redirect nodes transfer conversation control to another topic, not an external API.
+
 <a id="q2-53"></a>
 ## Q2.53 (ID 419324)
 
@@ -2092,6 +2590,34 @@ _DRAG DROP — the original ExamTopics question expects you to drag and drop ite
   Configure authentication for the API
   Test the API configuration
 - **Snoopy70** (1 upvotes [Most Recent]): Correct answer is here => https://learn.microsoft.com/en-us/microsoft-copilot-studio/agent-extend-action-rest-api#add-a-rest-api-tool-to-your-agent
+
+<a id="q2-57"></a>
+## Q2.57 (ID 419287)
+
+Note: This question is part of a series of questions that present the same scenario. Each question in the series contains a unique solution that might meet the stated goals. Some question sets might have more than one correct solution, while others might not have a correct solution.
+After you answer a question in this section, you will NOT be able to return to it. As a result, these questions will not appear on the review screen.
+A company is configuring an agent in Copilot Studio that uses a generative answers node inside multiple topics.
+The company requires responses to meet the following requirements:
+Must use an executive summary format.
+Must apply only within a specific topic.
+Must continue using configured knowledge sources.
+Must comply with connector security controls.
+You need to configure a custom prompt to meet the formatting requirements.
+Solution: Create a custom prompt tool in the specific topic that instructs the model to respond using an executive-summary structure.
+Does the solution meet the goal?
+
+✅ **A.** Yes
+⭕ **B.** No
+
+**Correct answer:** A
+**Most voted:** A
+
+### Top explanations
+- **Arcadiuz** (1 upvotes [Most Recent, Selected Answer: A]): A custom prompt tool within a specific topic meets the requirements because:
+  Executive summary: The prompt instructs the AI to generate responses in the required format.
+  Topic-specific: The formatting instructions apply only within that topic, not across the entire agent.
+  Knowledge sources: The agent can continue using its configured knowledge sources.
+  Security: The prompt does not bypass existing connector authentication or security controls.
 
 <a id="q3-1"></a>
 ## Q3.1 (ID 419319)
@@ -2278,6 +2804,26 @@ _DRAG DROP — the original ExamTopics question expects you to drag and drop ite
   Reuse the same solution across environments without modifying its components: Use environment variables in the solution.
   Ensure production receives a locked-down version of the solution: Deploy the solution as managed.
 - **faisalronnie** (1 upvotes): Use environment variablesChange environment-specific values without changing solution componentsDeploy as unmanagedAllow solution components to be edited in the target environmentDeploy as managedPrevent solution components from being edited in the target environment
+
+<a id="q4-6"></a>
+## Q4.6 (ID 419303)
+
+A team has an existing agent in Copilot Studio and must move it to a different target location without rebuilding the agent. Some builders use Copilot Studio in the web app, while others use Copilot Studio in Microsoft Teams.
+You need a supported approach to move the existing agent to the target location using ALM practices. The solution must avoid rebuilding the agent.
+You need to move the existing agent to the target location using a supported method.
+What should you do?
+
+⭕ **A.** Remove agent components directly from the solution so that export and import will succeed.
+⭕ **B.** Duplicate the agent in the source and manually recreate the changes in the target to avoid solution dependencies.
+✅ **C.** Create a custom solution, add the existing agent to the solution, export the solution with the agent, and import the solution into the target environment.
+⭕ **D.** Publish the agent to a channel and use the channel configuration as the transport mechanism to the target environment.
+
+**Correct answer:** C
+**Most voted:** C
+
+### Top explanations
+- **mailincomputer** (1 upvotes [Most Recent, Selected Answer: C]): Solutions are the recommended way to move existing agents between environments in Copilot Studio using Application Lifecycle Management (ALM).
+  By creating a custom solution and adding the existing agent, developers can export the solution from the source environment and import it into the target environment without rebuilding the agent.
 
 <a id="q4-11"></a>
 ## Q4.11 (ID 419282)
