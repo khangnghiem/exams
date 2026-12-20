@@ -1,6 +1,6 @@
 # AB-730 AI Business Professional Study Guide
 
-_89 questions generated from ExamTopics discussions._
+_91 questions generated from ExamTopics discussions._
 
 **Official Exam & Registration:** [Register for AB-730 on Microsoft Learn](https://learn.microsoft.com/en-us/credentials/certifications/ai-business-professional/?practice-assessment-type=certification)
 
@@ -32,6 +32,7 @@ _89 questions generated from ExamTopics discussions._
 - [Q1.24](#q1-24)
 - [Q1.25](#q1-25)
 - [Q1.26](#q1-26)
+- [Q1.32](#q1-32)
 - [Q2.1](#q2-1)
 - [Q2.2](#q2-2)
 - [Q2.3](#q2-3)
@@ -95,6 +96,7 @@ _89 questions generated from ExamTopics discussions._
 - [Q3.19](#q3-19)
 - [Q3.20](#q3-20)
 - [Q3.21](#q3-21)
+- [Q3.31](#q3-31)
 
 <a id="q1-1"></a>
 ## Q1.1 (ID 383712)
@@ -746,6 +748,25 @@ How does Microsoft 365 Copilot maintain the privacy and security of your organiz
 ### Top explanations
 - **89d5ded** (2 upvotes [Most Recent, Selected Answer: D]): Correct answer: D. Copilot inherits all the security, compliance, and privacy policies configured by your organization in Microsoft 365.
   Microsoft states that Microsoft 365 Copilot uses the same permissions, security boundaries, compliance controls, and privacy settings that are already configured in Microsoft 365. Users can only access content that they already have permission to access, and Copilot respects existing organizational policies
+
+<a id="q1-32"></a>
+## Q1.32 (ID 437689)
+
+You have a project named Project1.
+A user named User1 has access to the current email messages, meeting recaps, and files for Project1. A public website contains an older launch plan for Project1.
+User1 asks Microsoft Copilot to identify changes made to the launch plan.
+What is the primary context that Copilot will use to generate the response?
+
+✅ **A.** the emails, meetings, and files for Project1
+⭕ **B.** all the organizational content, including content that User1 cannot access
+⭕ **C.** only the original plan from the public website
+⭕ **D.** only the model’s pretraining data
+
+**Correct answer:** A
+**Most voted:** A
+
+### Top explanations
+- **Mozes1023** (1 upvotes [Most Recent, Selected Answer: A]): A is the correct answer as Copilot focuses on work context data first.
 
 <a id="q2-1"></a>
 ## Q2.1 (ID 383721)
@@ -2444,3 +2465,27 @@ _HOTSPOT — the original ExamTopics question expects you to mark areas on the e
 - **Sheryle** (1 upvotes): N - Copilot notebooks are personal, temporary working spaces for gathering content and reasoning. They aren’t used to build or publish agents. Agents are created using Copilot Agent Builder or Copilot Studio, not notebooks.
   Y- Copilot notebooks support Audio Overview, allowing Copilot to generate a spoken summary of the notebook’s content—useful for quick reviews or accessibility.
   N-Notebooks are not auto-updating. Copilot only uses the references that are explicitly added by you at the time. It does not automatically discover or inject new sources over time.
+
+<a id="q3-31"></a>
+## Q3.31 (ID 437715)
+
+HOTSPOT
+You schedule a Microsoft Teams meeting.
+You need to meet the following requirements:
+•	Automatically capture structured notes based on participant discussions during the meeting.
+•	Provide participants with access to the notes after the meeting.
+What should you do? To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ab-730/437715_0.png)
+
+_HOTSPOT — the original ExamTopics question expects you to mark areas on the exhibit above; the correct hotspot coordinates are not published._
+
+**Most voted:**
+- Facilitator: Automatically captures structured meeting notes, key discussion points, and action items using AI.
+- Meeting chat: Participants can access the AI-generated notes after the meeting through the Teams meeting chat.
+
+### Top explanations
+- **PecasCR** (1 upvotes [Most Recent]): Facilitator: Automatically captures structured meeting notes, key discussion points, and action items using AI.
+  Meeting chat: Participants can access the AI-generated notes after the meeting through the Teams meeting chat.

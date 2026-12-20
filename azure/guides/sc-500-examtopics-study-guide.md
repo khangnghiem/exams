@@ -1,6 +1,6 @@
 # SC-500 Implementing End-to-End Security Controls for Cloud and AI Workloads Study Guide
 
-_149 questions generated from ExamTopics discussions._
+_161 questions generated from ExamTopics discussions._
 
 **Official Exam & Registration:** [Register for SC-500 on Microsoft Learn](https://learn.microsoft.com/en-us/credentials/certifications/cloud-and-ai-security-engineer-associate/?practice-assessment-type=certification)
 
@@ -51,6 +51,7 @@ _149 questions generated from ExamTopics discussions._
 - [Q1.43](#q1-43)
 - [Q1.44](#q1-44)
 - [Q1.45](#q1-45)
+- [Q1.47](#q1-47)
 - [Q1.48](#q1-48)
 - [Q1.49](#q1-49)
 - [Q1.50](#q1-50)
@@ -122,11 +123,14 @@ _149 questions generated from ExamTopics discussions._
 - [Q1.120](#q1-120)
 - [Q1.121](#q1-121)
 - [Q1.122](#q1-122)
+- [Q1.124](#q1-124)
 - [Q1.125](#q1-125)
 - [Q1.126](#q1-126)
+- [Q1.128](#q1-128)
 - [Q1.129](#q1-129)
 - [Q1.130](#q1-130)
 - [Q1.133](#q1-133)
+- [Q1.134](#q1-134)
 - [Q1.136](#q1-136)
 - [Q1.137](#q1-137)
 - [Q1.138](#q1-138)
@@ -143,16 +147,24 @@ _149 questions generated from ExamTopics discussions._
 - [Q1.163](#q1-163)
 - [Q1.166](#q1-166)
 - [Q1.173](#q1-173)
+- [Q1.174](#q1-174)
+- [Q1.175](#q1-175)
+- [Q1.176](#q1-176)
+- [Q1.179](#q1-179)
 - [Q1.181](#q1-181)
 - [Q1.182](#q1-182)
+- [Q1.183](#q1-183)
 - [Q1.185](#q1-185)
 - [Q1.186](#q1-186)
+- [Q1.187](#q1-187)
 - [Q1.191](#q1-191)
 - [Q1.192](#q1-192)
 - [Q1.198](#q1-198)
 - [Q1.200](#q1-200)
 - [Q1.201](#q1-201)
 - [Q1.203](#q1-203)
+- [Q1.204](#q1-204)
+- [Q1.205](#q1-205)
 - [Q1.206](#q1-206)
 - [Q1.207](#q1-207)
 
@@ -1587,6 +1599,29 @@ _DRAG DROP — the original ExamTopics question expects you to drag and drop ite
 - **rkrau** (1 upvotes [Most Recent]): No I go with
   Agent1: Delegated permissions
   Agent2: RSC, while Teams Resource-Specific Consent (RSC) … allows you to grant permissions to an app or agent on a per-team basis, rather than at the tenant level.and „minimize the access scope, while meeting each agent’s operating model“.
+
+<a id="q1-47"></a>
+## Q1.47 (ID 414726)
+
+DRAG DROP
+You have three internet-facing Azure App Service web apps named App1, App2, and Арр3. Each app uses built-in authentication. App2 hosts a backend API.
+Some corporate users can sign in to App2, even though they should NOT be able to use the API.
+You need to restrict App2 access to assigned Microsoft Entra users and groups.
+What should you configure for App2? To answer, drag the appropriate configurations to the correct methods. Each configuration may be used once, more than once, or not at all. You may need to drag the split bar between panes or scroll to view content.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/sc-500/414726_0.png)
+
+_DRAG DROP — the original ExamTopics question expects you to drag and drop items; the correct targets are not published._
+
+**Most voted:**
+- Authentication method: The Microsoft identity provider
+- Access control method: A role-based access control (RBAC) assignment
+
+### Top explanations
+- **ACSC** (1 upvotes [Most Recent]): Authentication method: The Microsoft identity provider
+  Access control method: A role-based access control (RBAC) assignment
 
 <a id="q1-48"></a>
 ## Q1.48 (ID 414727)
@@ -3820,6 +3855,32 @@ _HOTSPOT — the original ExamTopics question expects you to mark areas on the e
   Role3 (Microsoft Entra Role): Role1 and built-in Microsoft Entra roles only (or the respective option matching custom Microsoft Entra role cloning which allows cloning from existing custom Microsoft Entra roles like Role1 and Microsoft Entra built-in roles, but not Azure built-in roles since Entra ID and Azure RBAC are separate directory/control planes).
   Role4 (Azure Role): Role2 and built-in Azure roles only (allowing cloning from existing custom Azure roles like Role2 and built-in Azure roles).
 
+<a id="q1-124"></a>
+## Q1.124 (ID 433515)
+
+HOTSPOT
+You have a Microsoft 365 tenant that uses Microsoft Security Copilot and Microsoft Defender XDR.
+Access to Microsoft Defender XDR is managed by using Microsoft Entra global roles.
+The Phishing Triage Agent is available in Microsoft Defender. The required agent prerequisites and approvals are complete.
+Two users will perform the following tasks:
+•	User1 will enable and manage the Phishing Triage Agent settings.
+•	User2 will use Security Copilot in Microsoft Defender XDR to manage phishing incidents identified by the agent.
+You need to assign the least-privileged built-in Microsoft Entra role and Security Copilot role combination to each user.
+Which roles should you adding to each user? To answer, select the appropriate options in the answer area.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/sc-500/433515_0.png)
+
+_HOTSPOT — the original ExamTopics question expects you to mark areas on the exhibit above; the correct hotspot coordinates are not published._
+
+**Most voted:**
+- User1: Security Administrator in Microsoft Entra and Security Copilot Owner
+- User2: Security Operator in Microsoft Entra and Security Copilot Contributor
+
+### Top explanations
+- **ACSC** (1 upvotes [Most Recent]): User1: Security Administrator in Microsoft Entra and Security Copilot Owner
+  User2: Security Operator in Microsoft Entra and Security Copilot Contributor
+
 <a id="q1-125"></a>
 ## Q1.125 (ID 433383)
 
@@ -3874,6 +3935,34 @@ _HOTSPOT — the original ExamTopics question expects you to mark areas on the e
   SQL1 will have TDE enabled automatically. SQL1 is in RG3. Since RG3 has a DeployIfNotExists policy for TDE, Azure Policy will remediate the resource and enable TDE automatically.
 - **azuretrainer1** (1 upvotes [Most Recent]): No, Yes, Yes
   SQL1 will have TDE enabled automatically: No — Because Azure Policy with a standard Audit or Modify effect flags or modifies configurations, but standard Transparent Data Encryption (TDE) policies typically use Audit or Deny, or require manual remediation rather than automatically enabling it on pre-existing databases unless specifically assigned with a DeployIfNotExists effect.   The deployment of SQL2 will fail: Yes — Because if an Azure Policy with a Deny effect is assigned (requiring TDE to be enabled), attempting to deploy or update SQL2 with TDE disabled will cause the deployment to be blocked and fail.   SQL3 will be deployed and marked as noncompliant: Yes — Because if the policy assignment uses an Audit effect, SQL3 will successfully deploy with TDE disabled, but it will immediately be flagged and reported as noncompliant in Microsoft Defender for Cloud / Azure Policy dashboards.
+
+<a id="q1-128"></a>
+## Q1.128 (ID 434686)
+
+HOTSPOT
+You have the hierarchy of azure resources shown in the following exhibit.
+RG1, RG2, and RG3 are resource groups.
+RG2 contains a virtual machine named VM2.
+You assign role-based access control (RBAC) roles to the users shown in the following table.
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/sc-500/434686_0.png)
+- Exhibit 2: ![Exhibit 2](../assets/exhibits/sc-500/434686_1.png)
+- Exhibit 3: ![Exhibit 3](../assets/exhibits/sc-500/434686_2.png)
+
+_HOTSPOT — the original ExamTopics question expects you to mark areas on the exhibit above; the correct hotspot coordinates are not published._
+
+**Most voted:**
+- User1: Yes
+- User2: Yes
+- User3: Yes – from inside the OS VM
+
+### Top explanations
+- **ACSC** (1 upvotes [Most Recent]): User1: Yes
+  User2: Yes
+  User3: Yes – from inside the OS VM
 
 <a id="q1-129"></a>
 ## Q1.129 (ID 433360)
@@ -3963,6 +4052,34 @@ Solution: You add the system-assigned managed identities of VM1 and VM2 to a Mic
   ❌ Intentar agregar las identidades administradas asignadas por el sistema de VM1 y VM2 a un grupo de seguridad de Microsoft Entra no es una solución válida para este escenario.
   Por tanto, el enfoque correcto es conceder el rol de datos directamente a cada identidad administrada
 - **oztech** (1 upvotes [Selected Answer: B]): For System-Assigned identities, the only valid approach is to assign the Storage Blob Data Contributor role to each VM's identity individually.
+
+<a id="q1-134"></a>
+## Q1.134 (ID 433489)
+
+DRAG DROP
+You have a Microsoft Entra tenant.
+On January1, you configure a Multifactor authentication registration policy that has the following settings:
+•	Assignments: All users
+•	Require Microsoft Entra ID authentication registration: Enabled
+•	Enforce policy: On
+On January 3, you create two new users named User1 and User2.
+On January 5, User1 authenticates to Microsoft Entra ID for the first time. On January 7, User2 authenticates to Microsoft Entra ID for the first time.
+On which date will User1 and User2 be forced to register for MFA? To answer, drag the appropriate dates to the correct users. Each date may be used once, more than once, or not at all. You may need to drag the split bar between panes or scroll to view content.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/sc-500/433489_0.png)
+
+_DRAG DROP — the original ExamTopics question expects you to drag and drop items; the correct targets are not published._
+
+**Most voted:**
+- User1 Calculation: First authenticates on January 5 + 14 days = January 19.
+- User2 Calculation: First authenticates on January 7 + 14 days = January 21.
+
+### Top explanations
+- **Yotovi2121** (2 upvotes [Most Recent]): Unlike Security Defaults (which forces immediate registration on day one), Microsoft hardcodes a non-configurable 14-day grace period into the Entra ID Protection MFA registration policy.
+  • User1 Calculation: First authenticates on January 5 + 14 days = January 19.
+  • User2 Calculation: First authenticates on January 7 + 14 days = January 21.
 
 <a id="q1-136"></a>
 ## Q1.136 (ID 433364)
@@ -4381,6 +4498,122 @@ _HOTSPOT — the original ExamTopics question expects you to mark areas on the e
   The SAS expired on 12/31/2025, so it’s invalid whether the year in the statement is 2025 or 2026. User1’s role doesn’t matter for the same reason.
   The uncertainty: I’m not sure the question author intended the resource-type trap. If the author only meant the date and policy to matter, the answer would be Yes, Yes, No. I chose No, No, No because the exhibit deliberately lists resource types as “Container” only. If you have the official answer, check which of the two it gives. Statement 3 is No either way.
 
+<a id="q1-174"></a>
+## Q1.174 (ID 433371)
+
+HOTSPOT
+You have two Azure subscriptions named Sub1 and Sub2 that contain the virtual networks shown in the following table.
+You have an Azure Virtual Network Manager instance that has the following settings:
+•	Name: NetNgr1
+•	Region: East US
+•	Features: Connectivity
+•	Management scope: Sub1
+For NetMgr1, you create the target network groups shown in the following table.
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/sc-500/433371_0.png)
+- Exhibit 2: ![Exhibit 2](../assets/exhibits/sc-500/433371_1.png)
+- Exhibit 3: ![Exhibit 3](../assets/exhibits/sc-500/433371_2.png)
+
+_HOTSPOT — the original ExamTopics question expects you to mark areas on the exhibit above; the correct hotspot coordinates are not published._
+
+**Most voted:**
+- Solution: Yes · No · Yes
+- You can add VNet1 to Group2: Yes. According to Microsoft Learn, group membership is many-to-many: "Each virtual network can participate in multiple network groups." VNet1 can be in Group2 in addition to being in Group1.
+- You can add VNet2 to Group1: No. VNet2 is located in Sub2, but the management scope of NetMgr1 is limited to Sub1. Static members can only be selected from within the scope of the Network Manager.
+- You can add Subnet3 to Group3: Yes. Group3 has a member type of "Subnet"; Subnet3 is located in VNet3, which is within Sub1 (within the scope). The region does not matter—network groups are global containers that can include members from any region.
+
+### Top explanations
+- **rkrau** (1 upvotes [Most Recent]): Solution: Yes · No · Yes
+  You can add VNet1 to Group2: Yes. According to Microsoft Learn, group membership is many-to-many: "Each virtual network can participate in multiple network groups." VNet1 can be in Group2 in addition to being in Group1.
+  You can add VNet2 to Group1: No. VNet2 is located in Sub2, but the management scope of NetMgr1 is limited to Sub1. Static members can only be selected from within the scope of the Network Manager.
+  You can add Subnet3 to Group3: Yes. Group3 has a member type of "Subnet"; Subnet3 is located in VNet3, which is within Sub1 (within the scope). The region does not matter—network groups are global containers that can include members from any region.
+
+<a id="q1-175"></a>
+## Q1.175 (ID 434792)
+
+HOTSPOT
+You have an Azure subscription that is linked to a Microsoft Entra tenant and contains the virtual machines shown in the following table.
+The subnets of the virtual networks have the service endpoints shown in the following table.
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/sc-500/434792_0.png)
+- Exhibit 2: ![Exhibit 2](../assets/exhibits/sc-500/434792_1.png)
+- Exhibit 3: ![Exhibit 3](../assets/exhibits/sc-500/434792_2.png)
+
+_HOTSPOT — the original ExamTopics question expects you to mark areas on the exhibit above; the correct hotspot coordinates are not published._
+
+**Most voted:**
+- Yes: Azure Storage service endpoints use the VM's private IP address as the source IP.
+- No: A service endpoint connection to Key Vault uses the private IP, not the VM's public IP.
+- No: Authentication to Microsoft Entra ID uses the public IP address for outbound Internet connectivity, not either IP interchangeably.
+
+### Top explanations
+- **rkrau** (1 upvotes [Most Recent]): Explanation:
+  1. Yes: Azure Storage service endpoints use the VM's private IP address as the source IP.
+  2. No: A service endpoint connection to Key Vault uses the private IP, not the VM's public IP.
+  3. No: Authentication to Microsoft Entra ID uses the public IP address for outbound Internet connectivity, not either IP interchangeably.
+
+<a id="q1-176"></a>
+## Q1.176 (ID 433366)
+
+DRAG DROP
+You need to deploy an Azure Kubernetes Service (AKS) cluster that will contain an initial node pool named Pool1 for general workloads and an additional node pool named Pool2 for sensitive workloads. Each node pool must be assigned to a subnet, and pod IP addresses will be allocated directly from the subnet. The solution must support future node pools and minimize administrative effort.
+Which type of subnet should you assign for each node pool? To answer, drag the appropriate subnet types to the correct node pools. Each subnet type may be used once, more than once, or not at all. You may need to drag the split bar between panes or scroll to view content.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/sc-500/433366_0.png)
+
+_DRAG DROP — the original ExamTopics question expects you to drag and drop items; the correct targets are not published._
+
+**Most voted:**
+- Solution: Use an "Azure Container Networking Interface (CNI) subnet" for both Pool1 and Pool2. Only with Azure CNI do pods receive their IP addresses directly from the VNet subnet. Each node pool can have its own dedicated subnet, which isolates sensitive workloads and leaves room for additional node pools.
+- CNI Overlay is incorrect: Pod IPs are drawn from a private overlay range, not from the subnet.
+- kubenet is incorrect: Pods use a separate pod address range with NAT, which increases management overhead.
+- Delegated subnet is incorrect: Delegated subnets are intended for services such as ACI or App Service; they are not the appropriate subnet type for AKS node pools.
+
+### Top explanations
+- **rkrau** (1 upvotes [Most Recent]): Solution: Use an "Azure Container Networking Interface (CNI) subnet" for both Pool1 and Pool2. Only with Azure CNI do pods receive their IP addresses directly from the VNet subnet. Each node pool can have its own dedicated subnet, which isolates sensitive workloads and leaves room for additional node pools.
+  CNI Overlay is incorrect: Pod IPs are drawn from a private overlay range, not from the subnet.
+  kubenet is incorrect: Pods use a separate pod address range with NAT, which increases management overhead.
+  Delegated subnet is incorrect: Delegated subnets are intended for services such as ACI or App Service; they are not the appropriate subnet type for AKS node pools.
+
+<a id="q1-179"></a>
+## Q1.179 (ID 433502)
+
+HOTSPOT
+You have an Azure key vault named sk2311 configured as shown in the following exhibit.
+Sk2311 contains the items shown in the following table.
+In Sk2311, the following events occur in sequence:
+•	Item1 is deleted.
+•	Item2 and Policy1 are deleted.
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/sc-500/433502_0.png)
+- Exhibit 2: ![Exhibit 2](../assets/exhibits/sc-500/433502_1.png)
+- Exhibit 3: ![Exhibit 3](../assets/exhibits/sc-500/433502_2.png)
+
+_HOTSPOT — the original ExamTopics question expects you to mark areas on the exhibit above; the correct hotspot coordinates are not published._
+
+**Most voted:**
+- Solution: No / No / Yes
+- No: Soft delete protects keys, secrets, and certificates, but not access policies. Policy1 must be recreated.
+- No: Item1 has been soft-deleted. Its name remains reserved until it is either restored or permanently deleted. Therefore, a new key with this name cannot be created.
+- Yes: Item2 can be restored within the 90-day period. The fact that purge protection is disabled simply means that it could also be permanently deleted before that period ends.
+
+### Top explanations
+- **rkrau** (1 upvotes [Most Recent]): Solution: No / No / Yes
+  No: Soft delete protects keys, secrets, and certificates, but not access policies. Policy1 must be recreated.
+  No: Item1 has been soft-deleted. Its name remains reserved until it is either restored or permanently deleted. Therefore, a new key with this name cannot be created.
+  Yes: Item2 can be restored within the 90-day period. The fact that purge protection is disabled simply means that it could also be permanently deleted before that period ends.
+
 <a id="q1-181"></a>
 ## Q1.181 (ID 435201)
 
@@ -4439,6 +4672,28 @@ _HOTSPOT — the original ExamTopics question expects you to mark areas on the e
   Variable1	Can be accessed from inside container1 and the Azure portal
   Variable2	Can be accessed from inside container1 only
 
+<a id="q1-183"></a>
+## Q1.183 (ID 433410)
+
+HOTSPOT
+You have an Azure subscription.
+You plan to deploy a virtual machine named VM1.
+You need to use confidential disk encryption on VM1.
+Which virtual machine series should you use for VM1, and which type of disks can by encrypted by using confidential disk encryption? To answer, select the appropriate options in the answer area?
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/sc-500/433410_0.png)
+
+_HOTSPOT — the original ExamTopics question expects you to mark areas on the exhibit above; the correct hotspot coordinates are not published._
+
+**Most voted:**
+- VM series: ECasv5. Confidential Disk Encryption is available only on Confidential VMs, and the ECasv5 series falls into this category. The Ddsv5, Lsv2, and NVadsA10v5 series are standard (non-confidential) series.
+- Disks: The OS disk only. This encryption binds the OS disk's keys to the VM's virtual TPM. Data disks are not included.
+
+### Top explanations
+- **rkrau** (1 upvotes [Most Recent]): VM series: ECasv5. Confidential Disk Encryption is available only on Confidential VMs, and the ECasv5 series falls into this category. The Ddsv5, Lsv2, and NVadsA10v5 series are standard (non-confidential) series.
+  Disks: The OS disk only. This encryption binds the OS disk's keys to the VM's virtual TPM. Data disks are not included.
+
 <a id="q1-185"></a>
 ## Q1.185 (ID 433379)
 
@@ -4483,6 +4738,37 @@ What should you configure first?
 
 ### Top explanations
 - **M15tin** (1 upvotes [Most Recent, Selected Answer: A]): Para integrar una cuenta de AWS con Microsoft Defender for Cloud y permitir que las nuevas instancias Amazon EC2 reciban automáticamente los componentes necesarios de Defender for Servers, primero debes configurar el conector nativo de la nube (native cloud connector).
+
+<a id="q1-187"></a>
+## Q1.187 (ID 433457)
+
+HOTSPOT
+You have an Azure subscription that contains a virtual network named VNet1. Vnet1 contains the subnets shown in the following table.
+The subscription contains the virtual machines shown in the following table.
+VM3 contains a service that listens for connections on port 8080.
+For VM1, you configure just-in-time (JIT) VM access as shown in the following exhibit.
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/sc-500/433457_0.png)
+- Exhibit 2: ![Exhibit 2](../assets/exhibits/sc-500/433457_1.png)
+- Exhibit 3: ![Exhibit 3](../assets/exhibits/sc-500/433457_2.png)
+- Exhibit 4: ![Exhibit 4](../assets/exhibits/sc-500/433457_3.png)
+
+_HOTSPOT — the original ExamTopics question expects you to mark areas on the exhibit above; the correct hotspot coordinates are not published._
+
+**Most voted:**
+- Solution: No / No / No. JIT applies only to inbound connections to VM1. The RDP port 3389 opens only after a request is made, and then only for the 10.10.0.0/24 (Subnet1) and 192.168.10.0/24 (Subnet3) ranges.
+- No: VM3 has no JIT rule. An RDP connection from VM1 to VM3 is governed by standard NSG rules and is not subject to a three-hour time limit.
+- No: VM2 is located in the 172.16.0.0/24 range, which is not among the permitted ranges. Consequently, it cannot access VM1, even after a request is made.
+- No: Although VM3 is within a permitted range, the port remains closed unless a request is made.
+
+### Top explanations
+- **rkrau** (1 upvotes [Most Recent]): Solution: No / No / No. JIT applies only to inbound connections to VM1. The RDP port 3389 opens only after a request is made, and then only for the 10.10.0.0/24 (Subnet1) and 192.168.10.0/24 (Subnet3) ranges.
+  No: VM3 has no JIT rule. An RDP connection from VM1 to VM3 is governed by standard NSG rules and is not subject to a three-hour time limit.
+  No: VM2 is located in the 172.16.0.0/24 range, which is not among the permitted ranges. Consequently, it cannot access VM1, even after a request is made.
+  No: Although VM3 is within a permitted range, the port remains closed unless a request is made.
 
 <a id="q1-191"></a>
 ## Q1.191 (ID 433388)
@@ -4643,6 +4929,55 @@ Which resources can be protected by using Defender for Cloud?
 
 ### Top explanations
 - **M15tin** (1 upvotes [Most Recent, Selected Answer: E]): Microsoft Defender for Cloud puede evaluar/proteger estos tipos de recursos. En particular, VM1, Vault1 y storage1 cuentan con planes específicos de Defender, mientras que VNet1 puede formar parte de las evaluaciones y recomendaciones de postura de seguridad de Defender for Cloud.
+
+<a id="q1-204"></a>
+## Q1.204 (ID 433387)
+
+You have an Azure subscription named Sub1 that contains a resource group named RG1. RG1 contains an Azure logic app named App1.
+You need to ensure that a user named User1 can add App1 as a playbook in Microsoft Sentinel. The solution must follow the principle of least privilege.
+Which role should you assign to User1?
+
+⭕ **A.** Logic App Operator for RG1
+⭕ **B.** Microsoft Sentinel Contributor for Sub1
+⭕ **C.** Logic App Operator for Sub1
+⭕ **D.** Microsoft Sentinel Contributor for RG1
+✅ **E.** Logic App Contributor for RG1
+
+**Correct answer:** E
+**Most voted:** E
+
+### Top explanations
+- **ACSC** (2 upvotes [Most Recent, Selected Answer: E]): According to https://learn.microsoft.com/en-us/azure/sentinel/roles#built-in-azure-roles-for-microsoft-sentinel only Logic App contributor can create or edit a playbook in Microsoft Sentinel.
+- **rkrau** (1 upvotes [Selected Answer: E]): Solution: E, Logic App Contributor for RG1. A playbook is a Logic App. According to the Microsoft Learn roles page, the Logic App Contributor role is required to create and edit playbooks. RG1 is the smallest appropriate scope, as App1 is located there.
+  A and C are incorrect: The Logic App Operator role only allows for reading, starting, or enabling/disabling Logic Apps; it does not permit editing.
+  B and D are incorrect: According to the roles table, the Microsoft Sentinel Contributor role has no permissions for playbooks. Furthermore, Sub1 would be an excessively broad scope.
+
+<a id="q1-205"></a>
+## Q1.205 (ID 433358)
+
+HOTSPOT
+You have a management group named MG1 that contains an Azure subscription named Sub1. Sub1 contains the resources shown in the following table.
+You need to protect the resources in Sub1 by using Microsoft Defender for Servers Plan1 and Microsoft Defender for Key Vault.
+From the Azure portal, on which resources can you enable Defender for Servers Plan 1, and on which resources can you enable Defender for Key Vault? To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/sc-500/433358_0.png)
+- Exhibit 2: ![Exhibit 2](../assets/exhibits/sc-500/433358_1.png)
+
+_HOTSPOT — the original ExamTopics question expects you to mark areas on the exhibit above; the correct hotspot coordinates are not published._
+
+**Most voted:**
+- Solution: "Sub1 only" in both cases.
+- Defender for Servers Plan 1: Sub1 only. In the Azure portal, Defender plans are enabled on a per-subscription basis. According to Microsoft Learn, while Plan 1 can be enabled for individual VMs, this is only possible via the REST API, a script, or Azure Policy—not through the portal. At the workspace level, only Plan 2 is available.
+- Defender for Key Vault: Sub1 only. This plan is enabled for the entire subscription, protecting all Key Vaults contained within it. It is not possible to select individual vaults, resource groups, or management groups via the portal.
+
+### Top explanations
+- **rkrau** (2 upvotes): Solution: "Sub1 only" in both cases.
+  Defender for Servers Plan 1: Sub1 only. In the Azure portal, Defender plans are enabled on a per-subscription basis. According to Microsoft Learn, while Plan 1 can be enabled for individual VMs, this is only possible via the REST API, a script, or Azure Policy—not through the portal. At the workspace level, only Plan 2 is available.
+  Defender for Key Vault: Sub1 only. This plan is enabled for the entire subscription, protecting all Key Vaults contained within it. It is not possible to select individual vaults, resource groups, or management groups via the portal.
+- **ACSC** (1 upvotes [Most Recent]): The answer is correct. Sub1 and VM1 only / Sub1 only. https://learn.microsoft.com/en-us/azure/defender-for-cloud/plan-defender-for-servers-select-plan#decide-on-deployment-scope
+  https://learn.microsoft.com/en-us/azure/defender-for-cloud/tutorial-enable-key-vault-plan
 
 <a id="q1-206"></a>
 ## Q1.206 (ID 433620)

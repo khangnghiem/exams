@@ -1,6 +1,6 @@
 # DP-750 Implementing Data Engineering Solutions Using Azure Databricks Study Guide
 
-_39 questions generated from ExamTopics discussions._
+_45 questions generated from ExamTopics discussions._
 
 **Official Exam & Registration:** [Register for DP-750 on Microsoft Learn](https://learn.microsoft.com/en-us/credentials/certifications/implementing-data-engineering-solutions-using-azure-databricks/?practice-assessment-type=certification)
 
@@ -29,15 +29,21 @@ _39 questions generated from ExamTopics discussions._
 - [Q2.5](#q2-5)
 - [Q2.6](#q2-6)
 - [Q2.7](#q2-7)
+- [Q2.8](#q2-8)
+- [Q2.9](#q2-9)
 - [Q2.10](#q2-10)
 - [Q2.11](#q2-11)
 - [Q2.12](#q2-12)
+- [Q2.13](#q2-13)
+- [Q2.14](#q2-14)
+- [Q2.15](#q2-15)
 - [Q2.18](#q2-18)
 - [Q2.20](#q2-20)
 - [Q3.1](#q3-1)
 - [Q3.3](#q3-3)
 - [Q3.12](#q3-12)
 - [Q3.16](#q3-16)
+- [Q3.19](#q3-19)
 - [Q3.20](#q3-20)
 - [Q3.21](#q3-21)
 - [Q3.26](#q3-26)
@@ -876,6 +882,56 @@ NOTE: Each correct selection is worth one point.
   - Set it to 30 days.
   - After 30 days, VACUUM can permanently remove the obsolete data files.
 
+<a id="q2-8"></a>
+## Q2.8 (ID 417051)
+
+You have an Azure Databricks workspace that is enabled for Unity Catalog and contains two catalogs named Catalog1 and Catalog2.
+An external application uses a service principal named SP1 to connect to a SQL warehouse.
+You need to ensure that SP1 can query the data in Catalog1 and Catalog2. The solution must follow the principle of least privilege.
+Which permissions should you grant to SP1 for the catalogs?
+
+⭕ **A.** USE SCHEMA and SELECT
+⭕ **B.** USE CATALOG and SELECT
+✅ **C.** USE CATALOG, USE SCHEMA, and SELECT
+⭕ **D.** USE CATALOG and USE SCHEMA
+
+**Correct answer:** C
+**Most voted:** C
+
+### Top explanations
+- **Ruben7536** (1 upvotes [Most Recent, Selected Answer: C]): To query a table in Unity Catalog, SP1 needs three privileges at once:
+  USE CATALOG on the catalog
+  USE SCHEMA on the schema
+  SELECT on the table
+
+<a id="q2-9"></a>
+## Q2.9 (ID 417052)
+
+You have an Azure Databricks workspace that is enabled for Unity Catalog and contains a catalog named Catalog1. Catalog1 contains a table named Transactions. Transactions contains the following columns:
+transaction_id
+customer_name
+email_address
+credit_card_number
+transaction_amount
+You need to ensure that business analysts can query all the rows in the Transactions table. The solution must meet the following requirements:
+Prevent the analysts from seeing the full values in the email_address and credit_card_number columns.
+Ensure that the analysts can see only the values after the @ character in each email address.
+Ensure that the analysts can see only the last four digits of each credit card number.
+Enable the analysts to query the table without errors.
+Follow the principle of least privilege.
+What should you do?
+
+⭕ **A.** Grant the analysts the SELECT permission for the Transactions table and apply column-level encryption.
+⭕ **B.** Grant the analysts the SELECT permission for columns that do NOT contain sensitive data.
+⭕ **C.** Grant the analysts the SELECT permission for the Transactions table and implement row-level filters.
+✅ **D.** Grant the analysts the SELECT permission for the Transactions table and apply column masks to email_address and credit_card_number.
+
+**Correct answer:** D
+**Most voted:** D
+
+### Top explanations
+- **Ruben7536** (1 upvotes [Most Recent, Selected Answer: D]): A column mask is a SQL function that Unity Catalog applies to a column when it's queried. Analysts query the table normally and get the masked values, with no errors.
+
 <a id="q2-10"></a>
 ## Q2.10 (ID 417053)
 
@@ -973,6 +1029,82 @@ Does this meet the goal?
   Data must NOT be copied into Databricks-managed storage !!!
   A Lakeflow Connect pipeline ingests/replicates data from Microsoft SQL Server into Databricks-managed Delta tables. That means the data is copied into Databricks storage.
 - **Khan_ss** (1 upvotes [Selected Answer: B]): B.) NO: its talking about foreign catalog
+
+<a id="q2-13"></a>
+## Q2.13 (ID 417056)
+
+Note: This section contains one or more sets of questions with the same scenario and problem. Each question presents a unique solution to the problem. You must determine whether the solution meets the stated goals. More than one solution in the set might solve the problem. It is also possible that none of the solutions in the set solve the problem.
+After you answer a question in this section, you will NOT be able to return. As a result, these questions do not appear on the Review Screen.
+You have an Azure Databricks workspace named Workspace1 that contains a lakehouse and is enabled for Unity Catalog.
+You have a connection to a Microsoft SQL Server database named DB1.
+You need to expose the schemas and tables of DB1 to meet the following requirements:
+The schemas and tables can be queried in Databricks.
+The schemas and tables appear alongside other Unity Catalog objects.
+The data is NOT copied into Databricks-managed storage.
+Solution: You create a Databricks access connector.
+Does this meet the goal?
+
+⭕ **A.** Yes
+✅ **B.** No
+
+**Correct answer:** B
+**Most voted:** B
+
+### Top explanations
+- **Ruben7536** (1 upvotes [Most Recent, Selected Answer: B]): A Databricks access connector is a managed identity for accessing Azure Storage, for example as the credential behind an external location. It can't connect to a SQL Server database or make its schemas and tables appear in Unity Catalog.
+
+<a id="q2-14"></a>
+## Q2.14 (ID 417057)
+
+Note: This section contains one or more sets of questions with the same scenario and problem. Each question presents a unique solution to the problem. You must determine whether the solution meets the stated goals. More than one solution in the set might solve the problem. It is also possible that none of the solutions in the set solve the problem.
+After you answer a question in this section, you will NOT be able to return. As a result, these questions do not appear on the Review Screen.
+You have an Azure Databricks workspace named Workspace1 that contains a lakehouse and is enabled for Unity Catalog.
+You have a connection to a Microsoft SQL Server database named DB1.
+You need to expose the schemas and tables of DB1 to meet the following requirements:
+The schemas and tables can be queried in Databricks.
+The schemas and tables appear alongside other Unity Catalog objects.
+The data is NOT copied into Databricks-managed storage.
+Solution: You create a foreign catalog in Catalog Explorer.
+Does this meet the goal?
+
+✅ **A.** Yes
+⭕ **B.** No
+
+**Correct answer:** A
+**Most voted:** A
+
+### Top explanations
+- **Ruben7536** (1 upvotes [Most Recent, Selected Answer: A]): A foreign catalog created on the existing connection to DB1 is Lakehouse Federation, and it meets all three requirements:
+  Queryable in Databricks: you query it with standard SQL, and the queries are pushed down to SQL Server.
+  Alongside other Unity Catalog objects: DB1's schemas and tables appear in Unity Catalog, with UC permissions and lineage.
+  No copy: the data stays in SQL Server and is read when you query it.
+
+<a id="q2-15"></a>
+## Q2.15 (ID 417058)
+
+Note: This section contains one or more sets of questions with the same scenario and problem. Each question presents a unique solution to the problem. You must determine whether the solution meets the stated goals. More than one solution in the set might solve the problem. It is also possible that none of the solutions in the set solve the problem.
+After you answer a question in this section, you will NOT be able to return. As a result, these questions do not appear on the Review Screen.
+You have an Azure Databricks workspace named Workspace1 that contains a lakehouse and is enabled for Unity Catalog.
+You have a connection to a Microsoft SQL Server database named DB1.
+You need to expose the schemas and tables of DB1 to meet the following requirements:
+The schemas and tables can be queried in Databricks.
+The schemas and tables appear alongside other Unity Catalog objects.
+The data is NOT copied into Databricks-managed storage.
+Solution: You create a new native catalog in Unity Catalog.
+Does this meet the goal?
+
+⭕ **A.** Yes
+✅ **B.** No
+
+**Correct answer:** B
+**Most voted:** B
+
+### Top explanations
+- **Ruben7536** (1 upvotes [Most Recent, Selected Answer: B]): A native (standard) catalog in Unity Catalog holds managed or external tables. To query DB1 there, you would have to ingest or copy the data into Databricks storage, which breaks the third requirement.
+  The solution that works is Lakehouse Federation: create a foreign catalog that uses the existing SQL Server connection. A foreign catalog:
+  mirrors DB1's schemas and tables, which you can query in Databricks
+  appears in Unity Catalog next to your other catalogs
+  runs queries against SQL Server directly, so no data is copied into Databricks-managed storage
 
 <a id="q2-18"></a>
 ## Q2.18 (ID 417061)
@@ -1207,6 +1339,26 @@ Does this meet the goal?
 ### Top explanations
 - **zxc01** (4 upvotes [Most Recent, Selected Answer: A]): It will drop rows for both null and NaN. It means null value will be dropped and match the requirement. However, in real production, must take care if we want to keep NaN values.
 - **zxc01** (2 upvotes [Selected Answer: B]): It will drop rows which include null or NaN. the question only asks to filter out null values. I am not sure it needs to keep NaN?
+
+<a id="q3-19"></a>
+## Q3.19 (ID 417082)
+
+HOTSPOT
+You have an Azure Databricks workspace that is enabled for Unity Catalog.
+You plan to run the following PySpark code.
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/dp-750/417082_0.png)
+- Exhibit 2: ![Exhibit 2](../assets/exhibits/dp-750/417082_1.png)
+
+_HOTSPOT — the original ExamTopics question expects you to mark areas on the exhibit above; the correct hotspot coordinates are not published._
+
+**Most voted:** depends on what element means. If it is a row the answer is yes
+
+### Top explanations
+- **ruggerofreddi** (1 upvotes [Most Recent]): depends on what element means. If it is a row the answer is yes
 
 <a id="q3-20"></a>
 ## Q3.20 (ID 417083)

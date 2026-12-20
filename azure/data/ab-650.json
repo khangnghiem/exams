@@ -259,6 +259,60 @@
     "skill_area_label": "Configure and manage Microsoft 365 tenants and workloads"
   },
   {
+    "discussion_id": "view-1-4",
+    "exam": "ab-650",
+    "topic": 1,
+    "question_number": 4,
+    "question_id": "1018749",
+    "question_text": "HOTSPOT\nYour company has a Microsoft 365 subscription that contains the domains shown in the following exhibit.\nUse the drop-down menus to select the answer choice that completes each statement based on the information presented in the graphic.\nNOTE: Each correct selection is worth one point.",
+    "choices": [],
+    "correct_answers": [],
+    "voted_answers_tally": [],
+    "most_voted_answer": "Official ExamTopics answer key (see exhibit below)",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/ab-650/view/",
+    "question_type": "hotspot",
+    "raw_html": "                     HOTSPOT<br/>\nYour company has a Microsoft 365 subscription that contains the domains shown in the following exhibit.<br/>\n<img src=\"https://img.examtopics.com/ab-650/image9.png\" title=\"image9\"/><br/>\nUse the drop-down menus to select the answer choice that completes each statement based on the information presented in the graphic.<br/>\nNOTE: Each correct selection is worth one point.<br/>\n<img src=\"https://img.examtopics.com/ab-650/image10.png\" title=\"image10\"/>",
+    "exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/ab-650/1018749_0.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/ab-650/image9.png",
+        "local_path": "assets/exhibits/ab-650/1018749_0.png",
+        "downloaded": true
+      },
+      {
+        "kind": "image",
+        "src": "assets/exhibits/ab-650/1018749_1.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/ab-650/image10.png",
+        "local_path": "assets/exhibits/ab-650/1018749_1.png",
+        "downloaded": true
+      }
+    ],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "answer_exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/ab-650/1018749_ans_0.png",
+        "alt": "Official answer key exhibit",
+        "original_url": "https://img.examtopics.com/ab-650/image11.png",
+        "local_path": "assets/exhibits/ab-650/1018749_ans_0.png",
+        "downloaded": true
+      }
+    ],
+    "_backfill_source": {
+      "confidence": "official_view_key",
+      "upvotes": 0,
+      "pattern": "exam_view_page_1"
+    },
+    "skill_area": 1,
+    "skill_area_label": "Configure and manage Microsoft 365 tenants and workloads"
+  },
+  {
     "discussion_id": "430867",
     "exam": "ab-650",
     "topic": 1,
@@ -384,6 +438,64 @@
     "question_type": "single",
     "raw_html": "\r\n                  You have a Microsoft 365 subscription.<br>\nYour company has multiple branch offices, including a branch office named Branch1. The users in Branch1 connect to Microsoft 365 by using a corporate web proxy.<br/>\nOn the Network connectivity page in the Microsoft 365 admin center, Branch1 displays the following network insight:<br/>\n“We’re detecting WebSocket (WSS) connection failures to the domain: *.cloud.microsoft, which causes Copilot to not work correctly for your users.”<br/>\nHTTPS access to Microsoft 365 apps from Branch1 succeeds.<br/>\nYou need to resolve the insight without changing connectivity for the other branch offices.<br/>\nWhat should you configure?",
     "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 1,
+    "skill_area_label": "Configure and manage Microsoft 365 tenants and workloads"
+  },
+  {
+    "discussion_id": "view-1-7",
+    "exam": "ab-650",
+    "topic": 1,
+    "question_number": 7,
+    "question_id": "1018752",
+    "question_text": "You have a Microsoft 365 subscription that has an initial domain named contoso.onmicrosoft.com and two verified custom domains named contoso.com and fabrikam.com.\nThe contoso.com domain is NOT the default domain. No users, groups, or applications reference contoso.com.\nThe subscription contains the administrator accounts shown in the following table.\nYou need to delete contoso.com by using an account that is assigned the minimum required Microsoft Entra role.\nWhich account should you use?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "[email protected]",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "[email protected]",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "[email protected]",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "[email protected]",
+        "correct": true,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "voted_answers_tally": [],
+    "most_voted_answer": "D",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/ab-650/view/",
+    "question_type": "single",
+    "raw_html": "                     You have a Microsoft 365 subscription that has an initial domain named contoso.onmicrosoft.com and two verified custom domains named contoso.com and fabrikam.com.<br/>\nThe contoso.com domain is NOT the default domain. No users, groups, or applications reference contoso.com.<br/>\nThe subscription contains the administrator accounts shown in the following table.<br/>\n<img src=\"https://img.examtopics.com/ab-650/image14.png\" title=\"image14\"/><br/>\nYou need to delete contoso.com by using an account that is assigned the minimum required Microsoft Entra role.<br/>\nWhich account should you use?",
+    "exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/ab-650/1018752_0.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/ab-650/image14.png",
+        "local_path": "assets/exhibits/ab-650/1018752_0.png",
+        "downloaded": true
+      }
+    ],
     "drag_drop_items": [],
     "drag_drop_targets": [],
     "drag_drop_error": null,

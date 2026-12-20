@@ -80,7 +80,7 @@ CERTIFICATION_TIERS: tuple[dict[str, str], ...] = (
     {
         "id": "associate",
         "title": "Intermediate & Associate — Azure, Fabric & Microsoft AI",
-        "subtitle": "Role-based Azure AI, MLOps, Microsoft Fabric, Databricks, SQL AI, Copilot Studio, and Cloud/AI Security.",
+        "subtitle": "Role-based Azure AI, MLOps, Microsoft Fabric, Power BI, Databricks, SQL AI, Copilot Studio, and Cloud/AI Security.",
     },
     {
         "id": "github",
@@ -90,7 +90,7 @@ CERTIFICATION_TIERS: tuple[dict[str, str], ...] = (
     {
         "id": "beginner",
         "title": "Beginner & Fundamentals Level",
-        "subtitle": "Foundational Azure AI, Azure Data, and Microsoft 365 Copilot & Agent administration.",
+        "subtitle": "Foundational Azure Cloud, Azure AI, Azure Data, and Microsoft 365 Copilot & Agent administration.",
     },
 )
 
@@ -111,6 +111,7 @@ EXAM_CATALOG: tuple[dict[str, str], ...] = (
     {"slug": "dp-700", "tier": "associate", "badge": "Microsoft Fabric", "title": "Implementing Data Engineering Solutions Using Microsoft Fabric", "cert_slug": "fabric-data-engineer-associate"},
     {"slug": "dp-750", "tier": "associate", "badge": "Azure Databricks", "title": "Implementing Data Engineering Solutions Using Azure Databricks", "cert_slug": "implementing-data-engineering-solutions-using-azure-databricks"},
     {"slug": "dp-800", "tier": "associate", "badge": "2026 SQL & Fabric AI", "title": "Developing AI-Enabled Database Solutions", "cert_slug": "developing-ai-enabled-database-solutions"},
+    {"slug": "pl-300", "tier": "associate", "badge": "Power BI", "title": "Microsoft Power BI Data Analyst", "cert_slug": "data-analyst-associate"},
     {"slug": "ab-620", "tier": "associate", "badge": "Copilot Studio AI", "title": "Designing and Building Integrated AI Solutions in Copilot Studio", "cert_slug": "ai-agent-builder-associate"},
     {"slug": "ab-410", "tier": "associate", "badge": "Intelligent Apps AI", "title": "Building Intelligent Applications", "cert_slug": "intelligent-applications-builder-associate"},
     {"slug": "ab-400", "tier": "associate", "badge": "Power Platform AI", "title": "Extending Microsoft Power Platform Solutions with Code and AI", "cert_slug": "power-platform-developer-associate"},
@@ -128,6 +129,7 @@ EXAM_CATALOG: tuple[dict[str, str], ...] = (
     {"slug": "gh-100", "tier": "github", "badge": "GitHub Enterprise", "title": "GitHub Enterprise Administrator", "cert_slug": "github-administration"},
     {"slug": "gh-900", "tier": "github", "badge": "GitHub Foundations", "title": "GitHub Foundations", "cert_slug": "github-foundations"},
     # Tier 4: Beginner / Fundamentals Level (bottom)
+    {"slug": "az-900", "tier": "beginner", "badge": "Beginner · Azure Cloud", "title": "Microsoft Azure Fundamentals", "cert_slug": "azure-fundamentals"},
     {"slug": "ai-901", "tier": "beginner", "badge": "Beginner · Azure AI", "title": "Microsoft Azure AI Fundamentals", "cert_slug": "azure-ai-fundamentals"},
     {"slug": "dp-900", "tier": "beginner", "badge": "Beginner · Azure Data", "title": "Microsoft Azure Data Fundamentals", "cert_slug": "azure-data-fundamentals"},
     {"slug": "ab-900", "tier": "beginner", "badge": "Beginner · Copilot & Agents", "title": "Microsoft 365 Copilot and Agent Administration Fundamentals", "cert_slug": "copilot-and-agent-administration-fundamentals"},
@@ -217,6 +219,12 @@ SKILL_AREA_LABELS: dict[str, dict[int, str]] = {
         1: "Design and develop database solutions",
         2: "Secure, optimize, and deploy database solutions",
         3: "Implement AI capabilities in database solutions",
+    },
+    "pl-300": {
+        1: "Prepare the data",
+        2: "Model the data",
+        3: "Visualize and analyze the data",
+        4: "Manage and secure Power BI",
     },
     # Associate — Copilot Studio, Business AI & Cloud/AI Security
     "ab-620": {
@@ -323,6 +331,11 @@ SKILL_AREA_LABELS: dict[str, dict[int, str]] = {
         7: "Explore the GitHub community",
     },
     # Beginner / Fundamentals
+    "az-900": {
+        1: "Describe cloud concepts",
+        2: "Describe Azure architecture and services",
+        3: "Describe Azure management and governance",
+    },
     "ai-901": {
         1: "Identify AI concepts and capabilities",
         2: "Implement AI solutions by using Microsoft Foundry",
@@ -354,6 +367,13 @@ TOPIC_LABELS["ai-901"][1] = "Exam A — Microsoft Azure AI Fundamentals"
 TOPIC_LABELS["ab-410"][1] = "Exam A — Building Intelligent Applications"
 TOPIC_LABELS["sc-500"][1] = "Exam A — Implementing End-to-End Security Controls for Cloud and AI Workloads"
 TOPIC_LABELS["dp-900"][1] = "Exam A — Microsoft Azure Data Fundamentals"
+TOPIC_LABELS["az-900"][1] = "Exam A — Microsoft Azure Fundamentals"
+TOPIC_LABELS["pl-300"][1] = "Question Set 1"
+TOPIC_LABELS["pl-300"][2] = "Question Set 2"
+TOPIC_LABELS["pl-300"][3] = "Question Set 3"
+TOPIC_LABELS["pl-300"][4] = "Question Set 4"
+for _t in range(5, 15):
+    TOPIC_LABELS["pl-300"][_t] = "Case Studies & End-to-End Scenarios"
 
 
 # ---------------------------------------------------------------------------
@@ -3563,7 +3583,13 @@ def render_question_html(
     ordered = _sort_comments(q.get("comments", []) or [])
     backfill_meta = q.get("_backfill_source") or {}
     is_community_note = backfill_meta.get("confidence") == "community_note"
-    note_badge = '<span class="confidence-badge">Community note</span>' if is_community_note else ""
+    is_official_view_key = backfill_meta.get("confidence") == "official_view_key"
+    if is_official_view_key:
+        note_badge = '<span class="confidence-badge">Official ExamTopics key</span>'
+    elif is_community_note:
+        note_badge = '<span class="confidence-badge">Community note</span>'
+    else:
+        note_badge = ""
 
     parts.append('<div class="answer-shell">')
     parts.append('<div class="answer-locked">')
@@ -3593,13 +3619,23 @@ def render_question_html(
         mv_missing_cls = "" if has_most_voted else " answer-missing"
         fallback_msg = "Not provided — see discussion below" if ordered else "Not provided"
         mv_display = render_answer_value_html(raw_mv) if has_most_voted else f"<strong>{fallback_msg}</strong>"
-        card_label = "Community answer (Most voted)" if has_most_voted else "Community answer"
+        if is_official_view_key:
+            card_label = "Official answer key"
+        else:
+            card_label = "Community answer (Most voted)" if has_most_voted else "Community answer"
         parts.append('<div class="answer-grid answer-grid-single">')
         parts.append(
             f'<div class="answer-card{mv_missing_cls}">'
             f'<div class="label-row"><span class="label">{card_label}</span>{note_badge}</div>'
             f"{mv_display}</div>"
         )
+        parts.append("</div>")
+
+    answer_exhibits = q.get("answer_exhibits") or []
+    if answer_exhibits:
+        parts.append('<div class="answer-exhibits">')
+        for idx, ans_ex in enumerate(answer_exhibits):
+            parts.append(render_exhibit(ans_ex, idx, f"{label_text} Answer"))
         parts.append("</div>")
 
     if vote_bars_html:
@@ -4197,7 +4233,7 @@ def build_index_html(exams_summary: list[dict[str, Any]]) -> str:
       <button type="button" id="hub-theme" class="theme-btn" aria-label="Toggle dark mode">🌙</button>
     </header>
     <search class="hub-toolbar" aria-label="Filter certification study guides">
-      <input type="search" id="hub-search" placeholder="Filter exams by code, title, or track (e.g. AI-500, Copilot, Databricks, GH-300)…" aria-label="Filter certification study guides">
+      <input type="search" id="hub-search" placeholder="Filter exams by code, title, or track (e.g. AI-500, PL-300, AZ-900, Copilot, GH-300)…" aria-label="Filter certification study guides">
       <div class="tier-pills">{"".join(tier_jump_pills)}</div>
     </search>
     {"".join(sections_html)}
@@ -4413,6 +4449,26 @@ def build_markdown(exam: str, questions: list[dict[str, Any]]) -> str:
             for mvl in mv_lines:
                 prefix = "" if re.match(r"^(?:[-*•]|\d+[.)])\s+", mvl) else "- "
                 lines.append(f"{prefix}{mvl}")
+        answer_exhibits = q.get("answer_exhibits") or []
+        if answer_exhibits:
+            lines.append("")
+            lines.append("**Answer exhibits**")
+            for idx, ex in enumerate(answer_exhibits):
+                kind = (ex.get("kind") or "").lower()
+                if kind == "image":
+                    local = ex.get("local_path") or ex.get("src") or ""
+                    rel = exhibit_rel_path(local)
+                    if not rel and ex.get("src") and not ex["src"].startswith("http"):
+                        rel = f"../{ex['src'].lstrip('/')}"
+                    if rel and local and _exhibit_exists(local):
+                        alt = ex.get("alt") or f"Answer Exhibit {idx + 1}"
+                        lines.append(f"- Answer Exhibit {idx + 1}: ![{alt}]({rel})")
+                    else:
+                        orig = ex.get("original_url") or ""
+                        if orig:
+                            lines.append(f"- Answer Exhibit {idx + 1}: [View original on ExamTopics]({orig})")
+                        else:
+                            lines.append(f"- Answer Exhibit {idx + 1}: _(image not available offline)_")
         lines.append("")
         comments = _sort_comments(q.get("comments", []) or [])[:5]
         if comments:

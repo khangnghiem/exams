@@ -1,6 +1,6 @@
 # AB-900 Microsoft 365 Copilot and Agent Administration Fundamentals Study Guide
 
-_87 questions generated from ExamTopics discussions._
+_91 questions generated from ExamTopics discussions._
 
 **Official Exam & Registration:** [Register for AB-900 on Microsoft Learn](https://learn.microsoft.com/en-us/credentials/certifications/copilot-and-agent-administration-fundamentals/?practice-assessment-type=certification)
 
@@ -21,6 +21,7 @@ _87 questions generated from ExamTopics discussions._
 - [Q1.13](#q1-13)
 - [Q1.14](#q1-14)
 - [Q1.15](#q1-15)
+- [Q1.16](#q1-16)
 - [Q1.17](#q1-17)
 - [Q1.18](#q1-18)
 - [Q1.19](#q1-19)
@@ -68,6 +69,7 @@ _87 questions generated from ExamTopics discussions._
 - [Q2.28](#q2-28)
 - [Q2.29](#q2-29)
 - [Q2.30](#q2-30)
+- [Q2.31](#q2-31)
 - [Q3.1](#q3-1)
 - [Q3.2](#q3-2)
 - [Q3.3](#q3-3)
@@ -84,6 +86,7 @@ _87 questions generated from ExamTopics discussions._
 - [Q3.14](#q3-14)
 - [Q3.15](#q3-15)
 - [Q3.16](#q3-16)
+- [Q3.17](#q3-17)
 - [Q3.18](#q3-18)
 - [Q3.19](#q3-19)
 - [Q3.20](#q3-20)
@@ -93,6 +96,7 @@ _87 questions generated from ExamTopics discussions._
 - [Q3.24](#q3-24)
 - [Q3.25](#q3-25)
 - [Q3.26](#q3-26)
+- [Q3.27](#q3-27)
 
 <a id="q1-1"></a>
 ## Q1.1 (ID 385257)
@@ -496,6 +500,25 @@ What should you use?
 ### Top explanations
 - **michou1524** (4 upvotes [Most Recent, Selected Answer: B]): Within the SharePoint Administration Center, you can navigate to the list of Active sites, select a specific site, and adjust the External sharing settings. This is where you can configure the site to prevent sharing with people outside your organization.
 - **hierro** (2 upvotes [Selected Answer: B]): centro de administración de SharePoint: Dentro del centro de administración de SharePoint, puedes navegar a la lista de Sitios activos, seleccionar un sitio específico y ajustar la configuración de "Uso compartido externo". Aquí es donde puedes establecer que no se permita el uso compartido con personas ajenas a la organización para ese sitio en particular.
+
+<a id="q1-16"></a>
+## Q1.16 (ID 407436)
+
+HOTSPOT
+Select the answer that correctly completes the sentence.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ab-900/407436_0.png)
+
+_HOTSPOT — the original ExamTopics question expects you to mark areas on the exhibit above; the correct hotspot coordinates are not published._
+
+**Most voted:** Not provided
+
+**Answer exhibits**
+- Answer Exhibit 1: ![Official answer key exhibit](../assets/exhibits/ab-900/987843_ans_0.png)
+
+### Top explanations
+- **PDBrahma** (1 upvotes [Most Recent]): A - Microsoft Defender XDR
 
 <a id="q1-17"></a>
 ## Q1.17 (ID 407437)
@@ -1747,6 +1770,30 @@ _HOTSPOT — the original ExamTopics question expects you to mark areas on the e
 - **hierro** (1 upvotes): Es identify sensitive information and where it is located.
   Data Explorer Es una herramienta de Microsoft Purview diseñada para proporcionar visibilidad sobre el contenido que ha sido clasificado por los tipos de información sensible o etiquetas de sensibilidad.
 
+<a id="q2-31"></a>
+## Q2.31 (ID 440022)
+
+You are investigating a Microsoft Purview data loss prevention (DLP) alert.
+You need to view the details of the alert and how it relates to other alerts.
+What should you use?
+
+⭕ **A.** the Microsoft Intune admin center
+✅ **B.** the Microsoft Defender portal
+⭕ **C.** the Microsoft Entra admin center
+⭕ **D.** the Microsoft 365 admin center
+
+**Correct answer:** B
+**Most voted:** B
+
+### Top explanations
+- **killionb12** (1 upvotes [Most Recent, Selected Answer: B]): Explanation
+  The Microsoft Defender portal integrates Microsoft Purview DLP alerts into its unified incident management experience.
+  It allows administrators to:
+  - View detailed DLP alert information.
+  - Investigate users, devices, and sensitive data involved.
+  - Correlate DLP alerts with other security alerts.
+  - Investigate related alerts grouped into a single incident.
+
 <a id="q3-1"></a>
 ## Q3.1 (ID 385270)
 
@@ -2162,6 +2209,24 @@ What should you use?
   Surface anomalies and patterns in datasets
   Produce a written summary of findings
 
+<a id="q3-17"></a>
+## Q3.17 (ID 407469)
+
+HOTSPOT
+Your organization has a Microsoft 365 subscription that contains a Microsoft SharePoint site named Site1.
+You need to identify any changes made by a site administrator to the site settings of Site1.
+Which report should you use in the SharePoint admin center? To answer, select the appropriate report in the answer area.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ab-900/407469_0.png)
+
+_HOTSPOT — the original ExamTopics question expects you to mark areas on the exhibit above; the correct hotspot coordinates are not published._
+
+**Most voted:** Change History is the right answer
+
+### Top explanations
+- **killionb12** (1 upvotes [Most Recent]): Change History is the right answer
+
 <a id="q3-18"></a>
 ## Q3.18 (ID 407470)
 
@@ -2384,3 +2449,24 @@ What should you include in the recommendation?
 - **FS202** (1 upvotes [Most Recent, Selected Answer: B]): A custom Microsoft 365 Copilot agent
 - **Acrious** (1 upvotes [Selected Answer: C]): C, based on the requirements none of the others meet the criteria. A personal one is only good for that person who created it, researcher nope, a notebook is not for this, although technically you could create a notebook and do some of the things, but an Agent is the only thing that can scope to all the requirements
 - **944e7a1** (1 upvotes): It would be a custom agent (so B) because the data has to be grounded to a specific site. C would work if we were going through multiple data sources.
+
+<a id="q3-27"></a>
+## Q3.27 (ID 440028)
+
+You have a Microsoft 365 subscription that uses Microsoft 365 Copilot.
+You need to recommend a solution to enable users to create agents. The solution must meet the following requirements:
+•	The agents must answer questions based on only selected Microsoft SharePoint sites, folders, or files.
+•	The users must be able to create the agents without using developer tools.
+•	The agents must be available in Microsoft Teams chat and SharePoint.
+What should you include in the recommendation?
+
+✅ **A.** SharePoint
+⭕ **B.** Microsoft Copilot Studio
+⭕ **C.** Microsoft 365 Agents Toolkit
+⭕ **D.** Agent Builder in Microsoft 365 Copilot
+
+**Correct answer:** A
+**Most voted:** A
+
+### Top explanations
+- **killionb12** (1 upvotes [Most Recent, Selected Answer: A]): Correct answer based on requirements

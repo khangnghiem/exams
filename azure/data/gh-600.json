@@ -516,6 +516,168 @@
     "skill_area_label": "Prepare agent architecture and SDLC processes"
   },
   {
+    "discussion_id": "view-2-9",
+    "exam": "gh-600",
+    "topic": 2,
+    "question_number": 9,
+    "question_id": "1022616",
+    "question_text": "DRAG DROP\nYou have a GitHub repository that has a GitHub Actions workflow. The workflow runs an AI agent that deploys a containerized service.\nYou need to update the workflow so that only one production deployment can run at a time, and any currently running production deployments are cancelled when a new run starts.\nHow should you complete the workflow? To answer, drag the appropriate values to the correct targets. Each value may be used once, more than once, or not at all. You may need to drag the split bar between panes or scroll to view content.\nNOTE: Each correct selection is worth one point.",
+    "choices": [],
+    "correct_answers": [],
+    "voted_answers_tally": [],
+    "most_voted_answer": "Official ExamTopics answer key (see exhibit below)",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/gh-600/view/",
+    "question_type": "drag_drop",
+    "raw_html": "                     DRAG DROP<br/>\n<br/>\r\nYou have a GitHub repository that has a GitHub Actions workflow. The workflow runs an AI agent that deploys a containerized service.<br/>\n<br/>\r\nYou need to update the workflow so that only one production deployment can run at a time, and any currently running production deployments are cancelled when a new run starts.<br/>\n<br/>\r\nHow should you complete the workflow? To answer, drag the appropriate values to the correct targets. Each value may be used once, more than once, or not at all. You may need to drag the split bar between panes or scroll to view content.<br/>\n<br/>\r\nNOTE: Each correct selection is worth one point.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/gh-600/image54.png\"/>",
+    "exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/gh-600/1022616_0.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/gh-600/image54.png",
+        "local_path": "assets/exhibits/gh-600/1022616_0.png",
+        "downloaded": true
+      }
+    ],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "answer_exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/gh-600/1022616_ans_0.png",
+        "alt": "Official answer key exhibit",
+        "original_url": "https://img.examtopics.com/gh-600/image55.png",
+        "local_path": "assets/exhibits/gh-600/1022616_ans_0.png",
+        "downloaded": true
+      }
+    ],
+    "_backfill_source": {
+      "confidence": "official_view_key",
+      "upvotes": 0,
+      "pattern": "exam_view_page_1"
+    },
+    "skill_area": 2,
+    "skill_area_label": "Prepare agent architecture and SDLC processes"
+  },
+  {
+    "discussion_id": "view-2-10",
+    "exam": "gh-600",
+    "topic": 2,
+    "question_number": 10,
+    "question_id": "1022617",
+    "question_text": "DRAG DROP\nYou have a GitHub repository that uses GitHub Actions to run an autonomous coding agent workflow.\nYour team requires that session logs be captured as workflow artifacts so that agent runs can be audited and traced back to a specific execution and code state.\nHow should you complete the workflow? To answer, drag the appropriate values to the correct targets. Each value may be used once, more than once, or not at all. You may need to drag the split bar between panes or scroll to view content.\nNOTE: Each correct selection is worth one point.",
+    "choices": [],
+    "correct_answers": [],
+    "voted_answers_tally": [],
+    "most_voted_answer": "Official ExamTopics answer key (see exhibit below)",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/gh-600/view/",
+    "question_type": "drag_drop",
+    "raw_html": "                     DRAG DROP<br/>\n<br/>\r\nYou have a GitHub repository that uses GitHub Actions to run an autonomous coding agent workflow.<br/>\n<br/>\r\nYour team requires that session logs be captured as workflow artifacts so that agent runs can be audited and traced back to a specific execution and code state.<br/>\n<br/>\r\nHow should you complete the workflow? To answer, drag the appropriate values to the correct targets. Each value may be used once, more than once, or not at all. You may need to drag the split bar between panes or scroll to view content.<br/>\n<br/>\r\nNOTE: Each correct selection is worth one point.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/gh-600/image56.png\"/>",
+    "exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/gh-600/1022617_0.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/gh-600/image56.png",
+        "local_path": "assets/exhibits/gh-600/1022617_0.png",
+        "downloaded": true
+      }
+    ],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "answer_exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/gh-600/1022617_ans_0.png",
+        "alt": "Official answer key exhibit",
+        "original_url": "https://img.examtopics.com/gh-600/image57.png",
+        "local_path": "assets/exhibits/gh-600/1022617_ans_0.png",
+        "downloaded": true
+      }
+    ],
+    "_backfill_source": {
+      "confidence": "official_view_key",
+      "upvotes": 0,
+      "pattern": "exam_view_page_1"
+    },
+    "skill_area": 2,
+    "skill_area_label": "Prepare agent architecture and SDLC processes"
+  },
+  {
+    "discussion_id": "433959",
+    "exam": "gh-600",
+    "topic": 2,
+    "question_number": 14,
+    "question_id": "433959",
+    "question_text": "You have a GitHub repository that uses the GitHub Copilot coding agent. The repository uses strict branch protections on the main branch.\nYou maintain a long-lived branch named release/1.4 that has different dependencies and CI checks.\nYou need the agent to create a hotfix that is implemented and validated against the release/1.4 branch. The solution must prevent the agent from basing its work on main.\nWhat should you do?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "Require human reviews on changes to main.",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "Add concurrency: release/1.4 to .github/workflows/copilot-setup-steps.yml.",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "In .github/copilot-instructions.md, instruct the agent to always check out release/1.4 instead of main when creating hotfixes.",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "Select the repository and the release/1.4 branch in the Copilot agents UI before you run the agent task.",
+        "correct": true,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "voted_answers_tally": [
+      {
+        "voted_answers": "D",
+        "vote_count": 1,
+        "is_most_voted": true
+      }
+    ],
+    "most_voted_answer": "D",
+    "comments": [
+      {
+        "comment_id": "1812853",
+        "author": "simonverma",
+        "date_title": "December 03, 2026 05:25 pm",
+        "text": "Explanation\nSelecting release/1.4 ensures GitHub Copilot uses that branch as the base for the hotfix.\nThe agent works with the dependencies and CI configuration associated with release/1.4.\nThe resulting pull request targets release/1.4 instead of main.",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent",
+          "Selected Answer: D"
+        ],
+        "selected_answer": "D",
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/433959-exam-gh-600-topic-2-question-14-discussion/",
+    "question_type": "single",
+    "raw_html": "\r\n                  You have a GitHub repository that uses the GitHub Copilot coding agent. The repository uses strict branch protections on the main branch.<br>\n<br/>\nYou maintain a long-lived branch named release/1.4 that has different dependencies and CI checks.<br/>\n<br/>\nYou need the agent to create a hotfix that is implemented and validated against the release/1.4 branch. The solution must prevent the agent from basing its work on main.<br/>\n<br/>\nWhat should you do?",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 2,
+    "skill_area_label": "Prepare agent architecture and SDLC processes"
+  },
+  {
     "discussion_id": "421449",
     "exam": "gh-600",
     "topic": 3,
@@ -1827,6 +1989,93 @@
     "question_type": "single",
     "raw_html": "\r\n                  You have a GitHub Copilot Enterprise subscription.<br>\n<br/>\nDevelopers use Microsoft Visual Studio Code.<br/>\n<br/>\nYou need to configure an array of subagents that can be invoked by an agent.<br/>\n<br/>\nWhat should you configure in the YAML frontmatter for the agent?",
     "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 3,
+    "skill_area_label": "Implement tool use and environment interaction"
+  },
+  {
+    "discussion_id": "433883",
+    "exam": "gh-600",
+    "topic": 3,
+    "question_number": 20,
+    "question_id": "433883",
+    "question_text": "You have a custom agent profile file named test-agent.agent.md that contains the following YAML frontmatter.\nIn the same repository, you have a JSON configuration file named mcp.json that contains the following content.\nYou need to ensure that the GitHub Model Context Protocol (MCP) server is available to test the agent. The solution must allow only the copilot toolset.\nWhat should you do?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "In test-agent.agent.md, replace line 04 with the following. tools: ['tool-a', 'tool-b', 'github/copilot']",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "In test-agent.agent.md, replace line 04 with the following. tools: ['copilot/*']",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "In test-agent.agent.md, replace line 04 with the following. tools: ['tool-a', 'tool-b', 'github/*']",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "In mcp.json, replace \"servers\": with mcp-servers:.",
+        "correct": false,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "voted_answers_tally": [
+      {
+        "voted_answers": "A",
+        "vote_count": 1,
+        "is_most_voted": true
+      }
+    ],
+    "most_voted_answer": "A",
+    "comments": [
+      {
+        "comment_id": "1812711",
+        "author": "cayenne06",
+        "date_title": "December 02, 2026 07:26 pm",
+        "text": "I believe A is the intended answer, as it preserves the existing tools while targeting github/copilot.\nHowever, according to the official GitHub documentation, MCP toolsets are configured through the server URL (e.g., /mcp/x/copilot). The github/copilot syntax is not explicitly documented as a way to enable an entire toolset in an agent's YAML configuration.\nTherefore, A seems the most plausible choice, but the question is technically ambiguous.",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent",
+          "Selected Answer: A"
+        ],
+        "selected_answer": "A",
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/433883-exam-gh-600-topic-3-question-20-discussion/",
+    "question_type": "single",
+    "raw_html": "\r\n                  You have a custom agent profile file named test-agent.agent.md that contains the following YAML frontmatter.<br>\n<br/>\n<img src=\"https://img.examtopics.com/gh-600/image63.png\"/><br/>\n<br/>\nIn the same repository, you have a JSON configuration file named mcp.json that contains the following content.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/gh-600/image64.png\"/><br/>\n<br/>\nYou need to ensure that the GitHub Model Context Protocol (MCP) server is available to test the agent. The solution must allow only the copilot toolset.<br/>\n<br/>\nWhat should you do?",
+    "exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/gh-600/433883_0.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/gh-600/image63.png",
+        "local_path": "assets/exhibits/gh-600/433883_0.png",
+        "downloaded": true
+      },
+      {
+        "kind": "image",
+        "src": "assets/exhibits/gh-600/433883_1.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/gh-600/image64.png",
+        "local_path": "assets/exhibits/gh-600/433883_1.png",
+        "downloaded": true
+      }
+    ],
     "drag_drop_items": [],
     "drag_drop_targets": [],
     "drag_drop_error": null,

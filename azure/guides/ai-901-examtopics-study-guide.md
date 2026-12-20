@@ -1,6 +1,6 @@
 # AI-901 Microsoft Azure AI Fundamentals Study Guide
 
-_50 questions generated from ExamTopics discussions._
+_57 questions generated from ExamTopics discussions._
 
 **Official Exam & Registration:** [Register for AI-901 on Microsoft Learn](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/?practice-assessment-type=certification)
 
@@ -15,6 +15,7 @@ _50 questions generated from ExamTopics discussions._
 - [Q1.7](#q1-7)
 - [Q1.8](#q1-8)
 - [Q1.9](#q1-9)
+- [Q1.10](#q1-10)
 - [Q1.11](#q1-11)
 - [Q1.12](#q1-12)
 - [Q1.13](#q1-13)
@@ -30,14 +31,18 @@ _50 questions generated from ExamTopics discussions._
 - [Q1.24](#q1-24)
 - [Q1.26](#q1-26)
 - [Q1.28](#q1-28)
+- [Q1.29](#q1-29)
 - [Q1.30](#q1-30)
+- [Q1.31](#q1-31)
 - [Q1.32](#q1-32)
+- [Q1.33](#q1-33)
 - [Q1.35](#q1-35)
 - [Q1.36](#q1-36)
 - [Q1.37](#q1-37)
 - [Q1.41](#q1-41)
 - [Q1.42](#q1-42)
 - [Q1.43](#q1-43)
+- [Q1.48](#q1-48)
 - [Q1.49](#q1-49)
 - [Q1.54](#q1-54)
 - [Q1.56](#q1-56)
@@ -47,6 +52,7 @@ _50 questions generated from ExamTopics discussions._
 - [Q1.63](#q1-63)
 - [Q1.65](#q1-65)
 - [Q1.66](#q1-66)
+- [Q1.71](#q1-71)
 - [Q1.76](#q1-76)
 - [Q1.77](#q1-77)
 - [Q1.101](#q1-101)
@@ -55,6 +61,7 @@ _50 questions generated from ExamTopics discussions._
 - [Q1.107](#q1-107)
 - [Q1.127](#q1-127)
 - [Q1.132](#q1-132)
+- [Q1.143](#q1-143)
 - [Q1.148](#q1-148)
 
 <a id="q1-1"></a>
@@ -364,6 +371,22 @@ _HOTSPOT — the original ExamTopics question expects you to mark areas on the e
   Defines the audio format.
   It does not specify where the audio should be saved.
   By process of elimination - correct Answer - AudioOutputConfig(filename="output.wav") which tells Synthesizer to save the file with that filename directly
+
+<a id="q1-10"></a>
+## Q1.10 (ID 1003604)
+
+HOTSPOT
+Select the answer that correctly completes the sentence.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ai-901/1003604_0.png)
+
+_HOTSPOT — the original ExamTopics question expects you to mark areas on the exhibit above; the correct hotspot coordinates are not published._
+
+**Most voted:** Official ExamTopics answer key (see exhibit below)
+
+**Answer exhibits**
+- Answer Exhibit 1: ![Official answer key exhibit](../assets/exhibits/ai-901/1003604_ans_0.png)
 
 <a id="q1-11"></a>
 ## Q1.11 (ID 415691)
@@ -710,6 +733,28 @@ _HOTSPOT — the original ExamTopics question expects you to mark areas on the e
   Statement 2 (Yes): Proactively evaluating and comparing outputs across different demographics helps engineers identify disparities and actively mitigate systemic bias, which directly supports the principle of fairness.
   Statement 3 (No): Fairness does not mean everyone gets the same generic output; instead, it means the system provides equitable treatment based on relevant inputs without discriminating against protected characteristics (like race, gender, or age).
 
+<a id="q1-29"></a>
+## Q1.29 (ID 415709)
+
+HOTSPOT
+Select the answer that correctly completes the sentence.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ai-901/415709_0.png)
+
+_HOTSPOT — the original ExamTopics question expects you to mark areas on the exhibit above; the correct hotspot coordinates are not published._
+
+**Most voted:** Not provided
+
+**Answer exhibits**
+- Answer Exhibit 1: ![Official answer key exhibit](../assets/exhibits/ai-901/1003604_ans_0.png)
+
+### Top explanations
+- **Magster** (1 upvotes [Most Recent]): Asynchronous:
+  When you send content to Azure Content Understanding, the analyze request starts a long-running job and returns right away with an operation ID. It does not return the results in that first response.
+  You then check that operation until its status shows it has finished, and then you get the results. That submit-then-poll pattern is what makes it asynchronous.
+  The service works this way because it handles documents, images, audio and video, and those can take a while to process.
+
 <a id="q1-30"></a>
 ## Q1.30 (ID 415710)
 
@@ -729,6 +774,29 @@ Which information must the application include to call the model?
 ### Top explanations
 - **pawandeep** (2 upvotes [Most Recent, Selected Answer: D]): The model endpoint and the authentication key are the unique aspects to call the model.The project display name is not correct call cause under the MS-foundry.we could have duplicates name.
 - **Tony5487** (2 upvotes [Selected Answer: D]): call generative ai need model enpoint and auth credentials.
+
+<a id="q1-31"></a>
+## Q1.31 (ID 415711)
+
+HOTSPOT
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ai-901/415711_0.png)
+
+_HOTSPOT — the original ExamTopics question expects you to mark areas on the exhibit above; the correct hotspot coordinates are not published._
+
+**Most voted:** No, Yes, Yes
+
+**Answer exhibits**
+- Answer Exhibit 1: ![Official answer key exhibit](../assets/exhibits/ai-901/1003600_ans_0.png)
+
+### Top explanations
+- **aothman** (1 upvotes [Most Recent]): No, Yes, Yes
+  Content Understanding can analyze only PDF documents: No. It's a multimodal service. It handles documents (PDF, Office files, images of documents), standalone images, audio and video.
+  Results are returned in the JSON format: Yes. The analyze API returns a structured JSON response with the extracted fields, confidence scores and content. Document and text content inside that JSON is also given as Markdown.
+  It can extract structured fields from documents and forms by using OCR to read text: Yes. For documents it runs OCR and layout analysis to read the text. It then applies a schema, either from a prebuilt analyzer or one you define, to pull out structured fields such as invoice number, date or totals.
 
 <a id="q1-32"></a>
 ## Q1.32 (ID 415712)
@@ -754,6 +822,23 @@ _HOTSPOT — the original ExamTopics question expects you to mark areas on the e
   auto -> the model decides whether to call a tool or answer directly
   required -> the model must call one or more tools, cannot answer without them
   none -> the model is not allowed to call tools, must answer directly
+
+<a id="q1-33"></a>
+## Q1.33 (ID 415713)
+
+You have a Microsoft Foundry project that contains an agent named Agent1.
+You need to ensure that Agent1 always calls an Azure function when the agent responds to user input.
+To what should you set tool_choice for Agent1?
+
+✅ **A.** required
+⭕ **B.** auto
+⭕ **C.** none
+
+**Correct answer:** A
+**Most voted:** A
+
+### Top explanations
+- **VladThe** (1 upvotes [Most Recent, Selected Answer: A]): required - the model must call a tool(function) at every response
 
 <a id="q1-35"></a>
 ## Q1.35 (ID 415715)
@@ -876,6 +961,27 @@ _HOTSPOT — the original ExamTopics question expects you to mark areas on the e
   The AI-901 study material describes the workflow as: Choose a model → Deploy it → Test it in the playground. Therefore, according to the exam objectives, testing occurs after deployment.
   In the new Microsoft Foundry portal, you can deploy a model from the model catalog only after retraining the model. → No ❌
   Retraining is not a prerequisite for deployment. Models from the catalog can be deployed and used without retraining.
+
+<a id="q1-48"></a>
+## Q1.48 (ID 415728)
+
+You need to convert written customer notifications into natural-sounding spoken audio that can be played over a phone system.
+Which Azure Speech in Foundry Tools capability should you use?
+
+⭕ **A.** speech recognition
+✅ **B.** speech synthesis
+⭕ **C.** speaker recognition
+⭕ **D.** speech translation
+
+**Correct answer:** B
+**Most voted:** B
+
+### Top explanations
+- **Zarzarel** (1 upvotes [Most Recent, Selected Answer: B]): Capability :	Purpose
+  Speech recognition :	Speech → Text
+  Speech synthesis	: Text → Speech
+  Speaker recognition  :	Identifies or verifies a speaker.
+  Speech translation :	Translates spoken language.
 
 <a id="q1-49"></a>
 ## Q1.49 (ID 415729)
@@ -1078,6 +1184,35 @@ _HOTSPOT — the original ExamTopics question expects you to mark areas on the e
 - **Gareth Johnson** (1 upvotes [Most Recent]): To let a Microsoft Foundry agent call Azure Language text analysis capabilities, you add the Azure Language MCP server from the Foundry Tool Catalog and configure its connection/authentication. The MCP server is the standardized bridge between the agent and Azure Language services.
 - **Er_01** (1 upvotes): For this it is option 4 as agents do not require MCP.  It can use one but it is not required.
 
+<a id="q1-71"></a>
+## Q1.71 (ID 426707)
+
+HOTSPOT
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ai-901/426707_0.png)
+
+_HOTSPOT — the original ExamTopics question expects you to mark areas on the exhibit above; the correct hotspot coordinates are not published._
+
+**Most voted:** Yes, No, Yes
+
+**Answer exhibits**
+- Answer Exhibit 1: ![Official answer key exhibit](../assets/exhibits/ai-901/1003600_ans_0.png)
+
+### Top explanations
+- **aothman** (2 upvotes): Yes, No, Yes
+  To process prompts that contain images, you must deploy a multimodal generative AI model: Yes. To handle prompts that include images, you need to deploy a multimodal model, meaning one that accepts image input as well as text.
+  In the Foundry playground, you can provide an image by uploading a local file or by specifying a publicly accessible URL: No. The playground lets you attach an image from your computer. In the chat playground, you upload an image from a local file and add text to the message. The portal steps describe the same thing: select the attachment button, then Upload image, and choose your image. Providing an image as a URL is something you do in code through the API, not in the playground. The "or by URL" part is what makes this statement false.
+  A multimodal model can interpret multiple images included in a single prompt: Yes. The message content can be an array containing text and images, each given as a publicly accessible URL or a base64-encoded image. There is a limit of 10 images per chat request.
+  References:
+  https://learn.microsoft.com/en-us/training/modules/develop-generative-ai-vision-apps/2-deploy-multimodal-model
+  https://learn.microsoft.com/en-us/azure/ai-foundry/openai/how-to/gpt-with-vision
+- **chetanpatil_2184** (1 upvotes [Most Recent]): Yes: Multimodal models can process both text and images, unlike text-only models.
+  Yes: Microsoft Foundry supports providing images through file uploads or publicly accessible image URLs.
+  Yes: Supported multimodal models can analyse multiple images within a single prompt.
+
 <a id="q1-76"></a>
 ## Q1.76 (ID 426733)
 
@@ -1248,6 +1383,26 @@ _HOTSPOT — the original ExamTopics question expects you to mark areas on the e
   ✅ Named Entity Recognition (NER)
 - **AbhiDon** (1 upvotes): None of the options in the dropdown list correspond to the standard Azure AI Language service function for identifying people, places, and events (which is Named Entity Recognition (NER)).   However, if forced to choose from the provided menu options:   Named Entity Recognition (NER) in Azure AI Language is used to extract entities such as people, locations (places), and events from unstructured text.   The options shown in the image refer to computer vision, generative AI, machine learning classification, and image retrieval tasks.   If this is a multiple-choice question with incorrect options listed, the correct feature name to complete the sentence is Named Entity Recognition (NER).
 - **Jedi_Jeremy** (1 upvotes): This is the same as question above only the choices are different. Named Entity Recognition is the correct answer
+
+<a id="q1-143"></a>
+## Q1.143 (ID 430909)
+
+DRAG DROP
+You are designing a system that will generate insurance quotes automatically.
+Match the Microsoft responsible AI principles to the appropriate requirements.
+To answer, drag the appropriate principle from the column on the left to its requirement on the right. Each principle may be used once, more than once, or not at all.
+NOTE: Each correct match is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ai-901/430909_0.png)
+
+_DRAG DROP — the original ExamTopics question expects you to drag and drop items; the correct targets are not published._
+
+**Most voted:** About first definition I believe the correct answer is Accountability, not Transparency. Transparency is about explaining AI decisions to end users and making the system's behavior understandable to them. In this scenario, the reasoning behind each quote is recorded so that staff can review, audit, and justify the decision-making process. This creates an...
+
+### Top explanations
+- **Feliphus** (1 upvotes [Most Recent]): About first definition I believe the correct answer is Accountability, not Transparency. Transparency is about explaining AI decisions to end users and making the system's behavior understandable to them. In this scenario, the reasoning behind each quote is recorded so that staff can review, audit, and justify the decision-making process. This creates an audit trail and enables human oversight, which are key aspects of Accountability rather than Transparency.
+  No comments for the other two definitions
 
 <a id="q1-148"></a>
 ## Q1.148 (ID 430902)

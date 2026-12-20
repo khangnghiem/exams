@@ -1,6 +1,6 @@
 # AB-210 Accelerating Sales Pipelines with AI in Dynamics 365 Study Guide
 
-_35 questions generated from ExamTopics discussions._
+_47 questions generated from ExamTopics discussions._
 
 **Official Exam & Registration:** [Register for AB-210 on Microsoft Learn](https://learn.microsoft.com/en-us/credentials/certifications/d365-sales-ai-consultant-associate/?practice-assessment-type=certification)
 
@@ -36,11 +36,23 @@ _35 questions generated from ExamTopics discussions._
 - [Q2.1](#q2-1)
 - [Q2.2](#q2-2)
 - [Q2.3](#q2-3)
+- [Q2.5](#q2-5)
+- [Q2.10](#q2-10)
+- [Q2.13](#q2-13)
+- [Q2.20](#q2-20)
+- [Q3.2](#q3-2)
 - [Q3.3](#q3-3)
 - [Q3.8](#q3-8)
+- [Q3.11](#q3-11)
+- [Q3.13](#q3-13)
 - [Q3.20](#q3-20)
+- [Q4.2](#q4-2)
 - [Q4.23](#q4-23)
+- [Q5.2](#q5-2)
 - [Q5.3](#q5-3)
+- [Q5.12](#q5-12)
+- [Q5.13](#q5-13)
+- [Q5.16](#q5-16)
 
 <a id="q1-1"></a>
 ## Q1.1 (ID 431449)
@@ -1207,6 +1219,205 @@ _DRAG DROP — the original ExamTopics question expects you to drag and drop ite
   Team leads need a single place to monitor active opportunities, appointments, and phone calls. Dynamics 365 system dashboards combine charts, views, and activity information in one interface.
   Power BI can combine data from multiple business systems in a single reporting model.
 
+<a id="q2-5"></a>
+## Q2.5 (ID 431168)
+
+You are implementing a reporting solution for a company.
+Sales managers want embedded reporting visuals inside Dynamics 365 Sales to support pipeline reviews and coaching conversations. The sales managers must be able to update the visuals using natural language.
+You need to configure the visualizations based on the requirements.
+Which action should you perform?
+
+⭕ **A.** Create a model-driven app system dashboard.
+⭕ **B.** Configure a Power Automate approval flow to display analytics.
+⭕ **C.** Embed a canvas app containing Power BI visuals.
+✅ **D.** Add a Power BI visual to a model-driven form.
+
+**Correct answer:** D
+**Most voted:** D
+
+### Top explanations
+- **Renerd** (1 upvotes [Most Recent, Selected Answer: D]): D. Add a Power BI visual to a model-driven form.
+  The key clues are that the reporting must be embedded directly inside Dynamics 365 Sales and that managers must be able to interact with the visuals using natural language. Power BI provides natural-language querying through its Q&A capabilities; embedding a Power BI visual in a model-driven form is the most direct fit among these choices.
+
+<a id="q2-10"></a>
+## Q2.10 (ID 431251)
+
+Note: This question is part of a series of questions that present the same scenario. Each question in the series contains a unique solution. Determine whether the solution meets the stated goals. Some question sets might have more than one correct solution, while others might not have a correct solution.
+After you answer a question in this section, you will NOT be able to return to it. As a result, these questions will not appear in the review screen.
+You configure forecasts for a clothing manufacturer.
+A salesperson updates an opportunity and wants to refresh the forecast.
+You need to show the salesperson how to refresh the forecast.
+Solution: Recalculate the forecast.
+Does this meet the goal?
+
+✅ **A.** Yes
+⭕ **B.** No
+
+**Correct answer:** A
+**Most voted:** A
+
+### Top explanations
+- **joydan** (1 upvotes [Most Recent, Selected Answer: A]): Recalculate data is the correct action to get the changed opportunity data in your forecast
+
+<a id="q2-13"></a>
+## Q2.13 (ID 431547)
+
+A company implements Dynamics 365 Sales.
+The company has the following requirements:
+Employees must have quarterly goals. The goals must calculate all deals won by quarter for each goal.
+Managers must be able to look at the goals and calculations at any time.
+The solution must use goal features WITHOUT customization.
+You need to create the calculation.
+What should you configure?
+
+✅ **A.** Goal metric
+⭕ **B.** Rollup table
+⭕ **C.** Drill-down table
+⭕ **D.** Rollup query
+
+**Correct answer:** A
+**Most voted:** A
+
+### Top explanations
+- **joydan** (2 upvotes [Most Recent, Selected Answer: A]): Why A is correct
+  The most important sentence in the question is:
+  "The goals must calculate all deals won by quarter for each goal."
+  With a Goal metric, you define what needs to be calculated.
+  In this case:
+  Metric type: Count
+  Rollup field: Actual
+  Source: Opportunity
+  Status: Won
+  Goal period: Quarterly
+  This allows you to count all won opportunities within the quarter.
+  Why not D. Rollup query?
+  You use a Rollup query when you want to apply additional filter criteria to an existing Goal metric.
+  For example:
+  Only won opportunities from the Netherlands.
+  Only opportunities for a specific product.
+  Only opportunities from a certain customer group.
+  However, you set the quarterly period on the Goal record itself. You do not need a Rollup query for that.
+
+<a id="q2-20"></a>
+## Q2.20 (ID 431319)
+
+You are implementing analytics for a company.
+Sales managers want to view sales performance dashboards that use multiple data sources directly within Dynamics 365 Sales.
+You need to enable embedded analytics.
+Which three actions should you perform? Each correct answer presents part of the solution.
+NOTE: Each correct selection is worth one point.
+
+⭕ **A.** Add a Power BI visual to the model-driven app form.
+✅ **B.** Embed the Power BI report in a model-driven app dashboard.
+⭕ **C.** Configure the Dynamics 365 native dashboard settings.
+✅ **D.** Enable Power BI visualization embedding.
+✅ **E.** Create a Power BI report and publish it to the Power BI service.
+
+**Correct answer:** B, D, E
+**Most voted:** BDE
+
+### Top explanations
+- **joydan** (1 upvotes [Most Recent, Selected Answer: BDE]): B. Embed the Power BI report in a model-driven app dashboard.
+  Allows users to access Power BI reports directly within Dynamics 365 Sales.
+  D. Enable Power BI visualization embedding.
+  Enables Power BI integration for personal dashboards in Dynamics 365.
+  Configuration path: Power Platform Admin Center → Environments → Settings → Product → Features.
+  E. Create a Power BI report and publish it to the Power BI service.
+  Power BI reports must be created and published to the Power BI service before they can be embedded in Dynamics 365 Sales.
+
+<a id="q3-2"></a>
+## Q3.2 (ID 431282)
+
+HOTSPOT
+Background
+Contoso Ltd. is a global technology distributor headquartered in Redmond, Washington and has enterprise customers across North America and Europe.
+Contoso Ltd. currently manages its sales operations by using Microsoft Dynamics 365 Sales and plans to enable Sales Insights in the future.
+The company has approximately 150 field sellers, 40 insider sellers, 20 sales managers, and a central IT team responsible for configuring the sales platform. Contoso Ltd.’s executive leadership has defined the following goals for the new sales platform implementation:
+Improve seller productivity by reducing manual research and data entry.
+Use AI insights to prioritize leads and opportunities.
+Provide automated recommendations to sales representatives throughout the deal lifecycle.
+Current environment
+Sales platform
+Contoso Ltd. uses Microsoft Dynamics 365 Sales integrated with Microsoft 365 services. The following components are currently deployed:
+Business requirements
+Contoso Ltd.’s executives have defined the following business requirements:
+Lead management
+Inside sellers must use a seller engagement workspace that prioritizes leads automatically based on predicted likelihood to convert.
+All sellers are guided through a consistent set of qualification steps aligned to Contoso Ltd.’s sales strategy.
+Leads cannot be advanced to the development stage until a decision maker has been confirmed.
+Sales leadership requires flexibility in how leads are converted. Inside sales need automatic opportunity creation. Field sellers need the option to manually decide whether an opportunity should be created when a lead is qualified.
+Lead scoring must be implemented to help sellers identify high potential leads automatically.
+Lead scoring must continuously improve based on historical sales outcomes.
+Opportunity development
+Opportunities are tracked in Dynamics 365 Sales through a defined qualification-to-opportunity lifecycle to ensure accurate reporting.
+The opportunity flow must be improved by using AI-driven research and automated insights.
+Field sellers must be able to access contextual research about customers and competitors while working on opportunities.
+All opportunity revenue must be calculated using opportunity line items based on selected Contoso Ltd.’s products and standard pricing
+Sales managers must receive an external quarterly competitive intelligence brief to help with their research. This should be delivered as a PDF document.
+Sales performance
+Sales managers require improved pipeline and revenue forecasting capabilities. The managers need to report on their business performance and use insights, visuals, and recommended next actions.
+The new solution must provide the following:
+Notify the seller’s manager when a draft quote is created and requires approval.
+Allow leadership to track performance against revenue goals.
+Ask questions about Dynamics 365 Sales data to support executive analysis and decision making.
+Technical requirements
+Contoso Ltd.'s IT department defines the following priorities for the sales platform.
+AI capabilities
+The platform must support the following AI features:
+Lead scoring to guide sellers to priority items.
+Opportunity research insights to prepare deal analysis.
+AI-powered research and analytics to aid leadership reporting.
+Automation
+Automation must be implemented to guide sellers through recommended next steps during the sales cycle.
+Any approvals must use the Power Automate Approvals connector.
+Field sellers use the existing Lead to Opportunity Business Process Flow to manage their leads.
+A Power Automate desktop flow is used to process orders into a partner ordering application that completes fulfillment.
+AI-driven insights
+The company is deploying the Sales accelerator to guide seller activities.
+The Sales Research Agent
+Sales managers will use the Sales Research Agent to gather intelligence about customer organizations.
+The sales managers have the following requirements:
+Must be able to reuse visualizations after they are created; they don’t want to recreate them.
+Must have a consistent method to quickly return to a blueprint that they frequently use.
+Must be able to retain a library of questions to receive consistent responses based on definitions approved by the company.
+Should have Bing search enabled on the environment for generative AI feature settings.
+Platform extensions
+The IT department plan to extend the platform by doing the following:
+Create Power Automate flows to automate seller tasks.
+Embed Power BI reports for sales analytics.
+Testing
+The IT department is testing predictive lead scoring with a small group of sellers.
+The IT department edits the existing lead scoring model by adding new fields.
+Issues
+Users have reported the following issues:
+Field sellers spend a significant amount of time researching customers before engaging with prospects.
+Testers report they cannot access the field changes in the lead score.
+A sales manager generated a blueprint but forgot the competitive intelligence brief.
+You need to standardize the lead qualification process for field sellers.
+What should you configure? To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ab-210/431282_0.png)
+- Exhibit 2: ![Exhibit 2](../assets/exhibits/ab-210/431282_1.png)
+
+_HOTSPOT — the original ExamTopics question expects you to mark areas on the exhibit above; the correct hotspot coordinates are not published._
+
+**Most voted:**
+- The case study: Leads cannot be advanced to the development stage until a decision maker has been confirmed.
+- The case study: Field sellers use the existing Lead to Opportunity Business Process Flow to manage their leads.
+
+**Answer exhibits**
+- Answer Exhibit 1: ![Official answer key exhibit](../assets/exhibits/ab-210/1019069_ans_0.png)
+
+### Top explanations
+- **joydan** (1 upvotes [Most Recent]): Q:Advance the lead to the Development stage
+  A: Set the decision maker field as required.
+  The case study: Leads cannot be advanced to the development stage until a decision maker has been confirmed.
+  Q: Ensure that the default process is applied
+  A: Assign the process to the field seller security role.
+  The case study: Field sellers use the existing Lead to Opportunity Business Process Flow to manage their leads.
+
 <a id="q3-3"></a>
 ## Q3.3 (ID 431291)
 
@@ -1366,6 +1577,55 @@ NOTE: Each correct selection is worth one point.
   C. Use information from the sales portfolio for emails. ✅ The agent can generate draft outreach emails informed by configured research/content sources. In this case, the sales portfolio contains relevant customer, competitor, and marketing information.
   E. Assign favorable leads to the correct seller. ✅ In Research-only mode, leads that fit the target customer profile can be handed over to sellers according to the configured assignment rules.
 
+<a id="q3-11"></a>
+## Q3.11 (ID 431153)
+
+A company manually assigns leads to salespeople.
+The sales manager requires automated lead assignment rules. An administrator enables the feature. However, you are unable to access the Assignment rules area.
+You need to request access from the administrator.
+Which security role should you request?
+
+⭕ **A.** Salesperson
+✅ **B.** Sequence Manager
+⭕ **C.** Vice President of Sales
+
+**Correct answer:** B
+**Most voted:** B
+
+### Top explanations
+- **joydan** (2 upvotes [Selected Answer: B]): B (Sequence Manager) is indeed the correct answer.
+  According to the official documentation on Microsoft Learn, it works as follows:
+  • Sequence Manager (Functional role). Despite the name, this specific role grants access to create and manage three components within Sales Accelerator: sequences, segments, and assignment rules. Without this specific functional role, you do not have access to the Assignment rules area.
+  • Vice President of Sales (Primary sales role). This role provides broad access to sales data (such as leads, accounts, and opportunities) across different business units, but it does not include the specific administrative permissions for Sales Accelerator features like Assignment rules by default. Furthermore, Microsoft exams follow the principle of least privilege (not granting more permissions than strictly necessary).
+  • Salesperson. This role is only intended for salespeople to manage their own records and does not include administrative permissions for assignment rules.
+- **bdjn94** (1 upvotes [Most Recent, Selected Answer: B]): Sequence Manager	Sales manager or an equivalent role who creates and manages sequences, segments, and assignment rules for the organization.
+  Note: When using this role, ensure that you also have Basic User or a similar role.	Sales Enterprise and Sales Premium	Create, edit, delete, and deactivate the following features in the sales accelerator
+  Sequences
+  Segments
+  Assignment rules
+- **joydan** (1 upvotes [Selected Answer: C]): The Vice President of Sales is the correct role. This one has advanced Sales administration rights.
+
+<a id="q3-13"></a>
+## Q3.13 (ID 431327)
+
+A company uses the Sales Qualification Agent to analyze leads and determine qualification probability.
+The Sales Qualification Agent is configured in Research-only mode. The agent processes a lead and determines the lead’s target customer profile suitability is Low.
+You need to determine the outcome of the agent’s action.
+What should you infer about the agent?
+
+⭕ **A.** Sends a personalized outreach email automatically and transfers the lead only when it detects positive intent.
+✅ **B.** Always transfers the lead to a seller for outreach and does not disqualify leads in Research-only mode.
+⭕ **C.** Evaluates the Budget, Authority, Need, and Timeline criteria.
+⭕ **D.** Disqualifies the lead, notifies the supervisor, and the lead continues to be assigned to the agent.
+
+**Correct answer:** B
+**Most voted:** B
+
+### Top explanations
+- **krishnaacharya** (1 upvotes [Most Recent, Selected Answer: B]): Researches leads and evaluates their suitability against the target customer profile.
+  Generates personalized outreach email drafts for suitable leads.
+  Hands leads over to sellers for further evaluation and outreach.
+
 <a id="q3-20"></a>
 ## Q3.20 (ID 431220)
 
@@ -1392,6 +1652,100 @@ NOTE: Each correct selection is worth one point.
   Missing or sparse data can negatively affect model quality.
   Configuring the model to ignore empty values can improve the effectiveness of the training process and resulting scores.
 
+<a id="q4-2"></a>
+## Q4.2 (ID 431212)
+
+HOTSPOT
+Background
+Contoso Ltd. is a global technology distributor headquartered in Redmond, Washington and has enterprise customers across North America and Europe.
+Contoso Ltd. currently manages its sales operations by using Microsoft Dynamics 365 Sales and plans to enable Sales Insights in the future.
+The company has approximately 150 field sellers, 40 insider sellers, 20 sales managers, and a central IT team responsible for configuring the sales platform. Contoso Ltd.’s executive leadership has defined the following goals for the new sales platform implementation:
+Improve seller productivity by reducing manual research and data entry.
+Use AI insights to prioritize leads and opportunities.
+Provide automated recommendations to sales representatives throughout the deal lifecycle.
+Current environment
+Sales platform
+Contoso Ltd. uses Microsoft Dynamics 365 Sales integrated with Microsoft 365 services. The following components are currently deployed:
+Business requirements
+Contoso Ltd.’s executives have defined the following business requirements:
+Lead management
+Inside sellers must use a seller engagement workspace that prioritizes leads automatically based on predicted likelihood to convert.
+All sellers are guided through a consistent set of qualification steps aligned to Contoso Ltd.’s sales strategy.
+Leads cannot be advanced to the development stage until a decision maker has been confirmed.
+Sales leadership requires flexibility in how leads are converted. Inside sales need automatic opportunity creation. Field sellers need the option to manually decide whether an opportunity should be created when a lead is qualified.
+Lead scoring must be implemented to help sellers identify high potential leads automatically.
+Lead scoring must continuously improve based on historical sales outcomes.
+Opportunity development
+Opportunities are tracked in Dynamics 365 Sales through a defined qualification-to-opportunity lifecycle to ensure accurate reporting.
+The opportunity flow must be improved by using AI-driven research and automated insights.
+Field sellers must be able to access contextual research about customers and competitors while working on opportunities.
+All opportunity revenue must be calculated using opportunity line items based on selected Contoso Ltd.’s products and standard pricing
+Sales managers must receive an external quarterly competitive intelligence brief to help with their research. This should be delivered as a PDF document.
+Sales performance
+Sales managers require improved pipeline and revenue forecasting capabilities. The managers need to report on their business performance and use insights, visuals, and recommended next actions.
+The new solution must provide the following:
+Notify the seller’s manager when a draft quote is created and requires approval.
+Allow leadership to track performance against revenue goals.
+Ask questions about Dynamics 365 Sales data to support executive analysis and decision making.
+Technical requirements
+Contoso Ltd.'s IT department defines the following priorities for the sales platform.
+AI capabilities
+The platform must support the following AI features:
+Lead scoring to guide sellers to priority items.
+Opportunity research insights to prepare deal analysis.
+AI-powered research and analytics to aid leadership reporting.
+Automation
+Automation must be implemented to guide sellers through recommended next steps during the sales cycle.
+Any approvals must use the Power Automate Approvals connector.
+Field sellers use the existing Lead to Opportunity Business Process Flow to manage their leads.
+A Power Automate desktop flow is used to process orders into a partner ordering application that completes fulfillment.
+AI-driven insights
+The company is deploying the Sales accelerator to guide seller activities.
+The Sales Research Agent
+Sales managers will use the Sales Research Agent to gather intelligence about customer organizations.
+The sales managers have the following requirements:
+Must be able to reuse visualizations after they are created; they don’t want to recreate them.
+Must have a consistent method to quickly return to a blueprint that they frequently use.
+Must be able to retain a library of questions to receive consistent responses based on definitions approved by the company.
+Should have Bing search enabled on the environment for generative AI feature settings.
+Platform extensions
+The IT department plan to extend the platform by doing the following:
+Create Power Automate flows to automate seller tasks.
+Embed Power BI reports for sales analytics.
+Testing
+The IT department is testing predictive lead scoring with a small group of sellers.
+The IT department edits the existing lead scoring model by adding new fields.
+Issues
+Users have reported the following issues:
+Field sellers spend a significant amount of time researching customers before engaging with prospects.
+Testers report they cannot access the field changes in the lead score.
+A sales manager generated a blueprint but forgot the competitive intelligence brief.
+You need to configure AI-powered research capabilities for the sales team.
+What should you configure? To answer, move the appropriate configurations to the correct requirements. You may use each configuration once, more than once, or not at all.
+You may need to move the split bar between panes or scroll to view content.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ab-210/431212_0.png)
+- Exhibit 2: ![Exhibit 2](../assets/exhibits/ab-210/431212_1.png)
+
+_HOTSPOT — the original ExamTopics question expects you to mark areas on the exhibit above; the correct hotspot coordinates are not published._
+
+**Most voted:**
+- Blueprints: Name the blueprint workspace and pin the workspace.
+- Questions: Create a business function with seeded prompts.
+
+**Answer exhibits**
+- Answer Exhibit 1: ![Official answer key exhibit](../assets/exhibits/ab-210/1019069_ans_0.png)
+
+### Top explanations
+- **joydan** (1 upvotes [Most Recent]): Blueprints: Name the blueprint workspace and pin the workspace.
+  The sales manager wants to:
+  Reuse previously created visualizations.
+  Quickly return to a frequently used blueprint.
+  Questions: Create a business function with seeded prompts.
+  The sales managers want a library of predefined questions that provide consistent answers.
+
 <a id="q4-23"></a>
 ## Q4.23 (ID 431156)
 
@@ -1417,6 +1771,41 @@ NOTE: Each correct selection is worth one point.
   D. Analyze internal data sources only without querying the web if Bing search consent is disabled.
   The agent uses available data sources according to organisational settings.
   If Bing/web search is disabled, the agent can still perform research using internal organisational data sources.
+
+<a id="q5-2"></a>
+## Q5.2 (ID 431556)
+
+A company uses Dynamics 365 Sales to manage enterprise opportunities. The sales team enables the Sales Research Agent to generate research summaries for each opportunity.
+Sales managers must determine whether opportunities have strong external indicators that support deal progression.
+You need to analyze insights from the research canvas for evidence that a deal environment is favorable.
+Which two research canvas insights should you provide to the sales managers? Each correct answer presents part of the solution.
+NOTE: Each correct selection is worth one point.
+
+⭕ **A.** Seller activity and email response rates from CRM records.
+✅ **B.** Strategic landscape analysis relative to the seller’s value proposition.
+✅ **C.** Recent public developments that influence the account’s business environment.
+⭕ **D.** Record audit history and related activity creation timestamps.
+
+**Correct answer:** B, C
+**Most voted:** BC
+
+### Top explanations
+- **Renerd** (2 upvotes [Selected Answer: BC]): B & C are better answers
+- **EOS-CE** (1 upvotes [Most Recent, Selected Answer: BC]): B shows whether the account's priorities and market position fit what the company sells.
+  C shows events that could create a need or urgency to buy, such as expansion, funding or new regulation.
+- **joydan** (1 upvotes [Selected Answer: BC]): B. Strategic landscape analysis relative to the seller’s value proposition.
+  A strategic landscape analysis helps determine:
+  - How the customer is positioned in the market.
+  - Which competitive factors influence the opportunity.
+  - How well the seller's value proposition aligns with market conditions.
+  This helps sales managers assess whether the business environment is favorable for progressing the opportunity.
+  C. Recent public developments that influence the account’s business environment.
+  Recent public developments provide valuable external indicators, such as:
+  - New regulations.
+  - Economic developments.
+  - Business expansions or acquisitions.
+  - Changes in market conditions.
+  These factors can directly influence the likelihood of successfully closing an opportunity.
 
 <a id="q5-3"></a>
 ## Q5.3 (ID 431163)
@@ -1499,3 +1888,82 @@ _DRAG DROP — the original ExamTopics question expects you to drag and drop ite
 
 ### Top explanations
 - **Franck56000** (1 upvotes [Most Recent]): I would propose 1. Create a Power Automate cloud flow 2. Add a dataverse trigger 3. Define an approval step 4. Test and activate the flow.
+
+<a id="q5-12"></a>
+## Q5.12 (ID 431334)
+
+You are customizing Dynamics 365 Sales for a company.
+The sales team conducts discovery calls from the Lead record.
+The company has the following requirements:
+The team must capture extra call context using a structured questionnaire maintained in a SharePoint List that is changed quarterly.
+Each questionnaire response must be saved back to the same SharePoint List.
+The responses for the questionnaire must be collected through a custom interface displayed directly within the lead form.
+The completed form data must be visible when opening a lead.
+You need to enable an embedded Power Apps experience within the Lead form to capture the additional context.
+Which two actions should you perform? Each correct answer presents part of the solution.
+NOTE: Each correct selection is worth one point.
+
+⭕ **A.** Configure a business process flow stage for the Lead qualification process to guide data entry.
+⭕ **B.** Configure a custom page and add it as a full-page app experience within the model-driven app.
+✅ **C.** Add a Canvas App Control to embed the canvas app within the lead form.
+✅ **D.** Create a canvas app that accepts contextual parameters from the model-driven form.
+
+**Correct answer:** C, D
+**Most voted:** CD
+
+### Top explanations
+- **joydan** (2 upvotes [Selected Answer: CD]): • Why D is correct (Create a canvas app that accepts contextual parameters from the model-driven form): To link the completed questionnaire to the correct Lead and display the saved data as soon as you open the Lead record ("The completed form data must be visible when opening a lead"), the canvas app needs contextual data (such as the Lead ID via the ModelDrivenFormIntegration object) from the model-driven form. Furthermore, a canvas app connects directly to a SharePoint List.
+  • Why C is correct (Add a Canvas App Control to embed the canvas app within the lead form): To display that canvas app directly inside the form ("displayed directly within the lead form"), you add the Canvas app control to a field on the Lead form (via the classic form designer or modern components).
+  • Why A is incorrect: A business process flow guides users through the stages of the sales process and saves data in Dataverse fields, but it does not provide an embedded Power Apps interface and does not write to a SharePoint list.
+  • Why B is incorrect: A custom page added as a full-page app experience opens as a standalone screen in the app's side navigation menu—meaning it is not embedded within the Lead form itself.
+- **EOS-CE** (1 upvotes [Most Recent, Selected Answer: CD]): Why the others are wrong:
+  A. Business process flow stage: this guides sellers through Dataverse columns. It isn't a custom interface and doesn't connect to a SharePoint list.
+  B. Custom page as a full-page experience: this is the trap. It opens as a separate page, while the interface must appear within the lead form.
+
+<a id="q5-13"></a>
+## Q5.13 (ID 431496)
+
+The remote sales workforce of your company uses the integrated Team chat to collaborate internally.
+You recommend configuring the suggested contacts feature so relevant coworkers can be displayed when a new connected chat is started.
+Which three rules does Dynamics 365 provide as default options to use for suggesting contacts? Each correct answer presents a complete solution.
+NOTE: Each correct selection is worth one point.
+
+⭕ **A.** The system user who updated a timeline activity on the initiating record.
+⭕ **B.** The Record Owner of your linked business unit.
+✅ **C.** The Created By of the initiating record.
+✅ **D.** The user assigned as your manager on your system user record.
+⭕ **E.** The Last Modified By of the initiating record.
+✅ **F.** The Record Owner of the initiating record.
+
+**Correct answer:** C, D, F
+**Most voted:** CDF
+
+### Top explanations
+- **Brain Boss** (1 upvotes [Most Recent, Selected Answer: CDF]): In Microsoft Learn's documentation for Configure the ability to use suggested contacts, the three default relational rules preconfigured out of the box on a record are:
+  Record owner
+  Created by
+  Owner's manager / User's manager
+
+<a id="q5-16"></a>
+## Q5.16 (ID 431309)
+
+Sellers at a company require access to Dynamics 365 Sales from mobile devices.
+Some sellers cannot access records after installing the sales mobile app.
+You need to ensure that the sellers can use the mobile application.
+Which two components should you configure? Each correct answer presents part of the solution.
+NOTE: Each correct selection is worth one point.
+
+⭕ **A.** Configure the mobile offline profile.
+✅ **B.** Configure mobile security roles.
+⭕ **C.** Configure inbound and outbound profiles.
+✅ **D.** Assign appropriate user licenses.
+
+**Correct answer:** B, D
+**Most voted:** BD
+
+### Top explanations
+- **EOS-CE** (1 upvotes [Most Recent, Selected Answer: BD]): The clue is that only some sellers are affected. The app works, so the problem is in what's assigned to each user:
+  D. User licenses: is the seller allowed to use Dynamics 365 Sales?
+  B. Security roles: is the seller allowed to see the records and use the app on mobile?
+- **joydan** (1 upvotes [Selected Answer: BD]): In the question i don't see that the mobile app will be used offline, so I think anwser A is not correct.
+  So you need a licenses to have access.

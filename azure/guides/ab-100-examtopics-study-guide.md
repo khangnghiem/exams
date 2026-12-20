@@ -1,6 +1,6 @@
 # AB-100 Agentic AI Business Solutions Architect Study Guide
 
-_124 questions generated from ExamTopics discussions._
+_127 questions generated from ExamTopics discussions._
 
 **Official Exam & Registration:** [Register for AB-100 on Microsoft Learn](https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-business-solutions-architect/?practice-assessment-type=certification)
 
@@ -50,6 +50,7 @@ _124 questions generated from ExamTopics discussions._
 - [Q1.43](#q1-43)
 - [Q1.44](#q1-44)
 - [Q1.45](#q1-45)
+- [Q1.46](#q1-46)
 - [Q2.1](#q2-1)
 - [Q2.2](#q2-2)
 - [Q2.3](#q2-3)
@@ -130,6 +131,8 @@ _124 questions generated from ExamTopics discussions._
 - [Q3.45](#q3-45)
 - [Q3.46](#q3-46)
 - [Q3.47](#q3-47)
+- [Q3.48](#q3-48)
+- [Q3.49](#q3-49)
 
 <a id="q1-1"></a>
 ## Q1.1 (ID 384052)
@@ -1666,6 +1669,33 @@ _HOTSPOT — the original ExamTopics question expects you to mark areas on the e
 ### Top explanations
 - **buraph** (1 upvotes [Most Recent]): Time savings—such as reducing the time needed to process a claim, can provide early indicators of value before actual financial savings are measured.
   Ongoing operations include post-deployment costs such as monitoring, maintenance, support, and solution updates. These costs are part of the solution’s total cost over its lifecycle
+
+<a id="q1-46"></a>
+## Q1.46 (ID 433247)
+
+Your company has a business solution that uses Microsoft Dynamics 365 Customer Service and Power Platform.
+You plan to design an AI strategy for the business solution.
+You need to recommend a process that supports the adoption of AI solutions and includes steps for managing, securing, and governing AI workloads.
+What should you include in the recommendation?
+
+⭕ **A.** Microsoft Power Platform Center of Excellence (CoE)
+✅ **B.** Microsoft Cloud Adoption Framework for Azure
+⭕ **C.** Success by Design
+⭕ **D.** Microsoft Foundry Control Plane
+
+**Correct answer:** B
+**Most voted:** B
+
+### Top explanations
+- **JimmyC** (2 upvotes [Selected Answer: B]): The correct answer is B. Microsoft Cloud Adoption Framework for Azure.
+  Why this is correct:
+  * End-to-end AI adoption process: The Microsoft Cloud Adoption Framework for Azure (CAF) includes dedicated AI adoption guidance organized into structured lifecycle phases—explicitly covering strategy, planning, readiness, adoption, and ongoing steps for managing, securing, and governing AI workloads across the organization.
+  Why the other options are incorrect:
+  * A. Microsoft Power Platform Center of Excellence (CoE): Provides a starter kit of tools and templates for monitoring and administering Power Platform apps/environments, rather than a comprehensive process for enterprise AI strategy and workload adoption.
+  * C. Success by Design: A Microsoft implementation methodology focused on delivering Dynamics 365 and Power Platform projects successfully, not an AI adoption and governance framework.
+  * D. Microsoft Foundry Control Plane: A platform capability for monitoring and governing deployed models and agents in Microsoft Foundry, rather than a business-level adoption process.
+- **awees** (2 upvotes [Selected Answer: A]): The question requires a process that supports AI adoption within an environment using Dynamics 365 Customer Service and Power Platform, while covering management, security, and governance of AI workloads. So, naturally the answer is A.
+- **Wasamela** (1 upvotes [Most Recent, Selected Answer: B]): Microsoft Cloud Adoption Framework for Azure provides a  step-by-step path for AI adoption that includes stages and standards for governing, securing, and managing AI workloads.
 
 <a id="q2-1"></a>
 ## Q2.1 (ID 384389)
@@ -4813,3 +4843,44 @@ What should you include in the recommendation?
 
 ### Top explanations
 - **pc_mex** (2 upvotes [Most Recent, Selected Answer: C]): The recommended management solution to include is C. solutions in Microsoft Power Platform. Solutions provide the proper packaging and ALM boundary for Copilot extensions in Dynamics 365 Finance when Azure DevOps is used for the overall process.
+
+<a id="q3-48"></a>
+## Q3.48 (ID 433386)
+
+HOTSPOT
+Your company is deploying customer support agents in Microsoft Foundry for a claims business group that uses sensitive grounding data. The group has a production project that connects to a data source by using a project-scoped connection that uses Microsoft Entra pass-through authentication.
+The solution has the following requirements:
+•	For grounding data changes, the company must log data ingestion events, sensitivity label changes, and data movement across geographical regions. Audit records must preserve traceability for investigations, and only capture metadata.
+•	The solution must use a DataZone deployment in a Foundry resource located in the United States for the Azure Direct Model of the production project.
+•	Prompts and responses must only be processed within the United States.
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ab-100/433386_0.png)
+
+_HOTSPOT — the original ExamTopics question expects you to mark areas on the exhibit above; the correct hotspot coordinates are not published._
+
+**Most voted:** Yes / No / Yes matches my answers
+
+### Top explanations
+- **JimmyC** (1 upvotes [Most Recent]): Yes / No / Yes matches my answers
+
+<a id="q3-49"></a>
+## Q3.49 (ID 433254)
+
+Your company has an AI solution that uses a Microsoft Copilot Studio agent.
+You need to analyze user feedback to the agent responses.
+Which metric should you use?
+
+⭕ **A.** survey results
+✅ **B.** reactions
+⭕ **C.** conversation outcomes
+⭕ **D.** tool use
+
+**Correct answer:** B
+**Most voted:** B
+
+### Top explanations
+- **rockmonster** (1 upvotes [Most Recent, Selected Answer: B]): The Reactions section shows user feedback gathered from reactions to agent responses. The chart counts the number of times users selected either the thumbs up (positive) or thumbs down (negative) buttons available on each response they received from your agent.
+  https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-improve-agent-effectiveness

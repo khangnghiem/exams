@@ -1270,6 +1270,61 @@
     "skill_area_label": "Identify the core features and objects of Microsoft 365 services"
   },
   {
+    "discussion_id": "407436",
+    "exam": "ab-900",
+    "topic": 1,
+    "question_number": 16,
+    "question_id": "407436",
+    "question_text": "HOTSPOT\nSelect the answer that correctly completes the sentence.",
+    "choices": [],
+    "correct_answers": [],
+    "voted_answers_tally": [],
+    "most_voted_answer": null,
+    "comments": [
+      {
+        "comment_id": "1813908",
+        "author": "PDBrahma",
+        "date_title": "December 09, 2026 04:58 am",
+        "text": "A - Microsoft Defender XDR",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent"
+        ],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/407436-exam-ab-900-topic-1-question-16-discussion/",
+    "question_type": "hotspot",
+    "raw_html": "\r\n                  HOTSPOT<br>\n<br/>\r\nSelect the answer that correctly completes the sentence.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/ab-900/image58.png\"/><br/>\n</br>",
+    "exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/ab-900/407436_0.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/ab-900/image58.png",
+        "local_path": "assets/exhibits/ab-900/407436_0.png",
+        "downloaded": true
+      }
+    ],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "answer_exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/ab-900/987843_ans_0.png",
+        "alt": "Official answer key exhibit",
+        "original_url": "https://img.examtopics.com/ab-900/image8.png",
+        "local_path": "assets/exhibits/ab-900/987843_ans_0.png",
+        "downloaded": true
+      }
+    ],
+    "skill_area": 1,
+    "skill_area_label": "Identify the core features and objects of Microsoft 365 services"
+  },
+  {
     "discussion_id": "407437",
     "exam": "ab-900",
     "topic": 1,
@@ -4993,6 +5048,76 @@
     }
   },
   {
+    "discussion_id": "440022",
+    "exam": "ab-900",
+    "topic": 2,
+    "question_number": 31,
+    "question_id": "440022",
+    "question_text": "You are investigating a Microsoft Purview data loss prevention (DLP) alert.\nYou need to view the details of the alert and how it relates to other alerts.\nWhat should you use?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "the Microsoft Intune admin center",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "the Microsoft Defender portal",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "the Microsoft Entra admin center",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "the Microsoft 365 admin center",
+        "correct": false,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "voted_answers_tally": [
+      {
+        "voted_answers": "B",
+        "vote_count": 1,
+        "is_most_voted": true
+      }
+    ],
+    "most_voted_answer": "B",
+    "comments": [
+      {
+        "comment_id": "1813032",
+        "author": "killionb12",
+        "date_title": "December 04, 2026 10:14 pm",
+        "text": "Explanation\nThe Microsoft Defender portal integrates Microsoft Purview DLP alerts into its unified incident management experience.\nIt allows administrators to:\n- View detailed DLP alert information.\n- Investigate users, devices, and sensitive data involved.\n- Correlate DLP alerts with other security alerts.\n- Investigate related alerts grouped into a single incident.",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent",
+          "Selected Answer: B"
+        ],
+        "selected_answer": "B",
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/440022-exam-ab-900-topic-2-question-31-discussion/",
+    "question_type": "single",
+    "raw_html": "\r\n                  You are investigating a Microsoft Purview data loss prevention (DLP) alert.<br>\n<br/>\nYou need to view the details of the alert and how it relates to other alerts.<br/>\n<br/>\nWhat should you use?",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 2,
+    "skill_area_label": "Understand data protection and governance tasks for Microsoft 365 and Copilot"
+  },
+  {
     "discussion_id": "385270",
     "exam": "ab-900",
     "topic": 3,
@@ -6234,6 +6359,57 @@
     "skill_area_label": "Perform basic administrative tasks for Copilot and agents"
   },
   {
+    "discussion_id": "407469",
+    "exam": "ab-900",
+    "topic": 3,
+    "question_number": 17,
+    "question_id": "407469",
+    "question_text": "HOTSPOT\nYour organization has a Microsoft 365 subscription that contains a Microsoft SharePoint site named Site1.\nYou need to identify any changes made by a site administrator to the site settings of Site1.\nWhich report should you use in the SharePoint admin center? To answer, select the appropriate report in the answer area.",
+    "choices": [],
+    "correct_answers": [],
+    "voted_answers_tally": [],
+    "most_voted_answer": "Change History is the right answer",
+    "comments": [
+      {
+        "comment_id": "1812461",
+        "author": "killionb12",
+        "date_title": "November 30, 2026 08:28 pm",
+        "text": "Change History is the right answer",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent"
+        ],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/407469-exam-ab-900-topic-3-question-17-discussion/",
+    "question_type": "hotspot",
+    "raw_html": "\r\n                  HOTSPOT<br>\n<br/>\r\nYour organization has a Microsoft 365 subscription that contains a Microsoft SharePoint site named Site1.<br/>\n<br/>\r\nYou need to identify any changes made by a site administrator to the site settings of Site1.<br/>\n<br/>\r\nWhich report should you use in the SharePoint admin center? To answer, select the appropriate report in the answer area.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/ab-900/image102.png\"/><br/>\n</br>",
+    "exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/ab-900/407469_0.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/ab-900/image102.png",
+        "local_path": "assets/exhibits/ab-900/407469_0.png",
+        "downloaded": true
+      }
+    ],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 3,
+    "skill_area_label": "Perform basic administrative tasks for Copilot and agents",
+    "_backfill_source": {
+      "comment_id": "1812461",
+      "upvotes": 1,
+      "confidence": "community_note",
+      "pattern": "ai_community_enrichment"
+    }
+  },
+  {
     "discussion_id": "407470",
     "exam": "ab-900",
     "topic": 3,
@@ -7153,6 +7329,76 @@
     "url": "https://www.examtopics.com/discussions/microsoft/view/407478-exam-ab-900-topic-3-question-26-discussion/",
     "question_type": "single",
     "raw_html": "\r\n                  Your company has a Microsoft SharePoint site named Site1. Site1 contains all the policies of the company’s HR department. The policies are saved as Microsoft Word documents.<br>\n<br/>\nAll users have read access to Site1.<br/>\n<br/>\nThe HR department manager reports that user requests about the policies are NOT being addressed in a timely manner, especially around major holidays.<br/>\n<br/>\nYou need to recommend a solution to enable the users to find the HR department policies. The solution must provide the users with a list of common queries and ensure that responses are grounded only in Site1.<br/>\n<br/>\nWhat should you include in the recommendation?",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 3,
+    "skill_area_label": "Perform basic administrative tasks for Copilot and agents"
+  },
+  {
+    "discussion_id": "440028",
+    "exam": "ab-900",
+    "topic": 3,
+    "question_number": 27,
+    "question_id": "440028",
+    "question_text": "You have a Microsoft 365 subscription that uses Microsoft 365 Copilot.\nYou need to recommend a solution to enable users to create agents. The solution must meet the following requirements:\n•\tThe agents must answer questions based on only selected Microsoft SharePoint sites, folders, or files.\n•\tThe users must be able to create the agents without using developer tools.\n•\tThe agents must be available in Microsoft Teams chat and SharePoint.\nWhat should you include in the recommendation?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "SharePoint",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "Microsoft Copilot Studio",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "Microsoft 365 Agents Toolkit",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "Agent Builder in Microsoft 365 Copilot",
+        "correct": false,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "voted_answers_tally": [
+      {
+        "voted_answers": "A",
+        "vote_count": 1,
+        "is_most_voted": true
+      }
+    ],
+    "most_voted_answer": "A",
+    "comments": [
+      {
+        "comment_id": "1813039",
+        "author": "killionb12",
+        "date_title": "December 04, 2026 10:28 pm",
+        "text": "Correct answer based on requirements",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent",
+          "Selected Answer: A"
+        ],
+        "selected_answer": "A",
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/440028-exam-ab-900-topic-3-question-27-discussion/",
+    "question_type": "single",
+    "raw_html": "\r\n                  You have a Microsoft 365 subscription that uses Microsoft 365 Copilot.<br>\n<br/>\nYou need to recommend a solution to enable users to create agents. The solution must meet the following requirements:<br/>\n<br/>\n•\tThe agents must answer questions based on only selected Microsoft SharePoint sites, folders, or files.<br/>\n•\tThe users must be able to create the agents without using developer tools.<br/>\n•\tThe agents must be available in Microsoft Teams chat and SharePoint.<br/>\n<br/>\nWhat should you include in the recommendation?",
     "exhibits": [],
     "drag_drop_items": [],
     "drag_drop_targets": [],

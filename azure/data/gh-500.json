@@ -140,6 +140,407 @@
     "skill_area_label": "Describe GitHub Security suites, features, and ecosystem"
   },
   {
+    "discussion_id": "view-1-3",
+    "exam": "gh-500",
+    "topic": 1,
+    "question_number": 3,
+    "question_id": "959136",
+    "question_text": "Which of the following statements best describes secret scanning push protection?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "Buttons for sensitive actions in the GitHub UI are disabled.",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "Commits that contain secrets are blocked before code is added to the repository.",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "Users need to reply to a 2FA challenge before any push events.",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "Secret scanning alerts must be closed before a branch can be merged into the repository.",
+        "correct": false,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "voted_answers_tally": [],
+    "most_voted_answer": "B",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/gh-500/view/",
+    "question_type": "single",
+    "raw_html": "                     Which of the following statements best describes secret scanning push protection?",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 1,
+    "skill_area_label": "Describe GitHub Security suites, features, and ecosystem"
+  },
+  {
+    "discussion_id": "view-1-4",
+    "exam": "gh-500",
+    "topic": 1,
+    "question_number": 4,
+    "question_id": "959137",
+    "question_text": "What is a security policy?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "a security alert issued to a community in response to a vulnerability",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "a file in a GitHub repository that provides instructions to users about how to report a security vulnerability",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "an alert about dependencies that are known to contain security vulnerabilities",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "an automatic detection of security vulnerabilities and coding errors in new or modified code",
+        "correct": false,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "voted_answers_tally": [],
+    "most_voted_answer": "B",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/gh-500/view/",
+    "question_type": "single",
+    "raw_html": "                     What is a security policy?",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 1,
+    "skill_area_label": "Describe GitHub Security suites, features, and ecosystem"
+  },
+  {
+    "discussion_id": "view-1-5",
+    "exam": "gh-500",
+    "topic": 1,
+    "question_number": 5,
+    "question_id": "959138",
+    "question_text": "Which of the following information can be found in a repository’s Security tab?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "number of alerts per GHAS feature",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "GHAS settings",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "access management",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "two-factor authentication (2FA) options",
+        "correct": false,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "voted_answers_tally": [],
+    "most_voted_answer": "A",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/gh-500/view/",
+    "question_type": "single",
+    "raw_html": "                     Which of the following information can be found in a repository’s Security tab?",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 1,
+    "skill_area_label": "Describe GitHub Security suites, features, and ecosystem"
+  },
+  {
+    "discussion_id": "view-1-6",
+    "exam": "gh-500",
+    "topic": 1,
+    "question_number": 6,
+    "question_id": "959139",
+    "question_text": "Which of the following benefits do code scanning, secret scanning, and dependency review provide?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "Automatically raise pull requests, which reduces your exposure to older versions of dependencies.",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "View alerts about dependencies that are known to contain security vulnerabilities.",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "Search for potential security vulnerabilities, detect secrets, and show the full impact of changes to dependencies.",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "Confidentially report security vulnerabilities and privately discuss and fix security vulnerabilities in your repository’s code.",
+        "correct": false,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "voted_answers_tally": [],
+    "most_voted_answer": "C",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/gh-500/view/",
+    "question_type": "single",
+    "raw_html": "                     Which of the following benefits do code scanning, secret scanning, and dependency review provide?",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 1,
+    "skill_area_label": "Describe GitHub Security suites, features, and ecosystem"
+  },
+  {
+    "discussion_id": "view-1-7",
+    "exam": "gh-500",
+    "topic": 1,
+    "question_number": 7,
+    "question_id": "959140",
+    "question_text": "Which alerts do you see in the repository’s Security tab? Each answer presents part of the solution. (Choose three.)",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "secret scanning alerts",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "Dependabot alerts",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "code scanning alerts",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "security status alerts",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "E",
+        "text": "repository permissions",
+        "correct": false,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "voted_answers_tally": [],
+    "most_voted_answer": "ABC",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/gh-500/view/",
+    "question_type": "multiple",
+    "raw_html": "                     Which alerts do you see in the repository’s Security tab? Each answer presents part of the solution. (Choose three.)",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 1,
+    "skill_area_label": "Describe GitHub Security suites, features, and ecosystem"
+  },
+  {
+    "discussion_id": "view-1-8",
+    "exam": "gh-500",
+    "topic": 1,
+    "question_number": 8,
+    "question_id": "959141",
+    "question_text": "A dependency has a known vulnerability. What does the warning message include?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "an easily understandable visualization of dependency change",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "a brief description of the vulnerability",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "how many projects use these components",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "the security impact of these changes",
+        "correct": false,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "voted_answers_tally": [],
+    "most_voted_answer": "B",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/gh-500/view/",
+    "question_type": "single",
+    "raw_html": "                     A dependency has a known vulnerability. What does the warning message include?",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 1,
+    "skill_area_label": "Describe GitHub Security suites, features, and ecosystem"
+  },
+  {
+    "discussion_id": "view-1-9",
+    "exam": "gh-500",
+    "topic": 1,
+    "question_number": 9,
+    "question_id": "969758",
+    "question_text": "Which features require GitHub Advanced Security to be enabled for internal and private repositories in an organization? Each correct answer presents part of the solution. (Choose two.)",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "security policy",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "secret scanning",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "packages",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "dependency review",
+        "correct": true,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "voted_answers_tally": [],
+    "most_voted_answer": "BD",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/gh-500/view/",
+    "question_type": "multiple",
+    "raw_html": "                     Which features require GitHub Advanced Security to be enabled for internal and private repositories in an organization? Each correct answer presents part of the solution. (Choose two.)",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 1,
+    "skill_area_label": "Describe GitHub Security suites, features, and ecosystem"
+  },
+  {
+    "discussion_id": "view-1-10",
+    "exam": "gh-500",
+    "topic": 1,
+    "question_number": 10,
+    "question_id": "969759",
+    "question_text": "Which of the following is the best way to dispose of a compromised secret?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "Create a new secret.",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "Revoke the secret.",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "Update any services that use the secret.",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "Remove the secret from the code base.",
+        "correct": false,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "voted_answers_tally": [],
+    "most_voted_answer": "B",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/gh-500/view/",
+    "question_type": "single",
+    "raw_html": "                     Which of the following is the best way to dispose of a compromised secret?",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 1,
+    "skill_area_label": "Describe GitHub Security suites, features, and ecosystem"
+  },
+  {
     "discussion_id": "315491",
     "exam": "gh-500",
     "topic": 2,

@@ -1,6 +1,6 @@
 # AB-410 Building Intelligent Applications Study Guide
 
-_156 questions generated from ExamTopics discussions._
+_157 questions generated from ExamTopics discussions._
 
 **Official Exam & Registration:** [Register for AB-410 on Microsoft Learn](https://learn.microsoft.com/en-us/credentials/certifications/intelligent-applications-builder-associate/?practice-assessment-type=certification)
 
@@ -73,6 +73,7 @@ _156 questions generated from ExamTopics discussions._
 - [Q1.70](#q1-70)
 - [Q1.71](#q1-71)
 - [Q1.72](#q1-72)
+- [Q1.73](#q1-73)
 - [Q1.74](#q1-74)
 - [Q1.75](#q1-75)
 - [Q1.76](#q1-76)
@@ -2723,6 +2724,106 @@ _HOTSPOT — the original ExamTopics question expects you to mark areas on the e
 - **exam_upskill** (2 upvotes [Most Recent]): Approve/Reject - Everyone must approve
   List of email addresses
   Last(output('Approve')?['body/response'])?['ApproverResponse']
+
+<a id="q1-73"></a>
+## Q1.73 (ID 435436)
+
+DRAG DROP
+Background
+Contoso Ltd. is a global renewable energy provider that operates wind farms and solar installations. The company is modernizing its maintenance and operations platform. The company plans to implement a Microsoft Power Platform solution for the operations team. The implementation will include Microsoft Dataverse, a model-driven app, and Power Automate cloud flows.
+The company is building and testing a new model-driven app named Operations. The solution will support operations managers, regional coordinators, and field technicians. The app must integrate with an external cloud-based system that manages onboarding of field technicians.
+Contoso Ltd. plans to improve data quality and enforce consistent business logic across the app and automation processes.
+Technical environment
+Contoso Ltd. has an Identity and Access Management (IDAM) department that manages security. The company has one Power Platform environment named Production, where all building and configuration take place. Auditing is disabled.
+The Production environment has the following security configurations:
+•	IDAM has a Microsoft Entra security group named Contoso Ltd. QA. This security group will assign all members a Power Apps license.
+•	IDAM created a Quality Assurance security role that grants read and write access to all custom tables.
+•	IDAM also created a team named Testers in Dataverse, of a Microsoft Entra group team type. The team is configured for the Contoso Ltd. QA security group. The Testers team is assigned the Quality Assurance security role.
+Microsoft 365 environment:
+All Contoso Ltd. managers are included in a Microsoft 365 group named Managers. The group is NOT enabled for email.
+The company shares a SharePoint list with a key customer: Alpine Ski House. Alpine Ski House staff members can add new maintenance requests, which are then checked and marked as reviewed by Contoso Ltd.
+Current issue:
+A new QA tester joins Contoso Ltd. The IDAM department adds the new tester to the Contoso Ltd. QA security group. However, the new tester is not listed in the Testers team as a member.
+Other applications:
+A separate software-as a-service (SaaS) solution named TechCheck manages technician onboarding. The TechCheck solution is set up as follows:
+•	TechCheck assigns a unique number named Ref to all technicians.
+•	Users cannot make changes to the TechCheck data model.
+•	Users cannot use the same TechCheck ref on more than one Technician row.
+Automation requirements
+Contoso plans to use Power Automate to develop a Maintenance Request Approval flow. The flow must meet the following requirements:
+•	Create a Maintenance Request row in Dataverse when either of the following occurs:
+o	An item is added to the SharePoint list by the customer with the Priority property set to High.
+o	Any item is checked and marked as reviewed by a Contoso Ltd. representative.
+•	Seek maintenance request approvals from managers through both email and a Microsoft Teams message after they have been reviewed:
+o	Requests require approval from all managers.
+o	If one manager rejects the request, approval must not be granted.
+o	The result of the approval request must be sent to the initial reviewer in an email. The subject line must set the response as either Approve or Reject.
+Contoso Ltd. requires the following table logic:
+•	If a user tries to enter a price greater than the cost on a new Asset row, the row must display an inline error message.
+•	If a user tries to save changes to a Technician row where the TechCheck ref column is empty, the action must be prevented and a message explaining the action must be displayed.
+o	Any updates made to Technician profiles in TechCheck must be mirrored in Dataverse by using a custom integration. The developers building the integration require an index for performant searches on the Technician table.
+Data model and app design
+Contoso Ltd. plans to use Dataverse as its central data platform. Log storage must be minimized.
+Tables
+The following tables are required for data modeling and the app design:
+•	Assets: Stores information about solar panels and wind turbines
+•	Maintenance Requests: Tracks issues and maintenance activities. The table must include the following columns:
+o	Request ID (auto-number)
+o	External Request Code (text)
+o	Assigned
+o	Technician (lookup to Technicians)
+o	Report (lookup to Maintenance Reports)
+o	Technician updated (Yes/No)
+•	Maintenance Reports: Tracks the results of maintenance reports
+•	Technicians: Stores technician assignment data. The table must include the following columns:
+•	Full Name (Text)
+•	Mobile phone number (Text)
+•	Email (Text)
+•	Seniority (Choice)
+•	TechCheck ref (Text)
+Data modeling
+The data model must provide the following functionality:
+•	Maintenance Requests must:
+o	be uniquely identifiable across systems.
+o	have two inactive statuses, Cancelled and Duplicate.
+•	If a new option is added to an existing set of options, it must be made available automatically for selection on all columns that use the set.
+•	A new column named Priority must be added to multiple tables. Users must be able to select only one option from the following set per row:
+o	Low
+o	Medium
+o	High
+o	Critical
+Changes to the Technician column on Maintenance Requests must be tracked for compliance purposes. Rows must include the names of previous and current technicians and the time of the change.
+Relationship requirements
+•	One asset can be related to many maintenance requests. A maintenance request can have many assets.
+•	A maintenance request can have only zero or one maintenance report.
+•	Only one Technician can be related to a Maintenance Request at a time.
+•	When a Maintenance Request is deleted, any Maintenance Reports associated with it must also be deleted, but this action should be prevented if there is value in the Technician lookup.
+•	When a Maintenance Request is assigned to a different owner, the Maintenance Report associated with it must be reassigned to the new owner as well, but the associated Technician should stay with the current owner.
+App design
+The Technicians table contains the following public views:
+•	Senior Technicians
+•	Junior Technicians
+The Senior Technician view must be available through the table list view selector to a set of specific users only.
+A tester creates a personal view named Hot Assets on the Assets table. The tester recognizes that the view is useful for the entire testing team. The view must be made accessible to the team.
+You need to meet the table logic requirements.
+Which configurations should you use? To answer, move the appropriate configurations to the correct tables. You may use each configuration once, more than once, or not at all. You may need to move the split bar between panes or scroll to view content.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ab-410/435436_0.png)
+
+_DRAG DROP — the original ExamTopics question expects you to drag and drop items; the correct targets are not published._
+
+**Most voted:**
+- •. Asset – Business rule
+- •. Technician – Dataverse real-time workflow
+
+**Answer exhibits**
+- Answer Exhibit 1: ![Official answer key exhibit](../assets/exhibits/ab-410/1007468_ans_0.png)
+
+### Top explanations
+- **GonLaranjeira** (1 upvotes [Most Recent]): •	Asset – Business rule
+  •	Technician – Dataverse real-time workflow
 
 <a id="q1-74"></a>
 ## Q1.74 (ID 433268)

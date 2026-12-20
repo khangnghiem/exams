@@ -1,13 +1,22 @@
 # AI-200 Developing AI Cloud Solutions on Azure Study Guide
 
-_28 questions generated from ExamTopics discussions._
+_37 questions generated from ExamTopics discussions._
 
 **Official Exam & Registration:** [Register for AI-200 on Microsoft Learn](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-cloud-developer-associate/?practice-assessment-type=certification)
 
 ## Table of contents
 
+- [Q1.1](#q1-1)
+- [Q1.2](#q1-2)
+- [Q1.3](#q1-3)
+- [Q1.4](#q1-4)
 - [Q1.5](#q1-5)
 - [Q1.6](#q1-6)
+- [Q1.7](#q1-7)
+- [Q1.8](#q1-8)
+- [Q1.9](#q1-9)
+- [Q1.10](#q1-10)
+- [Q1.11](#q1-11)
 - [Q1.13](#q1-13)
 - [Q1.15](#q1-15)
 - [Q1.19](#q1-19)
@@ -34,6 +43,76 @@ _28 questions generated from ExamTopics discussions._
 - [Q4.45](#q4-45)
 - [Q4.52](#q4-52)
 - [Q4.59](#q4-59)
+
+<a id="q1-1"></a>
+## Q1.1 (ID 1009066)
+
+You maintain multiple versions of a container image in Azure Container Registry.
+The production deployment must always run the exact same image build even if tags are changed later.
+You need to ensure predictable and immutable image selection during deployment.
+What should you do?
+
+⭕ **A.** Tag the image as production and deploy it by using the production tag.
+⭕ **B.** Schedule nightly rebuilds of the image.
+⭕ **C.** Configure deployment to use the latest tag.
+✅ **D.** Identify the image by using its SHA digest.
+
+**Correct answer:** D
+**Most voted:** D
+
+<a id="q1-2"></a>
+## Q1.2 (ID 1009067)
+
+A container in an AKS cluster repeatedly restarts.
+Pod events show probe failures, although node-level CPU and memory metrics are normal.
+You need to diagnose the cause of the repeating restarts.
+What should you do first?
+
+⭕ **A.** Scale the deployment to more replicas.
+⭕ **B.** Decrease the initialDelaySeconds for the container liveness probe.
+⭕ **C.** Drain and reboot the node hosting the pod.
+✅ **D.** Inspect the pod events and container logs.
+
+**Correct answer:** D
+**Most voted:** D
+
+<a id="q1-3"></a>
+## Q1.3 (ID 1009068)
+
+You develop a message-processing service deployed to Azure Container Apps. The service reads messages from an Azure Service Bus queue.
+The solution must minimize costs by ensuring NO compute resources are consumed when the queue is empty.
+You need to configure scaling for the service.
+Which two actions should you perform? Each correct answer presents part of the solution.
+NOTE: Each correct selection is worth one point.
+
+⭕ **A.** Increase the scaling rule to allow for the maximum running replica count.
+✅ **B.** Configure the scaling rule to allow for the termination of all active replicas.
+✅ **C.** Configure a Kubernetes Event-driven Autoscaler rule that monitors queue length.
+⭕ **D.** Enable HTTP ingress concurrency scaling.
+
+**Correct answer:** B, C
+**Most voted:** BC
+
+<a id="q1-4"></a>
+## Q1.4 (ID 1009069)
+
+You configure ACR Tasks to automate image builds.
+Container images must rebuild when:
+Application updates occur.
+Base image updates occur, such as when the underlying OS image is updated.
+Regular scheduled rebuilds are required.
+You need to configure ACR Tasks to support automated image rebuilds.
+Which three triggers should you configure? Each correct answer presents part of the solution.
+NOTE: Each correct selection is worth one point.
+
+✅ **A.** Timer trigger
+✅ **B.** Source code commit trigger
+⭕ **C.** Registry event trigger
+✅ **D.** Base image update trigger
+⭕ **E.** Webhook notification trigger
+
+**Correct answer:** A, B, D
+**Most voted:** ABD
 
 <a id="q1-5"></a>
 ## Q1.5 (ID 421075)
@@ -118,6 +197,117 @@ Which ingress type and revision mode should you assign to the container app?
 ### Top explanations
 - **MuhammadSaqib** (1 upvotes [Most Recent, Selected Answer: D]): 1. HTTP Ingress Type Session affinity (sticky sessions) is based on client-to-replica consistency using HTTP cookies. HTTP ingress is not supported because TCP routing is done at a lower layer in the network stack (Layer 4) and does not interact with HTTP application layer components like cookies.
   2. Single Revision Mode: Container app supports only the session affinity mechanism built into the platform when the container app is in single revision mode.
+
+<a id="q1-7"></a>
+## Q1.7 (ID 1014616)
+
+DRAG DROP
+You deploy an API to Azure Container Apps.
+The solution must provide the following functionality:
+•	Support the concurrent activation of multiple application versions.
+•	Allocate a specific percentage of incoming requests to a secondary version.
+You need to configure revision behavior.
+Which configurations should you use? To answer, move the appropriate configurations to the correct requirements. You may use each configuration once, more than once, or not at all. You may need to move the split bar between panes or scroll to view content.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ai-200/1014616_0.png)
+
+_DRAG DROP — the original ExamTopics question expects you to drag and drop items; the correct targets are not published._
+
+**Most voted:** Official ExamTopics answer key (see exhibit below)
+
+**Answer exhibits**
+- Answer Exhibit 1: ![Official answer key exhibit](../assets/exhibits/ai-200/1014616_ans_0.png)
+
+<a id="q1-8"></a>
+## Q1.8 (ID 1014617)
+
+DRAG DROP
+You plan to create a Docker image that runs an ASP.NET Core application named ContosoApp. You have a setup script named setupScript.ps1 and a series of application files including ContosoApp.dll.
+You need to create a Dockerfile document that meets the following requirements:
+•	Call setupScript.ps1 when the container is built.
+•	Run ContosoApp.dll when the container starts.
+The Dockerfile document must be created in the same folder where ContosoApp.dll and setupScript.ps1 are stored.
+Which five commands should you use to develop the solution? To answer, move the appropriate commands from the list of commands to the answer area and arrange them in the correct order.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ai-200/1014617_0.png)
+
+_DRAG DROP — the original ExamTopics question expects you to drag and drop items; the correct targets are not published._
+
+**Most voted:** Official ExamTopics answer key (see exhibit below)
+
+**Answer exhibits**
+- Answer Exhibit 1: ![Official answer key exhibit](../assets/exhibits/ai-200/1014617_ans_0.png)
+
+<a id="q1-9"></a>
+## Q1.9 (ID 1014618)
+
+DRAG DROP
+You are preparing a container image for deployment to production.
+The container image build and deployment process must ensure the following:
+•	The image is uniquely versioned.
+•	Secure authentication is used when pushing the image to Azure Container Registry (ACR).
+•	The image is stored in ACR for deployment.
+You need to ensure that the container image build-and-push process meets the requirements.
+Which action should you perform for each requirement? To answer, move the appropriate actions to the correct requirements. You may use each action once, more than once, or not at all. You may need to move the split bar between panes or scroll to view content.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ai-200/1014618_0.png)
+
+_DRAG DROP — the original ExamTopics question expects you to drag and drop items; the correct targets are not published._
+
+**Most voted:** Official ExamTopics answer key (see exhibit below)
+
+**Answer exhibits**
+- Answer Exhibit 1: ![Official answer key exhibit](../assets/exhibits/ai-200/1014618_ans_0.png)
+
+<a id="q1-10"></a>
+## Q1.10 (ID 1014619)
+
+DRAG DROP
+You plan to deploy a web application to AKS.
+The solution must:
+•	Scale out the application by adding more pods during peak CPU usage.
+•	Expose the application internally within the cluster only.
+You need to configure a Kubernetes resource for each requirement.
+Which resources should you configure? To answer, move the appropriate resources to the correct requirements. You may use each resource once, more than once, or not at all. You may need to move the split bar between panes or scroll to view content.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ai-200/1014619_0.png)
+
+_DRAG DROP — the original ExamTopics question expects you to drag and drop items; the correct targets are not published._
+
+**Most voted:** Official ExamTopics answer key (see exhibit below)
+
+**Answer exhibits**
+- Answer Exhibit 1: ![Official answer key exhibit](../assets/exhibits/ai-200/1014619_ans_0.png)
+
+<a id="q1-11"></a>
+## Q1.11 (ID 426615)
+
+You deploy a new revision of an app in ACA.
+You need to gradually shift production traffic to the revision while monitoring performance. In addition, you need to be able to quickly roll back.
+Which two actions should you perform? Each correct answer presents part of the solution.
+NOTE: Each correct selection is worth one point.
+
+⭕ **A.** Use single revision mode.
+⭕ **B.** Restart the revision.
+✅ **C.** Enable multiple revision mode.
+⭕ **D.** Increase replica count.
+✅ **E.** Use traffic splitting.
+
+**Correct answer:** C, E
+**Most voted:** CE
+
+### Top explanations
+- **brooke99** (1 upvotes [Most Recent, Selected Answer: CE]): In Azure Container Apps (ACA), managing gradual deployments and rapid rollbacks requires keeping both the old and new versions running simultaneously.
+  1. Enable multiple revision mode (C): By default, ACA runs in single revision mode, which automatically shifts 100% of traffic to the newest revision and deactivates the old one. Enabling multiple revision mode keeps both the previous stable revision and the newly deployed revision active at the same time.
+  2. Use traffic splitting (E): Once multiple revisions are active, traffic splitting allows you to assign percentage-based weights to each revision. You can slowly increase traffic to the new revision while monitoring performance, and if an issue occurs, you can immediately route 100% of the traffic back to the previous revision for a quick rollback.
+  https://learn.microsoft.com/en-us/azure/container-apps/traffic-splitting
 
 <a id="q1-13"></a>
 ## Q1.13 (ID 426618)

@@ -1,6 +1,6 @@
 # AI-300 Operationalizing Machine Learning and Generative AI Solutions Study Guide
 
-_107 questions generated from ExamTopics discussions._
+_111 questions generated from ExamTopics discussions._
 
 **Official Exam & Registration:** [Register for AI-300 on Microsoft Learn](https://learn.microsoft.com/en-us/credentials/certifications/operationalizing-machine-learning-and-generative-ai-solutions/?practice-assessment-type=certification)
 
@@ -74,6 +74,7 @@ _107 questions generated from ExamTopics discussions._
 - [Q3.38](#q3-38)
 - [Q3.41](#q3-41)
 - [Q3.46](#q3-46)
+- [Q3.66](#q3-66)
 - [Q3.67](#q3-67)
 - [Q4.1](#q4-1)
 - [Q4.3](#q4-3)
@@ -92,6 +93,7 @@ _107 questions generated from ExamTopics discussions._
 - [Q4.20](#q4-20)
 - [Q4.22](#q4-22)
 - [Q4.25](#q4-25)
+- [Q4.27](#q4-27)
 - [Q5.2](#q5-2)
 - [Q5.3](#q5-3)
 - [Q5.4](#q5-4)
@@ -99,6 +101,7 @@ _107 questions generated from ExamTopics discussions._
 - [Q5.6](#q5-6)
 - [Q5.7](#q5-7)
 - [Q5.10](#q5-10)
+- [Q5.14](#q5-14)
 - [Q5.16](#q5-16)
 - [Q6.1](#q6-1)
 - [Q6.2](#q6-2)
@@ -111,6 +114,7 @@ _107 questions generated from ExamTopics discussions._
 - [Q6.10](#q6-10)
 - [Q6.11](#q6-11)
 - [Q6.12](#q6-12)
+- [Q6.15](#q6-15)
 - [Q6.17](#q6-17)
 - [Q6.20](#q6-20)
 
@@ -1972,6 +1976,31 @@ NOTE: Each correct selection is worth one point.
   The guys at ExamTopic are absolute infamous, though—they make you pay for exam quizzes but don't even include the correct answers! Not to mention the explanations!
   Li mortacci vostra!
 
+<a id="q3-66"></a>
+## Q3.66 (ID 424451)
+
+HOTSPOT
+You manage a Microsoft Foundry project. You build a solution that uses a set of PDF documents.
+You require two large language models (LLMs):
+•	An embedding model must help categorize the documents.
+•	A general-purpose model must generate semantically and contextually accurate output based on the documents.
+You need to select benchmarks to observe the quality of the models.
+Which metrics should you use for the benchmarks? To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ai-300/424451_0.png)
+
+_HOTSPOT — the original ExamTopics question expects you to mark areas on the exhibit above; the correct hotspot coordinates are not published._
+
+**Most voted:**
+- Embedding model benchmark: V-measure
+- General-purpose LLM benchmark: GptSimilarity
+
+### Top explanations
+- **ndili561** (1 upvotes [Most Recent]): V measure
+  Gptsimilarity
+
 <a id="q3-67"></a>
 ## Q3.67 (ID 424452)
 
@@ -2435,6 +2464,31 @@ _HOTSPOT — the original ExamTopics question expects you to mark areas on the e
   Global Batch handles large-scale and high-volume processing tasks. You can process asynchronous groups of requests with separate quota and a 24-hour target turnaround, at 50% less cost than Global Standard. With batch processing, rather than sending one request at a time, you send a large number of requests in a single file. Global Batch requests have a separate enqueued token quota, which avoids any disruption of your online workloads.
   https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types
 
+<a id="q4-27"></a>
+## Q4.27 (ID 424453)
+
+HOTSPOT
+You manage an Azure Machine Learning workspace by using the Python SDK v2.
+You must create an automated machine learning job to generate a classification model by using data files stored in Parquet format. You must configure an autoscaling compute target and a data asset for the job.
+You need to configure the resources for the job.
+Which resource configuration should you use? To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ai-300/424453_0.png)
+
+_HOTSPOT — the original ExamTopics question expects you to mark areas on the exhibit above; the correct hotspot coordinates are not published._
+
+**Most voted:**
+- Compute target: Azure Databricks
+- Data asset: mltable
+
+### Top explanations
+- **moongang** (2 upvotes [Most Recent]): Compute target: Azure Databricks
+  Data asset: mltable
+  Of the three options, Azure Databricks is the only one that Azure ML supports as a compute target for automated ML, and its clusters can autoscale. Data Lake Analytics has been retired and was never an AutoML target. HDInsight doesn't support AutoML jobs either.
+  AutoML jobs in SDK v2 need their tabular training data as an MLTable, and MLTable can read Parquet files directly. A uri_file or uri_folder asset isn't accepted as training data for AutoML classification.
+
 <a id="q5-2"></a>
 ## Q5.2 (ID 404615)
 
@@ -2592,6 +2646,31 @@ _DRAG DROP — the original ExamTopics question expects you to drag and drop ite
 - **rveney** (5 upvotes [Most Recent]): Install the Foundry SDK project client locally.
   Configure safety evaluators.
   Submit an evaluation to the Microsoft Foundry project in the cloud
+
+<a id="q5-14"></a>
+## Q5.14 (ID 420717)
+
+HOTSPOT
+A team deploys a generative AI application built by using Microsoft Foundry to production and receives variable traffic throughout the day.
+The team requires uninterrupted insight into the application s health and model behavior to detect issues without relying on manual inspection.
+You need to select the monitoring capabilities that provide real-time operational visibility into the application.
+Which monitoring capability should you use for each requirement? To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/ai-300/420717_0.png)
+
+_HOTSPOT — the original ExamTopics question expects you to mark areas on the exhibit above; the correct hotspot coordinates are not published._
+
+**Most voted:**
+- Observe live request flow: Real-time tracing
+- Identify recurring failure patterns: Aggregated metrics
+
+### Top explanations
+- **moongang** (1 upvotes [Most Recent]): 1. Observe live request flow: Real-time tracing
+  2. Identify recurring failure patterns: Aggregated metrics
+  Tracing follows each request through the app as it happens, covering the prompts, model calls, tool calls, latency and errors. That's what "live request flow" means.
+  To find a recurring pattern you have to look across many requests over time, for example error rates, failure counts by type, or latency trends. Aggregated metrics give you that, and you don't have to inspect requests by hand. Alerts only tell you when something crosses a threshold, and they don't show patterns. Evaluation reports measure output quality and aren't for operational monitoring.
 
 <a id="q5-16"></a>
 ## Q5.16 (ID 420719)
@@ -2967,6 +3046,68 @@ What should you do?
 
 ### Top explanations
 - **RICHARDALEX007** (2 upvotes [Most Recent, Selected Answer: B]): When real conversations can't be used for compliance, you generate synthetic interaction data with a simulator that matches the task. Using eval logs (A) or live traffic (C) breaches the compliance constraint; telemetry/trace logs (D) aren't training-ready interaction data.
+
+<a id="q6-15"></a>
+## Q6.15 (ID 420720)
+
+Background
+Fabrikam Inc. is a mid-sized healthcare analytics company that provides population health dashboards and predictive insights to regional hospital systems across the United States. Fabrikam Inc. customers rely on near real time analytics to monitor patient flow, staffing needs, and readmission risks. They use multiple traditional forecasting machine learning models for predictions.
+Fabrikam Inc. has an established Microsoft Azure footprint. The company uses Jupyter Notebooks that run on a local server as the primary development environment. The data science team is experiencing scalability, asset management and code management issues with the current development platform. Fabrikam Inc. plans to migrate to a cloud-based development environment to mitigate the issues.
+Additionally, the company plans to implement a Retrieval-Augmented Generation (RAG)-based chat application for client support. Leadership requires the application to be developed and deployed with a low operational risk.
+Current Environment
+Fabrikam Inc. operates a single Azure subscription that has the following components:
+•	Azure Data Lake Storage Gen2 that contains de-identified clinical and operational datasets
+•	Azure AI Search indexing curated analytical documents and reference materials
+•	A small set of Python-based training scripts maintained by data scientists
+•	Azure OpenAI Service with deployed foundational models
+•	A Microsoft Foundry resource for building a RAG-based solution
+Evaluation data has manually defined expected responses.
+The current challenges faced by the data science team include the following:
+•	Model training jobs are run manually from notebooks.
+•	Experiment tracking is inconsistent
+•	Model versions are registered without standardized metadata.
+•	Deployment is performed manually by data scientists, with limited rollback capability.
+•	The team has no standardized evaluation process for generative AI outputs.
+The environment currently allows public network access. Authentication relies on user accounts rather than managed identities. Compute targets are manually created and shared across experiments. This has led to resource contention during peak usage.
+Business Requirements
+Fabrikam Inc. has the following business requirements for the modernization initiative:
+•	Provide a conversational interface that answers analytics questions by using internal documents and datasets.
+•	Ensure that sensitive healthcare-related data is not exposed outside the Fabrikam Inc. Azure tenant.
+•	Enable repeatable and auditable model training and deployment processes.
+•	Support experimentation to compare prompt strategies and fine-tuned models.
+•	Align the model with the ranked preferences and optimize behavior for the long term.
+•	Minimize disruption to existing analytics workloads during rollout.
+Technical Requirements
+To support the business goals, Fabrikam Inc. identifies these technical requirements:
+•	Use Azure Machine Learning workspaces to centrally manage data assets, models, and environments.
+•	Implement experiment tracking and model versioning for all training jobs.
+•	Orchestrate training and evaluation by using pipelines rather than manually running notebooks.
+•	Deploy traditional machine learning models with support for staged rollout and rollback.
+•	Improve RAG-based solution output quality.
+•	Use the existing evaluation datasets that are based on real data with input-output pairs.
+•	Apply advanced fine-tuning techniques only when prompt engineering is insufficient
+Issues and Constraints
+Fabrikam Inc. must comply with internal security policies that require the company to restrict network access and avoid long-lived secrets. The data science team has limited Azure DevOps experience, so solutions must favor managed services and automation over custom infrastructure.
+Cost predictability is important. Leadership prefers serverless or managed compute options where possible but is willing to approve dedicated compute for stable production workloads.
+Problem Statement
+Fabrikam Inc. must design and implement an Azure-based AI operations solution that enables reliable training, evaluation, deployment, and iteration of generative AI models. The solution must support experimentation and gradual rollout while ensuring governance, security, and operational stability. The data science and platform teams must collaborate to deliver this solution by using Azure Machine Learning and Microsoft Foundry capabilities.
+You need to refine a GPT-5 model so that its performance and behavior align with the technical and business requirements of Fabrikam Inc.
+Which two Foundry strategies should you apply? Each correct answer presents a complete solution. Choose two.
+NOTE: Each correct selection is worth one point.
+
+✅ **A.** Supervised fine-tuning
+⭕ **B.** Evaluations
+✅ **C.** Guardrails
+⭕ **D.** Synthetic data generation
+
+**Correct answer:** A, C
+**Most voted:** AC
+
+### Top explanations
+- **moongang** (1 upvotes [Most Recent, Selected Answer: AC]): A. Supervised fine-tuning and C. Guardrails.
+  These are the two that actually refine the model so performance and behavior align:
+  Supervised fine-tuning improves performance. Training GPT-5 on labeled, task-specific examples specializes it for Fabrikam's domain and raises task accuracy, which is the performance side of the requirement.
+  Guardrails align behavior. They enforce safety, content, and governance constraints on the model's outputs, which covers the behavior alignment plus Fabrikam's governance, security, and safety-validation requirements.
 
 <a id="q6-17"></a>
 ## Q6.17 (ID 419531)

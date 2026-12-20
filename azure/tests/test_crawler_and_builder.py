@@ -858,10 +858,10 @@ class UnifiedPortfolioAndStateTests(unittest.TestCase):
 
         all_slugs = [
             "ai-500", "ab-100", "az-401",
-            "ai-103", "ai-200", "ai-300", "dp-600", "dp-700", "dp-750", "dp-800",
+            "ai-103", "ai-200", "ai-300", "dp-600", "dp-700", "dp-750", "dp-800", "pl-300",
             "ab-620", "ab-410", "ab-400", "ab-210", "ab-250", "ab-650", "ab-730", "ab-731", "sc-500",
             "gh-300", "gh-600", "gh-200", "gh-500", "gh-100", "gh-900",
-            "ai-901", "dp-900", "ab-900",
+            "az-900", "ai-901", "dp-900", "ab-900",
         ]
         for slug in all_slugs:
             self.assertIn(slug, builder_mod.EXAM_TITLES, f"Missing title for {slug}")
@@ -885,8 +885,11 @@ class UnifiedPortfolioAndStateTests(unittest.TestCase):
         self.assertLess(hub_html.index('data-exam-card="ai-500"'), idx_assoc)
         self.assertGreater(hub_html.index('data-exam-card="dp-750"'), idx_assoc)
         self.assertLess(hub_html.index('data-exam-card="dp-750"'), idx_github)
+        self.assertGreater(hub_html.index('data-exam-card="pl-300"'), idx_assoc)
+        self.assertLess(hub_html.index('data-exam-card="pl-300"'), idx_github)
         self.assertGreater(hub_html.index('data-exam-card="gh-300"'), idx_github)
         self.assertLess(hub_html.index('data-exam-card="gh-300"'), idx_beginner)
+        self.assertGreater(hub_html.index('data-exam-card="az-900"'), idx_beginner)
         self.assertGreater(hub_html.index('data-exam-card="ai-901"'), idx_beginner)
         self.assertGreater(hub_html.index('data-exam-card="dp-900"'), idx_beginner)
 
@@ -902,7 +905,7 @@ class UnifiedPortfolioAndStateTests(unittest.TestCase):
         from html.parser import HTMLParser
 
         all_slugs = [item["slug"] for item in builder_mod.EXAM_CATALOG]
-        self.assertEqual(len(all_slugs), 28)
+        self.assertEqual(len(all_slugs), 30)
         for slug in all_slugs:
             reg_url = builder_mod.EXAM_REGISTRATION_URLS.get(slug, "")
             self.assertTrue(
@@ -917,6 +920,14 @@ class UnifiedPortfolioAndStateTests(unittest.TestCase):
         self.assertEqual(
             builder_mod.EXAM_REGISTRATION_URLS["ai-103"],
             "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/?practice-assessment-type=certification",
+        )
+        self.assertEqual(
+            builder_mod.EXAM_REGISTRATION_URLS["pl-300"],
+            "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/?practice-assessment-type=certification",
+        )
+        self.assertEqual(
+            builder_mod.EXAM_REGISTRATION_URLS["az-900"],
+            "https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/?practice-assessment-type=certification",
         )
 
         hub_html = builder_mod.build_index_html(
@@ -963,6 +974,235 @@ class UnifiedPortfolioAndStateTests(unittest.TestCase):
         guide_md = builder_mod.build_markdown("ai-103", [])
         self.assertIn(builder_mod.EXAM_REGISTRATION_URLS["ai-103"], guide_html)
         self.assertIn(builder_mod.EXAM_REGISTRATION_URLS["ai-103"], guide_md)
+
+
+class PL300AZ900AndPublicViewTests(unittest.TestCase):
+    def test_pl_300_and_az_900_registered_across_pipeline(self) -> None:
+        for slug in ("pl-300", "az-900"):
+            self.assertIn(slug, crawler_mod.DEFAULT_EXAMS)
+            self.assertIn(f"{slug}.json", sync_jsonl.DEFAULT_DATA_FILES)
+            self.assertTrue(any(p.name == f"{slug}.json" for p in backfill_mod.TARGETS))
+            self.assertIn(slug, builder_mod.EXAM_META_BY_SLUG)
+            self.assertIn(slug, builder_mod.EXAM_TITLES)
+            self.assertIn(slug, builder_mod.EXAM_REGISTRATION_URLS)
+            self.assertIn(slug, builder_mod.SKILL_AREA_LABELS)
+            self.assertIn(slug, builder_mod.TOPIC_LABELS)
+        self.assertEqual(len(builder_mod.SKILL_AREA_LABELS["pl-300"]), 4)
+        self.assertEqual(len(builder_mod.SKILL_AREA_LABELS["az-900"]), 3)
+
+    def test_pl_300_and_az_900_classifiers_and_case_study_companies(self) -> None:
+        import enrich_ai_exams  # type: ignore
+
+        pl_samples = [
+            (1, "In Power Query Editor, you connect using DirectQuery storage mode and profile column quality."),
+            (2, "Create a DAX measure using CALCULATE and SAMEPERIODLASTYEAR in a star schema semantic model."),
+            (3, "Configure a report tooltip page, bookmark button, drillthrough filter, and Q&A visual."),
+            (4, "Assign workspace Viewer role, configure Row-Level Security (RLS), and apply sensitivity labels."),
+        ]
+        for expected_area, stem in pl_samples:
+            q = {"exam": "pl-300", "topic": 6, "question_number": expected_area, "question_text": stem, "choices": []}
+            area_id, _ = enrich_ai_exams.classify_pl_300_skill_area(q)
+            self.assertEqual(area_id, expected_area, f"PL-300 mismatch for: {stem}")
+
+        az_samples = [
+            (1, "Explain the difference between CapEx and OpEx, IaaS vs PaaS vs SaaS, and the shared responsibility model."),
+            (2, "Deploy Azure Virtual Machines across Availability Zones inside a VNet connected via ExpressRoute and Entra ID MFA."),
+            (3, "Use Azure Pricing Calculator, Azure Policy, Resource Locks, Cost Management tags, and Azure Monitor Log Analytics."),
+        ]
+        for expected_area, stem in az_samples:
+            q = {"exam": "az-900", "topic": 1, "question_number": expected_area, "question_text": stem, "choices": []}
+            area_id, _ = enrich_ai_exams.classify_az_900_skill_area(q)
+            self.assertEqual(area_id, expected_area, f"AZ-900 mismatch for: {stem}")
+
+        q_tw = {
+            "exam": "pl-300",
+            "topic": 1,
+            "question_number": 1,
+            "question_text": (
+                "Case Study\nOverview\nTailwind Traders is a retail company with regional stores.\n"
+                "Existing Environment\nData is stored in SQL Server.\n"
+                "Requirements\nBuild a Power BI dashboard.\n"
+                "Which storage mode should you use?"
+            ),
+        }
+        q_pw = {
+            "exam": "pl-300",
+            "topic": 1,
+            "question_number": 2,
+            "question_text": (
+                "Case Study\nOverview\nProseware, Inc. sells manufacturing equipment.\n"
+                "Existing Environment\nReports are hosted in Power BI Service.\n"
+                "Requirements\nSecure datasets.\n"
+                "Which workspace role should you assign?"
+            ),
+        }
+        self.assertEqual(enrich_ai_exams.detect_case_study_group(q_tw)[0], "pl-300-tailwind-traders")
+        self.assertEqual(enrich_ai_exams.detect_case_study_group(q_pw)[0], "pl-300-proseware-inc")
+
+    def test_parse_2026_exam_view_cards_mcq_and_hotspot_answer_exhibits(self) -> None:
+        view_html = """
+        <html><body>
+        <div class="card exam-question-card" id="qqq2">
+          <div class="card-header">
+            <strong>Question #2</strong> (Topic: Topic 1, Architect multi-agent solutions)
+            <span class="question-title-topic pull-right">Topic 1</span>
+          </div>
+          <div class="card-body question-body" data-id="1018509">
+            <p class="card-text">HOTSPOT<br/>Configure the multi-agent orchestration.<br/><img src="https://img.examtopics.com/ai-500/image1.png"/></p>
+            <div class="card-text question-answer bg-light" id="ccc1018509">
+              <span><strong>Correct Answer:</strong> <img src="https://img.examtopics.com/ai-500/image2.png"/></span>
+            </div>
+          </div>
+        </div>
+        <div class="card exam-question-card" id="qqq6">
+          <div class="card-header">
+            <strong>Question #6</strong> (Topic: Topic 1, Architect multi-agent solutions)
+            <span class="question-title-topic pull-right">Topic 1</span>
+          </div>
+          <div class="card-body question-body" data-id="1018513">
+            <p class="card-text">Which orchestration design should you use?</p>
+            <div class="question-choices-container">
+              <ul class="choice-listAr">
+                <li class="multi-choice-item"><span class="multi-choice-letter" data-choice-letter="A">A.</span> Option A</li>
+                <li class="multi-choice-item"><span class="multi-choice-letter" data-choice-letter="B">B.</span> Option B</li>
+                <li class="multi-choice-item"><span class="multi-choice-letter" data-choice-letter="C">C.</span> Option C</li>
+                <li class="multi-choice-item"><span class="multi-choice-letter" data-choice-letter="D">D.</span> Option D</li>
+              </ul>
+            </div>
+            <div class="card-text question-answer bg-light" id="ccc1018513">
+              <div class="flex justify-between">
+                <span><strong>Correct Answer:</strong><strong class="ml-1">D</strong></span>
+                <p class="text-sm">Community vote currently supports <span>Answer B</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+        </body></html>
+        """
+        with tempfile.TemporaryDirectory() as tmp:
+            c = crawler_mod.Crawler(output_dir=Path(tmp), exams={"ai-500"})
+            cards = c._parse_exam_view_html(view_html, "ai-500", "https://www.examtopics.com/exams/microsoft/ai-500/view/")
+            self.assertEqual(len(cards), 2)
+
+            # Card Q2: non-MCQ hotspot with separated stem exhibit & answer exhibit
+            q2 = cards[0]
+            self.assertEqual(q2["topic"], 1)
+            self.assertEqual(q2["question_number"], 2)
+            self.assertEqual(q2["question_type"], "hotspot")
+            self.assertIn("image1.png", q2["raw_html"])
+            self.assertEqual(q2["answer_image_urls"], ["https://img.examtopics.com/ai-500/image2.png"])
+            self.assertEqual(q2["correct_answers"], [])
+
+            # Card Q6: MCQ with 2026 .question-answer Correct Answer: D + community vote B
+            q6 = cards[1]
+            self.assertEqual(q6["topic"], 1)
+            self.assertEqual(q6["question_number"], 6)
+            self.assertEqual(q6["correct_answers"], ["D"])
+            self.assertEqual(q6["most_voted_answer"], "B")
+            self.assertTrue(q6["choices"][3]["correct"])
+            self.assertFalse(q6["choices"][0]["correct"])
+
+    def test_harvest_public_view_cards_skips_existing_discussion_slots(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            c = crawler_mod.Crawler(output_dir=out, exams={"ai-500"})
+            existing = {
+                "discussion_id": "430657",
+                "exam": "ai-500",
+                "topic": 1,
+                "question_number": 1,
+                "question_id": "430657",
+                "question_text": "Existing discussion Q1",
+                "choices": [],
+                "correct_answers": [],
+                "most_voted_answer": "B",
+                "comments": [{"comment_id": "1", "text": "Disc", "upvotes": 2}],
+            }
+            (out / "ai-500.json").write_text(json.dumps([existing]), encoding="utf-8")
+            fake_cards = [
+                {
+                    "discussion_id": "view-1-1",
+                    "exam": "ai-500",
+                    "topic": 1,
+                    "question_number": 1,
+                    "question_id": "1018508",
+                    "question_text": "View Q1 duplicate",
+                    "raw_html": "View Q1 duplicate",
+                    "choices": [],
+                    "correct_answers": ["C"],
+                    "most_voted_answer": "C",
+                    "comments": [],
+                },
+                {
+                    "discussion_id": "view-1-2",
+                    "exam": "ai-500",
+                    "topic": 1,
+                    "question_number": 2,
+                    "question_id": "1018509",
+                    "question_text": "HOTSPOT Q2",
+                    "raw_html": "HOTSPOT Q2",
+                    "choices": [],
+                    "correct_answers": [],
+                    "most_voted_answer": "Official ExamTopics answer key (see exhibit below)",
+                    "answer_exhibits": [{"kind": "image", "src": "assets/exhibits/ai-500/1018509_ans_0.png", "local_path": "assets/exhibits/ai-500/1018509_ans_0.png", "alt": "Official answer key exhibit"}],
+                    "_backfill_source": {"confidence": "official_view_key", "upvotes": 0, "pattern": "exam_view_page_1"},
+                    "comments": [],
+                },
+            ]
+            c._fetch_exam_view_cards = AsyncMock(return_value=fake_cards)  # type: ignore[method-assign]
+            results: dict[str, list[dict[str, object]]] = {"ai-500": []}
+            asyncio.run(c.harvest_public_view_cards(results))
+            self.assertEqual(len(results["ai-500"]), 1)
+            self.assertEqual(results["ai-500"][0]["question_number"], 2)
+
+    def test_backfill_preserves_answer_exhibits_and_builder_hides_spoilers(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            tpath = Path(tmp) / "ai-500.json"
+            ex_file = Path(tmp) / "assets" / "exhibits" / "ai-500" / "1018509_ans_0.png"
+            ex_file.parent.mkdir(parents=True, exist_ok=True)
+            ex_file.write_bytes(b"pngbytes")
+            rec = {
+                "discussion_id": "view-1-2",
+                "exam": "ai-500",
+                "topic": 1,
+                "question_number": 2,
+                "question_id": "1018509",
+                "question_text": "HOTSPOT\nConfigure agents.",
+                "question_type": "hotspot",
+                "exhibits": [],
+                "answer_exhibits": [
+                    {
+                        "kind": "image",
+                        "src": "assets/exhibits/ai-500/1018509_ans_0.png",
+                        "local_path": str(ex_file),
+                        "alt": "Official answer key exhibit",
+                    }
+                ],
+                "choices": [],
+                "correct_answers": [],
+                "most_voted_answer": "Official ExamTopics answer key (see exhibit below)",
+                "_backfill_source": {"confidence": "official_view_key", "upvotes": 0, "pattern": "exam_view_page_1"},
+                "comments": [],
+            }
+            tpath.write_text(json.dumps([rec]), encoding="utf-8")
+
+            backfill_mod.process_file(tpath, apply=True, loose=True, reprocess=True)
+            saved = json.loads(tpath.read_text(encoding="utf-8"))[0]
+            self.assertEqual(saved["most_voted_answer"], "Official ExamTopics answer key (see exhibit below)")
+
+            rendered_html = builder_mod.render_question_html(saved)
+            idx_shell = rendered_html.index('class="answer-shell"')
+            idx_revealed = rendered_html.index('class="answer-revealed"')
+            idx_ans_img = rendered_html.index("1018509_ans_0.png")
+            self.assertGreater(idx_ans_img, idx_shell)
+            self.assertGreater(idx_ans_img, idx_revealed)
+            self.assertIn("Official answer key", rendered_html)
+            self.assertIn("Official ExamTopics key", rendered_html)
+            self.assertIn("exhibit-zoom-btn", rendered_html)
+
+            rendered_md = builder_mod.build_markdown("ai-500", [saved])
+            self.assertIn("**Answer exhibits**", rendered_md)
+            self.assertLess(rendered_md.index("**Most voted:**"), rendered_md.index("**Answer exhibits**"))
 
 
 class BackfillMissingAnswersTests(unittest.TestCase):

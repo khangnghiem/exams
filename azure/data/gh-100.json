@@ -1,5 +1,566 @@
 [
   {
+    "discussion_id": "view-1-1",
+    "exam": "gh-100",
+    "topic": 1,
+    "question_number": 1,
+    "question_id": "959289",
+    "question_text": "You have subscribed to GitHub Premium Support, and you need to submit a support ticket. GitHub Premium Support can help you with:",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "writing scripts.",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "installing GitHub Enterprise Server.",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "setting up hardware.",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "integrating with third-party applications.",
+        "correct": false,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "voted_answers_tally": [],
+    "most_voted_answer": "B",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/gh-100/view/",
+    "question_type": "single",
+    "raw_html": "                     You have subscribed to GitHub Premium Support, and you need to submit a support ticket. GitHub Premium Support can help you with:",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 1,
+    "skill_area_label": "Manage GitHub identities and access"
+  },
+  {
+    "discussion_id": "view-1-2",
+    "exam": "gh-100",
+    "topic": 1,
+    "question_number": 2,
+    "question_id": "959290",
+    "question_text": "You need to contact GitHub Premium Support. What are valid reasons for submitting a support ticket? (Each answer presents a complete solution. Choose two.)",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "license renewal",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "hardware setup issues or errors",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "business impact from security issues within your organization",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "outages on GitHub.com affecting core Git functionality",
+        "correct": true,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "C",
+      "D"
+    ],
+    "voted_answers_tally": [],
+    "most_voted_answer": "CD",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/gh-100/view/",
+    "question_type": "multiple",
+    "raw_html": "                     You need to contact GitHub Premium Support. What are valid reasons for submitting a support ticket? (Each answer presents a complete solution. Choose two.)",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 1,
+    "skill_area_label": "Manage GitHub identities and access"
+  },
+  {
+    "discussion_id": "view-1-3",
+    "exam": "gh-100",
+    "topic": 1,
+    "question_number": 3,
+    "question_id": "959291",
+    "question_text": "Which of the following is a key benefit of using GitHub Marketplace Apps in an enterprise?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "They guarantee no downtime during enterprise GitHub maintenance windows",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "They often include integrations with external services, reducing the need for custom code",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "Apps eliminate the need for GitHub Actions entirely",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "All apps come pre-approved by GitHub's internal security team",
+        "correct": false,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "voted_answers_tally": [],
+    "most_voted_answer": "B",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/gh-100/view/",
+    "question_type": "single",
+    "raw_html": "                     Which of the following is a key benefit of using GitHub Marketplace Apps in an enterprise?",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 1,
+    "skill_area_label": "Manage GitHub identities and access"
+  },
+  {
+    "discussion_id": "view-1-4",
+    "exam": "gh-100",
+    "topic": 1,
+    "question_number": 4,
+    "question_id": "959292",
+    "question_text": "You need to create a support bundle for your GitHub Enterprise Server instance with the hostname ghe.avocado.corp. What command should you use to create a support bundle?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "ssh -p 122[email protected]-- 'ghe-support-bundle -o' > support-bundle.tgz",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "ssh -p 122[email protected]– 'ghe-diagnostics' > support-bundle.tgz",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "curl -u admin https://ghe.avocado.corp/diagnostics/support-bundle.tgz -o",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "ssh -p 122[email protected]-- 'ghe-config generate-support-bundle' > support-bundle.tgz",
+        "correct": false,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "voted_answers_tally": [],
+    "most_voted_answer": "A",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/gh-100/view/",
+    "question_type": "single",
+    "raw_html": "                     You need to create a support bundle for your GitHub Enterprise Server instance with the hostname ghe.avocado.corp. What command should you use to create a support bundle?",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 1,
+    "skill_area_label": "Manage GitHub identities and access"
+  },
+  {
+    "discussion_id": "view-1-5",
+    "exam": "gh-100",
+    "topic": 1,
+    "question_number": 5,
+    "question_id": "959293",
+    "question_text": "What do you need to successfully generate a support bundle on a GitHub Enterprise Server?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "Approval from GitHub Support",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "A custom GitHub Action in the root repo",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "Administrator SSH access to the appliance",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "A GitHub App with read:org permissions",
+        "correct": false,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "voted_answers_tally": [],
+    "most_voted_answer": "C",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/gh-100/view/",
+    "question_type": "single",
+    "raw_html": "                     What do you need to successfully generate a support bundle on a GitHub Enterprise Server?",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 1,
+    "skill_area_label": "Manage GitHub identities and access"
+  },
+  {
+    "discussion_id": "view-1-6",
+    "exam": "gh-100",
+    "topic": 1,
+    "question_number": 6,
+    "question_id": "1028446",
+    "question_text": "What should you do to subscribe GitHub Apps to events in a repository?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "Poll the REST API.",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "Use GitHub Actions workflow events.",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "Read from the repository’s commit history.",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "Define event subscriptions in the app’s webhook settings.",
+        "correct": true,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "voted_answers_tally": [],
+    "most_voted_answer": "D",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/gh-100/view/",
+    "question_type": "single",
+    "raw_html": "                     What should you do to subscribe GitHub Apps to events in a repository?",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 1,
+    "skill_area_label": "Manage GitHub identities and access"
+  },
+  {
+    "discussion_id": "view-1-7",
+    "exam": "gh-100",
+    "topic": 1,
+    "question_number": 7,
+    "question_id": "1028447",
+    "question_text": "Which of the following accurately compares GitHub Apps and OAuth Apps with respect to automation?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "OAuth Apps rotate tokens automatically, GitHub Apps require manual updates",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "OAuth Apps are mandatory for GitHub Actions",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "GitHub Apps can impersonate users directly",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "GitHub Apps offer better granularity and security for automation",
+        "correct": true,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "voted_answers_tally": [],
+    "most_voted_answer": "D",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/gh-100/view/",
+    "question_type": "single",
+    "raw_html": "                     Which of the following accurately compares GitHub Apps and OAuth Apps with respect to automation?",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 1,
+    "skill_area_label": "Manage GitHub identities and access"
+  },
+  {
+    "discussion_id": "view-1-8",
+    "exam": "gh-100",
+    "topic": 1,
+    "question_number": 8,
+    "question_id": "1028448",
+    "question_text": "Which tool or workflow would you recommend to ensure consistent development environment setup across development teams in a GitHub Enterprise setup?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "Configuring secrets manually for each developer",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "Using shell scripts stored in each user's local machine",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "Using GitHub Codespaces with devcontainer.json",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "Relying on README instructions for environment setup",
+        "correct": false,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "voted_answers_tally": [],
+    "most_voted_answer": "C",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/gh-100/view/",
+    "question_type": "single",
+    "raw_html": "                     Which tool or workflow would you recommend to ensure consistent development environment setup across development teams in a GitHub Enterprise setup?",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 1,
+    "skill_area_label": "Manage GitHub identities and access"
+  },
+  {
+    "discussion_id": "view-1-9",
+    "exam": "gh-100",
+    "topic": 1,
+    "question_number": 9,
+    "question_id": "1028449",
+    "question_text": "Where do you find your current rate limit quota?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "in the GitHub Insights current rate limit metrics",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "in the rate limit section of the organization dashboard",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "in the response header of the API calls you make",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "in the current rate limits section of the audit log",
+        "correct": false,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "voted_answers_tally": [],
+    "most_voted_answer": "C",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/gh-100/view/",
+    "question_type": "single",
+    "raw_html": "                     Where do you find your current rate limit quota?",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 1,
+    "skill_area_label": "Manage GitHub identities and access"
+  },
+  {
+    "discussion_id": "view-1-10",
+    "exam": "gh-100",
+    "topic": 1,
+    "question_number": 10,
+    "question_id": "1028450",
+    "question_text": "You have a GitHub Enterprise Server instance named Server1 that has GitHub Actions enabled. All workflows run on self-hosted runners.\nYour company uses a proxy for GitHub Actions.\nUsers report that many workflow runs fail when the workflow attempts to upload artifacts.\nYou need to collect diagnostics from Server1 and generate a GitHub Support request for the issue.\nWhat should you do?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "From the Management Console, create and download a support bundle.",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "Download the GitHub Actions runner logs from the affected repositories.",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "Submit a GitHub Support ticket and ask GitHub Support to directly access Server1 to collect logs.",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "On Server1, run the ghe-actions-check diagnostic command.",
+        "correct": false,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "voted_answers_tally": [],
+    "most_voted_answer": "A",
+    "comments": [],
+    "url": "https://www.examtopics.com/exams/microsoft/gh-100/view/",
+    "question_type": "single",
+    "raw_html": "                     You have a GitHub Enterprise Server instance named Server1 that has GitHub Actions enabled. All workflows run on self-hosted runners.<br/>\n<br/>\nYour company uses a proxy for GitHub Actions.<br/>\n<br/>\nUsers report that many workflow runs fail when the workflow attempts to upload artifacts.<br/>\n<br/>\nYou need to collect diagnostics from Server1 and generate a GitHub Support request for the issue.<br/>\n<br/>\nWhat should you do?",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 1,
+    "skill_area_label": "Manage GitHub identities and access"
+  },
+  {
+    "discussion_id": "315271",
+    "exam": "gh-100",
+    "topic": 2,
+    "question_number": 3,
+    "question_id": "315271",
+    "question_text": "When comparing a partner identity provider integration with a non-partner identity management solution for GitHub Enterprise Managed Users, which statement is Correct?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "The non-partner identity provider integrations can utilize OIDC for authentication.",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "The non-partner identity provider integrations require manual configuration of SAML 2.0 details.",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "The partner identity provider integrations support fewer GitHub-supported authentication methods.",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "The partner identity provider integrations rely on the partner to support the application on the partner IdP.",
+        "correct": true,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "voted_answers_tally": [
+      {
+        "voted_answers": "D",
+        "vote_count": 1,
+        "is_most_voted": true
+      }
+    ],
+    "most_voted_answer": "D",
+    "comments": [
+      {
+        "comment_id": "1811562",
+        "author": "PauloJRamos",
+        "date_title": "November 24, 2026 11:56 pm",
+        "text": "GitHub's documentation states that when using a supported partner IdP (such as Entra ID, Okta, or PingFederate), GitHub provides support for the integration, and the partner supports the application on the partner IdP",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent",
+          "Selected Answer: D"
+        ],
+        "selected_answer": "D",
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/315271-exam-gh-100-topic-2-question-3-discussion/",
+    "question_type": "single",
+    "raw_html": "\r\n                  When comparing a partner identity provider integration with a non-partner identity management solution for GitHub Enterprise Managed Users, which statement is Correct?",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 2,
+    "skill_area_label": "Administer GitHub Enterprise environment"
+  },
+  {
     "discussion_id": "315274",
     "exam": "gh-100",
     "topic": 3,
@@ -96,7 +657,7 @@
     "drag_drop_items": [],
     "drag_drop_targets": [],
     "drag_drop_error": null,
-    "skill_area": 2,
-    "skill_area_label": "Administer GitHub Enterprise environment"
+    "skill_area": 3,
+    "skill_area_label": "Implement secure software development and compliance"
   }
 ]

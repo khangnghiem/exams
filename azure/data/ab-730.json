@@ -2769,6 +2769,76 @@
     "skill_area_label": "Understand generative AI fundamentals"
   },
   {
+    "discussion_id": "437689",
+    "exam": "ab-730",
+    "topic": 1,
+    "question_number": 32,
+    "question_id": "437689",
+    "question_text": "You have a project named Project1.\nA user named User1 has access to the current email messages, meeting recaps, and files for Project1. A public website contains an older launch plan for Project1.\nUser1 asks Microsoft Copilot to identify changes made to the launch plan.\nWhat is the primary context that Copilot will use to generate the response?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "the emails, meetings, and files for Project1",
+        "correct": true,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "all the organizational content, including content that User1 cannot access",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "only the original plan from the public website",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "only the model’s pretraining data",
+        "correct": false,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "voted_answers_tally": [
+      {
+        "voted_answers": "A",
+        "vote_count": 1,
+        "is_most_voted": true
+      }
+    ],
+    "most_voted_answer": "A",
+    "comments": [
+      {
+        "comment_id": "1814828",
+        "author": "Mozes1023",
+        "date_title": "December 15, 2026 07:31 am",
+        "text": "A is the correct answer as Copilot focuses on work context data first.",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent",
+          "Selected Answer: A"
+        ],
+        "selected_answer": "A",
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/437689-exam-ab-730-topic-1-question-32-discussion/",
+    "question_type": "single",
+    "raw_html": "\r\n                  You have a project named Project1.<br>\n<br/>\nA user named User1 has access to the current email messages, meeting recaps, and files for Project1. A public website contains an older launch plan for Project1.<br/>\n<br/>\nUser1 asks Microsoft Copilot to identify changes made to the launch plan.<br/>\n<br/>\nWhat is the primary context that Copilot will use to generate the response?",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 1,
+    "skill_area_label": "Understand generative AI fundamentals"
+  },
+  {
     "discussion_id": "383721",
     "exam": "ab-730",
     "topic": 2,
@@ -8059,6 +8129,57 @@
       "score": 54.5,
       "pattern": "highly_voted",
       "upvotes": 9
+    },
+    "skill_area": 3,
+    "skill_area_label": "Manage business content and collaboration by using Microsoft 365 Copilot"
+  },
+  {
+    "discussion_id": "437715",
+    "exam": "ab-730",
+    "topic": 3,
+    "question_number": 31,
+    "question_id": "437715",
+    "question_text": "HOTSPOT\nYou schedule a Microsoft Teams meeting.\nYou need to meet the following requirements:\n•\tAutomatically capture structured notes based on participant discussions during the meeting.\n•\tProvide participants with access to the notes after the meeting.\nWhat should you do? To answer, select the appropriate options in the answer area.\nNOTE: Each correct selection is worth one point.",
+    "choices": [],
+    "correct_answers": [],
+    "voted_answers_tally": [],
+    "most_voted_answer": "Facilitator: Automatically captures structured meeting notes, key discussion points, and action items using AI.\nMeeting chat: Participants can access the AI-generated notes after the meeting through the Teams meeting chat.",
+    "comments": [
+      {
+        "comment_id": "1813792",
+        "author": "PecasCR",
+        "date_title": "December 08, 2026 05:10 pm",
+        "text": "Facilitator: Automatically captures structured meeting notes, key discussion points, and action items using AI.\nMeeting chat: Participants can access the AI-generated notes after the meeting through the Teams meeting chat.",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent"
+        ],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/437715-exam-ab-730-topic-3-question-31-discussion/",
+    "question_type": "hotspot",
+    "raw_html": "\r\n                  HOTSPOT<br>\n<br/>\r\nYou schedule a Microsoft Teams meeting.<br/>\n<br/>\r\nYou need to meet the following requirements:<br/>\n<br/>\r\n•\tAutomatically capture structured notes based on participant discussions during the meeting.<br/>\r\n•\tProvide participants with access to the notes after the meeting.<br/>\n<br/>\r\nWhat should you do? To answer, select the appropriate options in the answer area.<br/>\n<br/>\r\nNOTE: Each correct selection is worth one point.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/ab-730/image110.png\"/><br/>\n</br>",
+    "exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/ab-730/437715_0.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/ab-730/image110.png",
+        "local_path": "assets/exhibits/ab-730/437715_0.png",
+        "downloaded": true
+      }
+    ],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "_backfill_source": {
+      "comment_id": "1813792",
+      "score": 120.0,
+      "pattern": "loose:label_pair",
+      "upvotes": 1
     },
     "skill_area": 3,
     "skill_area_label": "Manage business content and collaboration by using Microsoft 365 Copilot"

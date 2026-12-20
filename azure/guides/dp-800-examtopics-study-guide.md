@@ -1,19 +1,24 @@
 # DP-800 Developing AI-Enabled Database Solutions Study Guide
 
-_48 questions generated from ExamTopics discussions._
+_55 questions generated from ExamTopics discussions._
 
 **Official Exam & Registration:** [Register for DP-800 on Microsoft Learn](https://learn.microsoft.com/en-us/credentials/certifications/developing-ai-enabled-database-solutions/?practice-assessment-type=certification)
 
 ## Table of contents
 
 - [Q1.1](#q1-1)
+- [Q1.2](#q1-2)
 - [Q1.3](#q1-3)
 - [Q1.4](#q1-4)
 - [Q1.5](#q1-5)
+- [Q1.6](#q1-6)
 - [Q1.7](#q1-7)
+- [Q1.8](#q1-8)
 - [Q1.9](#q1-9)
+- [Q1.10](#q1-10)
 - [Q1.12](#q1-12)
 - [Q1.13](#q1-13)
+- [Q1.14](#q1-14)
 - [Q1.15](#q1-15)
 - [Q1.16](#q1-16)
 - [Q1.17](#q1-17)
@@ -36,6 +41,7 @@ _48 questions generated from ExamTopics discussions._
 - [Q2.18](#q2-18)
 - [Q2.19](#q2-19)
 - [Q2.20](#q2-20)
+- [Q2.24](#q2-24)
 - [Q2.30](#q2-30)
 - [Q2.32](#q2-32)
 - [Q2.33](#q2-33)
@@ -54,6 +60,7 @@ _48 questions generated from ExamTopics discussions._
 - [Q3.12](#q3-12)
 - [Q3.14](#q3-14)
 - [Q3.16](#q3-16)
+- [Q3.25](#q3-25)
 
 <a id="q1-1"></a>
 ## Q1.1 (ID 404372)
@@ -130,6 +137,27 @@ _HOTSPOT — the original ExamTopics question expects you to mark areas on the e
   - He calc it in query
   Order the results by similarity score, with the highest score first.
   - SimilarityScore
+
+<a id="q1-2"></a>
+## Q1.2 (ID 991542)
+
+DRAG DROP
+You have an Azure SQL database that contains a table named dbo.Orders.
+You have an application that calls a stored procedure named dbo.usp_CreateOrder to insert rows into dbo.Orders.
+When an insert fails, the application receives inconsistent error details.
+You need to implement error handling to ensure that any failures inside the procedure abort the transaction and return a consistent error to the caller.
+How should you complete the stored procedure? To answer, drag the appropriate values to the correct targets. Each value may be used once, more than once, or not at all. You may need to drag the split bar between panes or scroll to view content.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/dp-800/991542_0.png)
+
+_DRAG DROP — the original ExamTopics question expects you to drag and drop items; the correct targets are not published._
+
+**Most voted:** Official ExamTopics answer key (see exhibit below)
+
+**Answer exhibits**
+- Answer Exhibit 1: ![Official answer key exhibit](../assets/exhibits/dp-800/991542_ans_0.png)
 
 <a id="q1-3"></a>
 ## Q1.3 (ID 404374)
@@ -218,6 +246,25 @@ Which Transact-SQL expression should you use?
 - **BeingAbhi** (1 upvotes [Selected Answer: A]): $ means until the end of the string. So, A is correct.
 - **Jaz_Muthini** (1 upvotes): wait... but does that not mean remove the plus sign and everything after it, leaving us with just user1 ?
 
+<a id="q1-6"></a>
+## Q1.6 (ID 991546)
+
+DRAG DROP
+You have an Azure SQL database that contains a table named dbo.Orders. dbo.Orders contains a column named CreateDate that stores order creation dates.
+You need to create a stored procedure that filters Orders by CreateDate for a single calendar day. The solution must be SARGable.
+How should you complete the Transact-SQL code? To answer, drag the appropriate values to the correct targets. Each value may be used once, more than once, or not at all. You may need to drag the split bar between panes or scroll to view content.
+NOTE: Each correct selection is worth one point.
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/dp-800/991546_0.png)
+
+_DRAG DROP — the original ExamTopics question expects you to drag and drop items; the correct targets are not published._
+
+**Most voted:** Official ExamTopics answer key (see exhibit below)
+
+**Answer exhibits**
+- Answer Exhibit 1: ![Official answer key exhibit](../assets/exhibits/dp-800/991546_ans_0.png)
+
 <a id="q1-7"></a>
 ## Q1.7 (ID 404378)
 
@@ -242,6 +289,25 @@ What should you insert at line 05?
   DateDiff is not accurate. It only subtracts years (ignoring months and days).
   It should be the DATEDIFF(month,@OrderDate, GETDATE())/12 option, but without RETURN in front, it won't work.
 
+<a id="q1-8"></a>
+## Q1.8 (ID 991548)
+
+You have an Azure SQL database.
+You deploy Data API builder (DAB) to Azure Container Apps by using the mcr.microsoft.com/azure-databases/data-api-builder:latest image.
+You have the following Container Apps secrets:
+MSSQL_CONNECTION_STRING that maps to the SQL connection string
+DAB_CONFIG_BASE64 that maps to the DAB configuration
+You need to initialize the DAB configuration to read the SQL connection string.
+Which command should you run?
+
+⭕ **A.** dab init --database-type mssql --connection-string “secretref:DAB_CONFIG_BASE64” --host-mode Production --config dab-config.json
+✅ **B.** dab init --database-type mssql --connection-string “@env(‘MSSQL_CONNECTION_STRING’)” --host-mode Production --config dab-config.json
+⭕ **C.** dab init --database-type mssql --connection-string “secretref:mssql-connection-string” --host-mode Production --config dab-config.json
+⭕ **D.** dab init --database-type mssql --connection-string “@env(‘DAB_CONFIG_BASE64’)” --host-mode Production --config dab-config.json
+
+**Correct answer:** B
+**Most voted:** B
+
 <a id="q1-9"></a>
 ## Q1.9 (ID 403592)
 
@@ -261,6 +327,22 @@ What should you include in the query?
 - **AhmadSVPN** (3 upvotes [Selected Answer: B]): For the SQL Server 2025/Fabric regular expression functions used in DP-800, large object types such as nvarchar(max) are not supported directly by some pattern-matching operations. The safe approach is to cast the value to a supported fixed-length string type before applying REGEXP_SUBSTR. The exam question specifically highlights that the ID is contained in the first paragraph, making a cast to nvarchar(4000) sufficient for extraction.
 - **rhr** (2 upvotes [Selected Answer: B]): current Microsoft documentation says REGEXP_SUBSTR supports nvarchar(max) inputs up to 2 MB. Therefore, in current Fabric SQL, the cast may not be technically required
 - **gilles87** (1 upvotes [Most Recent, Selected Answer: B]): B : Pour les fonctions d'expressions régulières SQL Server 2025/Fabric utilisées dans DP-800, les types d'objets volumineux tels que nvarchar(max) ne sont pas directement pris en charge par certaines opérations de correspondance de modèles. Il est recommandé de convertir la valeur en un type de chaîne de longueur fixe pris en charge avant d'appliquer REGEXP_SUBSTR. L'énoncé de l'examen précise que l'identifiant figure dans le premier paragraphe ; une conversion en nvarchar(4000) est donc suffisante pour son extraction.
+
+<a id="q1-10"></a>
+## Q1.10 (ID 991550)
+
+You have an Azure SQL database that contains database-level Data Definition Language (DDL) triggers, including a trigger named ddl_Audit.
+You need to prevent ddl_Audit from firing during the next deployment. The trigger object must remain in place.
+Which Transact-SQL statement should you use?
+
+⭕ **A.** ALTER TRIGGER
+⭕ **B.** ALTER DATABASE
+⭕ **C.** ALTER SERVER AUDIT SPECIFICATION
+✅ **D.** DISABLE TRIGGER
+⭕ **E.** ALTER DATABASE AUDIT SPECIFICATION
+
+**Correct answer:** D
+**Most voted:** D
 
 <a id="q1-12"></a>
 ## Q1.12 (ID 403595)
@@ -402,6 +484,28 @@ _DRAG DROP — the original ExamTopics question expects you to drag and drop ite
   ELSE 'Missing'
   END AS PhoneStatus
   FROM dbo.CustomerMessages;
+
+<a id="q1-14"></a>
+## Q1.14 (ID 403597)
+
+You have an Azure SQL database that contains a table named Rooms. Rooms was created by using the following Transact-SQL statement.
+You discover that some records in the Rooms table contain NULL values for the Owner field.
+You need to ensure that all future records have a value for the Owner field.
+What should you add?
+
+**Exhibits**
+- Exhibit 1: ![Exhibit 1](../assets/exhibits/dp-800/403597_0.png)
+
+⭕ **A.** a foreign key
+✅ **B.** a check constraint
+⭕ **C.** a nonclustered index
+⭕ **D.** a unique constraint
+
+**Correct answer:** B
+**Most voted:** B
+
+### Top explanations
+- **5dcd3a8** (1 upvotes [Most Recent, Selected Answer: B]): B: A CHECK constraint can be written to require Owner IS NOT NULL (e.g., ADD CONSTRAINT CHK_Rooms_Owner_NotNull CHECK (Owner IS NOT NULL)). That will prevent inserts/updates that leave Owner NULL, so this option satisfies the requirement. (Note: the preferred structural change is to alter the column to NOT NULL, but among the listed choices CHECK is the practical way to prevent NULLs.)
 
 <a id="q1-15"></a>
 ## Q1.15 (ID 403598)
@@ -1240,6 +1344,25 @@ _HOTSPOT — the original ExamTopics question expects you to mark areas on the e
   So YES, YES, YES
 - **pmajo** (1 upvotes): I think last should be NO, you should not use EXEC with user-definied function; you should use SELECT or SET.
 
+<a id="q2-24"></a>
+## Q2.24 (ID 403622)
+
+You have a GitHub Actions workflow that builds and deploys an Azure SQL database. The schema is stored in a GitHub repository as an SDK-style SQL database project.
+Following a code review, you discover that you need to generate a report that shows whether the production schema has diverged from the model in source control.
+Which action should you add to the pipeline?
+
+⭕ **A.** SqlPackage.exe /Action:DriftReport
+✅ **B.** SqlPackage.exe /Action:DeployReport
+⭕ **C.** SqlPackage.exe /Action:Extract
+⭕ **D.** SqlPackage.exe /Action:Script
+
+**Correct answer:** B
+**Most voted:** B
+
+### Top explanations
+- **5dcd3a8** (1 upvotes [Most Recent, Selected Answer: B]): https://learn.microsoft.com/en-us/sql/tools/sqlpackage/sqlpackage-deploy-drift-report?view=sql-server-ver17
+  The SqlPackage DeployReport action creates an XML report of the changes that would be made by a publish action. The SqlPackage DriftReport action creates an XML report of the changes that have been made to the registered database since it was last registered.
+
 <a id="q2-30"></a>
 ## Q2.30 (ID 403628)
 
@@ -1917,3 +2040,33 @@ What should you implement?
 ### Top explanations
 - **Ahmadpbi** (9 upvotes [Most Recent, Highly Voted, Selected Answer: A]): A. chunking
   Embeddings are already stored in ProcedureDocuments (the Embedding column). Adding more embeddings without chunking does not solve the token or performance problem.
+
+<a id="q3-25"></a>
+## Q3.25 (ID 419668)
+
+You have an Azure SQL database that contains a table named Tickets_Embeddings. Tickets_Embeddings contains a VECTOR(1536) column.
+Embeddings are generated by using text-embedding-ada-002 and the /openai/v1/embeddings endpoint.
+After a review of the current environment, the following changes are requested:
+•	The AI architect has recommended switching to text-embedding-3-small.
+•	The security team requires authentication by using Microsoft Entra managed identities only. Storing API keys in an application is prohibited.
+Which two actions should you include in the solution? Each correct answer presents a complete solution.
+NOTE: Each correct selection is worth one point.
+
+⭕ **A.** Alter the database tables.
+✅ **B.** Regenerate all the embeddings.
+✅ **C.** Change the endpoint.
+⭕ **D.** Change the primary keys for the tickets.
+⭕ **E.** Add a firewall rule.
+
+**Correct answer:** B, C
+**Most voted:** BC
+
+### Top explanations
+- **09c5f35** (1 upvotes [Most Recent, Selected Answer: BC]): B is not in dispute: embeddings from two different models live in different vector spaces, so every existing row must be regenerated with text-embedding-3-small.
+  For the second answer, A does not hold. Altering the table would only be needed if the vector size changed. The column is VECTOR(1536) and text-embedding-3-small returns 1536 dimensions by default, same as ada-002. The new embeddings fit the existing column, so there is nothing to alter. The question gives the column size precisely so you can rule this out.
+  C is loosely worded, but it covers a real change: the call to Azure OpenAI has to be reconfigured to use the new model and to authenticate with a managed identity instead of an API key. Between an option that requires no change at all (A) and one that describes a necessary change imprecisely (C), C is the better fit.
+- **dabhelia** (1 upvotes [Selected Answer: AB]): Don't select C. Change the endpoint simply because the model changes.
+  The question states the existing endpoint is:
+  /openai/v1/embeddings
+  The embedding operation is still an embeddings operation.
+  And the managed identity requirement concerns authentication, not changing the embedding endpoint.

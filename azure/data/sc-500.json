@@ -3948,6 +3948,57 @@
     "skill_area_label": "Manage identity, access, and governance"
   },
   {
+    "discussion_id": "414726",
+    "exam": "sc-500",
+    "topic": 1,
+    "question_number": 47,
+    "question_id": "414726",
+    "question_text": "DRAG DROP\nYou have three internet-facing Azure App Service web apps named App1, App2, and Арр3. Each app uses built-in authentication. App2 hosts a backend API.\nSome corporate users can sign in to App2, even though they should NOT be able to use the API.\nYou need to restrict App2 access to assigned Microsoft Entra users and groups.\nWhat should you configure for App2? To answer, drag the appropriate configurations to the correct methods. Each configuration may be used once, more than once, or not at all. You may need to drag the split bar between panes or scroll to view content.\nNOTE: Each correct selection is worth one point.",
+    "choices": [],
+    "correct_answers": [],
+    "voted_answers_tally": [],
+    "most_voted_answer": "Authentication method: The Microsoft identity provider\nAccess control method: A role-based access control (RBAC) assignment",
+    "comments": [
+      {
+        "comment_id": "1812169",
+        "author": "ACSC",
+        "date_title": "November 28, 2026 07:26 am",
+        "text": "Authentication method: The Microsoft identity provider\nAccess control method: A role-based access control (RBAC) assignment",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent"
+        ],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/414726-exam-sc-500-topic-1-question-47-discussion/",
+    "question_type": "drag_drop",
+    "raw_html": "\r\n                  DRAG DROP<br>\nYou have three internet-facing Azure App Service web apps named App1, App2, and Арр3. Each app uses built-in authentication. App2 hosts a backend API.<br/>\nSome corporate users can sign in to App2, even though they should NOT be able to use the API.<br/>\nYou need to restrict App2 access to assigned Microsoft Entra users and groups.<br/>\nWhat should you configure for App2? To answer, drag the appropriate configurations to the correct methods. Each configuration may be used once, more than once, or not at all. You may need to drag the split bar between panes or scroll to view content.<br/>\nNOTE: Each correct selection is worth one point.<br/>\n<img src=\"https://img.examtopics.com/sc-500/image41.png\" title=\"image73\"/><br/>\n</br>",
+    "exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/sc-500/414726_0.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/sc-500/image41.png",
+        "local_path": "assets/exhibits/sc-500/414726_0.png",
+        "downloaded": true
+      }
+    ],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": "drag-drop UI is rendered as a single image (see exhibit)",
+    "_backfill_source": {
+      "comment_id": "1812169",
+      "score": 120.0,
+      "pattern": "loose:label_pair",
+      "upvotes": 1
+    },
+    "skill_area": 1,
+    "skill_area_label": "Manage identity, access, and governance"
+  },
+  {
     "discussion_id": "414727",
     "exam": "sc-500",
     "topic": 1,
@@ -9594,6 +9645,57 @@
     "skill_area_label": "Manage identity, access, and governance"
   },
   {
+    "discussion_id": "433515",
+    "exam": "sc-500",
+    "topic": 1,
+    "question_number": 124,
+    "question_id": "433515",
+    "question_text": "HOTSPOT\nYou have a Microsoft 365 tenant that uses Microsoft Security Copilot and Microsoft Defender XDR.\nAccess to Microsoft Defender XDR is managed by using Microsoft Entra global roles.\nThe Phishing Triage Agent is available in Microsoft Defender. The required agent prerequisites and approvals are complete.\nTwo users will perform the following tasks:\n•\tUser1 will enable and manage the Phishing Triage Agent settings.\n•\tUser2 will use Security Copilot in Microsoft Defender XDR to manage phishing incidents identified by the agent.\nYou need to assign the least-privileged built-in Microsoft Entra role and Security Copilot role combination to each user.\nWhich roles should you adding to each user? To answer, select the appropriate options in the answer area.",
+    "choices": [],
+    "correct_answers": [],
+    "voted_answers_tally": [],
+    "most_voted_answer": "User1: Security Administrator in Microsoft Entra and Security Copilot Owner\nUser2: Security Operator in Microsoft Entra and Security Copilot Contributor",
+    "comments": [
+      {
+        "comment_id": "1812304",
+        "author": "ACSC",
+        "date_title": "November 29, 2026 07:50 am",
+        "text": "User1: Security Administrator in Microsoft Entra and Security Copilot Owner\nUser2: Security Operator in Microsoft Entra and Security Copilot Contributor",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent"
+        ],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/433515-exam-sc-500-topic-1-question-124-discussion/",
+    "question_type": "hotspot",
+    "raw_html": "\r\n                  HOTSPOT<br>\n<br/>\r\nYou have a Microsoft 365 tenant that uses Microsoft Security Copilot and Microsoft Defender XDR.<br/>\n<br/>\r\nAccess to Microsoft Defender XDR is managed by using Microsoft Entra global roles.<br/>\n<br/>\r\nThe Phishing Triage Agent is available in Microsoft Defender. The required agent prerequisites and approvals are complete.<br/>\n<br/>\r\nTwo users will perform the following tasks:<br/>\n<br/>\r\n•\tUser1 will enable and manage the Phishing Triage Agent settings.<br/>\r\n•\tUser2 will use Security Copilot in Microsoft Defender XDR to manage phishing incidents identified by the agent.<br/>\n<br/>\r\nYou need to assign the least-privileged built-in Microsoft Entra role and Security Copilot role combination to each user.<br/>\n<br/>\r\nWhich roles should you adding to each user? To answer, select the appropriate options in the answer area.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/sc-500/image112.png\"/><br/>\n</br>",
+    "exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/sc-500/433515_0.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/sc-500/image112.png",
+        "local_path": "assets/exhibits/sc-500/433515_0.png",
+        "downloaded": true
+      }
+    ],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "_backfill_source": {
+      "comment_id": "1812304",
+      "score": 120.0,
+      "pattern": "loose:label_pair",
+      "upvotes": 1
+    },
+    "skill_area": 1,
+    "skill_area_label": "Manage identity, access, and governance"
+  },
+  {
     "discussion_id": "433383",
     "exam": "sc-500",
     "topic": 1,
@@ -9737,6 +9839,73 @@
     },
     "skill_area": 2,
     "skill_area_label": "Secure storage, databases, and networking"
+  },
+  {
+    "discussion_id": "434686",
+    "exam": "sc-500",
+    "topic": 1,
+    "question_number": 128,
+    "question_id": "434686",
+    "question_text": "HOTSPOT\nYou have the hierarchy of azure resources shown in the following exhibit.\nRG1, RG2, and RG3 are resource groups.\nRG2 contains a virtual machine named VM2.\nYou assign role-based access control (RBAC) roles to the users shown in the following table.\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.\nNOTE: Each correct selection is worth one point.",
+    "choices": [],
+    "correct_answers": [],
+    "voted_answers_tally": [],
+    "most_voted_answer": "User1: Yes\nUser2: Yes\nUser3: Yes – from inside the OS VM",
+    "comments": [
+      {
+        "comment_id": "1812308",
+        "author": "ACSC",
+        "date_title": "November 29, 2026 08:16 am",
+        "text": "User1: Yes\nUser2: Yes\nUser3: Yes – from inside the OS VM",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent"
+        ],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/434686-exam-sc-500-topic-1-question-128-discussion/",
+    "question_type": "hotspot",
+    "raw_html": "\r\n                  HOTSPOT<br>\n<br/>\r\nYou have the hierarchy of azure resources shown in the following exhibit.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/sc-500/image124.png\"/><br/>\n<br/>\r\nRG1, RG2, and RG3 are resource groups.<br/>\n<br/>\r\nRG2 contains a virtual machine named VM2.<br/>\n<br/>\r\nYou assign role-based access control (RBAC) roles to the users shown in the following table.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/sc-500/image125.png\"/><br/>\n<br/>\r\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.<br/>\n<br/>\r\nNOTE: Each correct selection is worth one point.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/sc-500/image126.png\"/><br/>\n</br>",
+    "exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/sc-500/434686_0.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/sc-500/image124.png",
+        "local_path": "assets/exhibits/sc-500/434686_0.png",
+        "downloaded": true
+      },
+      {
+        "kind": "image",
+        "src": "assets/exhibits/sc-500/434686_1.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/sc-500/image125.png",
+        "local_path": "assets/exhibits/sc-500/434686_1.png",
+        "downloaded": true
+      },
+      {
+        "kind": "image",
+        "src": "assets/exhibits/sc-500/434686_2.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/sc-500/image126.png",
+        "local_path": "assets/exhibits/sc-500/434686_2.png",
+        "downloaded": true
+      }
+    ],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "_backfill_source": {
+      "comment_id": "1812308",
+      "score": 122.0,
+      "pattern": "loose:label_pair",
+      "upvotes": 1
+    },
+    "skill_area": 3,
+    "skill_area_label": "Secure compute"
   },
   {
     "discussion_id": "433360",
@@ -10001,6 +10170,57 @@
     "drag_drop_items": [],
     "drag_drop_targets": [],
     "drag_drop_error": null,
+    "skill_area": 1,
+    "skill_area_label": "Manage identity, access, and governance"
+  },
+  {
+    "discussion_id": "433489",
+    "exam": "sc-500",
+    "topic": 1,
+    "question_number": 134,
+    "question_id": "433489",
+    "question_text": "DRAG DROP\nYou have a Microsoft Entra tenant.\nOn January1, you configure a Multifactor authentication registration policy that has the following settings:\n•\tAssignments: All users\n•\tRequire Microsoft Entra ID authentication registration: Enabled\n•\tEnforce policy: On\nOn January 3, you create two new users named User1 and User2.\nOn January 5, User1 authenticates to Microsoft Entra ID for the first time. On January 7, User2 authenticates to Microsoft Entra ID for the first time.\nOn which date will User1 and User2 be forced to register for MFA? To answer, drag the appropriate dates to the correct users. Each date may be used once, more than once, or not at all. You may need to drag the split bar between panes or scroll to view content.\nNOTE: Each correct selection is worth one point.",
+    "choices": [],
+    "correct_answers": [],
+    "voted_answers_tally": [],
+    "most_voted_answer": "User1 Calculation: First authenticates on January 5 + 14 days = January 19.\nUser2 Calculation: First authenticates on January 7 + 14 days = January 21.",
+    "comments": [
+      {
+        "comment_id": "1812331",
+        "author": "Yotovi2121",
+        "date_title": "November 29, 2026 03:43 pm",
+        "text": "Unlike Security Defaults (which forces immediate registration on day one), Microsoft hardcodes a non-configurable 14-day grace period into the Entra ID Protection MFA registration policy.\n• User1 Calculation: First authenticates on January 5 + 14 days = January 19.\n• User2 Calculation: First authenticates on January 7 + 14 days = January 21.",
+        "upvotes": 2,
+        "badges": [
+          "Most Recent"
+        ],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/433489-exam-sc-500-topic-1-question-134-discussion/",
+    "question_type": "drag_drop",
+    "raw_html": "\r\n                  DRAG DROP<br>\n<br/>\r\nYou have a Microsoft Entra tenant.<br/>\n<br/>\r\nOn January1, you configure a Multifactor authentication registration policy that has the following settings:<br/>\n<br/>\r\n•\tAssignments: All users<br/>\r\n•\tRequire Microsoft Entra ID authentication registration: Enabled<br/>\r\n•\tEnforce policy: On<br/>\n<br/>\r\nOn January 3, you create two new users named User1 and User2.<br/>\n<br/>\r\nOn January 5, User1 authenticates to Microsoft Entra ID for the first time. On January 7, User2 authenticates to Microsoft Entra ID for the first time.<br/>\n<br/>\r\nOn which date will User1 and User2 be forced to register for MFA? To answer, drag the appropriate dates to the correct users. Each date may be used once, more than once, or not at all. You may need to drag the split bar between panes or scroll to view content.<br/>\n<br/>\r\nNOTE: Each correct selection is worth one point.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/sc-500/image133.png\"/><br/>\n</br>",
+    "exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/sc-500/433489_0.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/sc-500/image133.png",
+        "local_path": "assets/exhibits/sc-500/433489_0.png",
+        "downloaded": true
+      }
+    ],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": "drag-drop UI is rendered as a single image (see exhibit)",
+    "_backfill_source": {
+      "comment_id": "1812331",
+      "score": 124.0,
+      "pattern": "loose:label_pair",
+      "upvotes": 2
+    },
     "skill_area": 1,
     "skill_area_label": "Manage identity, access, and governance"
   },
@@ -11175,6 +11395,258 @@
     "skill_area_label": "Secure storage, databases, and networking"
   },
   {
+    "discussion_id": "433371",
+    "exam": "sc-500",
+    "topic": 1,
+    "question_number": 174,
+    "question_id": "433371",
+    "question_text": "HOTSPOT\nYou have two Azure subscriptions named Sub1 and Sub2 that contain the virtual networks shown in the following table.\nYou have an Azure Virtual Network Manager instance that has the following settings:\n•\tName: NetNgr1\n•\tRegion: East US\n•\tFeatures: Connectivity\n•\tManagement scope: Sub1\nFor NetMgr1, you create the target network groups shown in the following table.\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.\nNOTE: Each correct selection is worth one point.",
+    "choices": [],
+    "correct_answers": [],
+    "voted_answers_tally": [],
+    "most_voted_answer": "Solution: Yes · No · Yes\nYou can add VNet1 to Group2: Yes. According to Microsoft Learn, group membership is many-to-many: \"Each virtual network can participate in multiple network groups.\" VNet1 can be in Group2 in addition to being in Group1.\nYou can add VNet2 to Group1: No. VNet2 is located in Sub2, but the management scope of NetMgr1 is limited to Sub1. Static members can only be selected from within the scope of the Network Manager.\nYou can add Subnet3 to Group3: Yes. Group3 has a member type of \"Subnet\"; Subnet3 is located in VNet3, which is within Sub1 (within the scope). The region does not matter—network groups are global containers that can include members from any region.",
+    "comments": [
+      {
+        "comment_id": "1811621",
+        "author": "rkrau",
+        "date_title": "November 25, 2026 09:51 am",
+        "text": "Solution: Yes · No · Yes\nYou can add VNet1 to Group2: Yes. According to Microsoft Learn, group membership is many-to-many: \"Each virtual network can participate in multiple network groups.\" VNet1 can be in Group2 in addition to being in Group1.\nYou can add VNet2 to Group1: No. VNet2 is located in Sub2, but the management scope of NetMgr1 is limited to Sub1. Static members can only be selected from within the scope of the Network Manager.\nYou can add Subnet3 to Group3: Yes. Group3 has a member type of \"Subnet\"; Subnet3 is located in VNet3, which is within Sub1 (within the scope). The region does not matter—network groups are global containers that can include members from any region.",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent"
+        ],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/433371-exam-sc-500-topic-1-question-174-discussion/",
+    "question_type": "hotspot",
+    "raw_html": "\r\n                  HOTSPOT<br>\n<br/>\r\nYou have two Azure subscriptions named Sub1 and Sub2 that contain the virtual networks shown in the following table.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/sc-500/image233.png\"/><br/>\n<br/>\r\nYou have an Azure Virtual Network Manager instance that has the following settings:<br/>\n<br/>\r\n•\tName: NetNgr1<br/>\r\n•\tRegion: East US<br/>\r\n•\tFeatures: Connectivity<br/>\r\n•\tManagement scope: Sub1<br/>\n<br/>\r\nFor NetMgr1, you create the target network groups shown in the following table.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/sc-500/image234.png\"/><br/>\n<br/>\r\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.<br/>\n<br/>\r\nNOTE: Each correct selection is worth one point.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/sc-500/image235.png\"/><br/>\n</br>",
+    "exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/sc-500/433371_0.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/sc-500/image233.png",
+        "local_path": "assets/exhibits/sc-500/433371_0.png",
+        "downloaded": true
+      },
+      {
+        "kind": "image",
+        "src": "assets/exhibits/sc-500/433371_1.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/sc-500/image234.png",
+        "local_path": "assets/exhibits/sc-500/433371_1.png",
+        "downloaded": true
+      },
+      {
+        "kind": "image",
+        "src": "assets/exhibits/sc-500/433371_2.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/sc-500/image235.png",
+        "local_path": "assets/exhibits/sc-500/433371_2.png",
+        "downloaded": true
+      }
+    ],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "_backfill_source": {
+      "comment_id": "1811621",
+      "score": 124.0,
+      "pattern": "loose:label_pair",
+      "upvotes": 1
+    },
+    "skill_area": 2,
+    "skill_area_label": "Secure storage, databases, and networking"
+  },
+  {
+    "discussion_id": "434792",
+    "exam": "sc-500",
+    "topic": 1,
+    "question_number": 175,
+    "question_id": "434792",
+    "question_text": "HOTSPOT\nYou have an Azure subscription that is linked to a Microsoft Entra tenant and contains the virtual machines shown in the following table.\nThe subnets of the virtual networks have the service endpoints shown in the following table.\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.\nNOTE: Each correct selection is worth one point.",
+    "choices": [],
+    "correct_answers": [],
+    "voted_answers_tally": [],
+    "most_voted_answer": "Yes: Azure Storage service endpoints use the VM's private IP address as the source IP.\nNo: A service endpoint connection to Key Vault uses the private IP, not the VM's public IP.\nNo: Authentication to Microsoft Entra ID uses the public IP address for outbound Internet connectivity, not either IP interchangeably.",
+    "comments": [
+      {
+        "comment_id": "1811624",
+        "author": "rkrau",
+        "date_title": "November 25, 2026 10:06 am",
+        "text": "Explanation:\n1. Yes: Azure Storage service endpoints use the VM's private IP address as the source IP.\n2. No: A service endpoint connection to Key Vault uses the private IP, not the VM's public IP.\n3. No: Authentication to Microsoft Entra ID uses the public IP address for outbound Internet connectivity, not either IP interchangeably.",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent"
+        ],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/434792-exam-sc-500-topic-1-question-175-discussion/",
+    "question_type": "hotspot",
+    "raw_html": "\r\n                  HOTSPOT<br>\n<br/>\r\nYou have an Azure subscription that is linked to a Microsoft Entra tenant and contains the virtual machines shown in the following table.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/sc-500/image237.png\"/><br/>\n<br/>\r\nThe subnets of the virtual networks have the service endpoints shown in the following table.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/sc-500/image238.png\"/><br/>\n<br/>\r\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.<br/>\n<br/>\r\nNOTE: Each correct selection is worth one point.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/sc-500/image239.png\"/><br/>\n</br>",
+    "exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/sc-500/434792_0.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/sc-500/image237.png",
+        "local_path": "assets/exhibits/sc-500/434792_0.png",
+        "downloaded": true
+      },
+      {
+        "kind": "image",
+        "src": "assets/exhibits/sc-500/434792_1.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/sc-500/image238.png",
+        "local_path": "assets/exhibits/sc-500/434792_1.png",
+        "downloaded": true
+      },
+      {
+        "kind": "image",
+        "src": "assets/exhibits/sc-500/434792_2.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/sc-500/image239.png",
+        "local_path": "assets/exhibits/sc-500/434792_2.png",
+        "downloaded": true
+      }
+    ],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "_backfill_source": {
+      "comment_id": "1811624",
+      "score": 122.0,
+      "pattern": "loose:label_pair",
+      "upvotes": 1
+    },
+    "skill_area": 1,
+    "skill_area_label": "Manage identity, access, and governance"
+  },
+  {
+    "discussion_id": "433366",
+    "exam": "sc-500",
+    "topic": 1,
+    "question_number": 176,
+    "question_id": "433366",
+    "question_text": "DRAG DROP\nYou need to deploy an Azure Kubernetes Service (AKS) cluster that will contain an initial node pool named Pool1 for general workloads and an additional node pool named Pool2 for sensitive workloads. Each node pool must be assigned to a subnet, and pod IP addresses will be allocated directly from the subnet. The solution must support future node pools and minimize administrative effort.\nWhich type of subnet should you assign for each node pool? To answer, drag the appropriate subnet types to the correct node pools. Each subnet type may be used once, more than once, or not at all. You may need to drag the split bar between panes or scroll to view content.\nNOTE: Each correct selection is worth one point.",
+    "choices": [],
+    "correct_answers": [],
+    "voted_answers_tally": [],
+    "most_voted_answer": "Solution: Use an \"Azure Container Networking Interface (CNI) subnet\" for both Pool1 and Pool2. Only with Azure CNI do pods receive their IP addresses directly from the VNet subnet. Each node pool can have its own dedicated subnet, which isolates sensitive workloads and leaves room for additional node pools.\nCNI Overlay is incorrect: Pod IPs are drawn from a private overlay range, not from the subnet.\nkubenet is incorrect: Pods use a separate pod address range with NAT, which increases management overhead.\nDelegated subnet is incorrect: Delegated subnets are intended for services such as ACI or App Service; they are not the appropriate subnet type for AKS node pools.",
+    "comments": [
+      {
+        "comment_id": "1811626",
+        "author": "rkrau",
+        "date_title": "November 25, 2026 10:16 am",
+        "text": "Solution: Use an \"Azure Container Networking Interface (CNI) subnet\" for both Pool1 and Pool2. Only with Azure CNI do pods receive their IP addresses directly from the VNet subnet. Each node pool can have its own dedicated subnet, which isolates sensitive workloads and leaves room for additional node pools.\nCNI Overlay is incorrect: Pod IPs are drawn from a private overlay range, not from the subnet.\nkubenet is incorrect: Pods use a separate pod address range with NAT, which increases management overhead.\nDelegated subnet is incorrect: Delegated subnets are intended for services such as ACI or App Service; they are not the appropriate subnet type for AKS node pools.",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent"
+        ],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/433366-exam-sc-500-topic-1-question-176-discussion/",
+    "question_type": "drag_drop",
+    "raw_html": "\r\n                  DRAG DROP<br>\n<br/>\r\nYou need to deploy an Azure Kubernetes Service (AKS) cluster that will contain an initial node pool named Pool1 for general workloads and an additional node pool named Pool2 for sensitive workloads. Each node pool must be assigned to a subnet, and pod IP addresses will be allocated directly from the subnet. The solution must support future node pools and minimize administrative effort.<br/>\n<br/>\r\nWhich type of subnet should you assign for each node pool? To answer, drag the appropriate subnet types to the correct node pools. Each subnet type may be used once, more than once, or not at all. You may need to drag the split bar between panes or scroll to view content.<br/>\n<br/>\r\nNOTE: Each correct selection is worth one point.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/sc-500/image241.png\"/><br/>\n</br>",
+    "exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/sc-500/433366_0.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/sc-500/image241.png",
+        "local_path": "assets/exhibits/sc-500/433366_0.png",
+        "downloaded": true
+      }
+    ],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": "drag-drop UI is rendered as a single image (see exhibit)",
+    "_backfill_source": {
+      "comment_id": "1811626",
+      "score": 124.0,
+      "pattern": "loose:label_pair",
+      "upvotes": 1
+    },
+    "skill_area": 3,
+    "skill_area_label": "Secure compute"
+  },
+  {
+    "discussion_id": "433502",
+    "exam": "sc-500",
+    "topic": 1,
+    "question_number": 179,
+    "question_id": "433502",
+    "question_text": "HOTSPOT\nYou have an Azure key vault named sk2311 configured as shown in the following exhibit.\nSk2311 contains the items shown in the following table.\nIn Sk2311, the following events occur in sequence:\n•\tItem1 is deleted.\n•\tItem2 and Policy1 are deleted.\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.\nNOTE: Each correct selection is worth one point.",
+    "choices": [],
+    "correct_answers": [],
+    "voted_answers_tally": [],
+    "most_voted_answer": "Solution: No / No / Yes\nNo: Soft delete protects keys, secrets, and certificates, but not access policies. Policy1 must be recreated.\nNo: Item1 has been soft-deleted. Its name remains reserved until it is either restored or permanently deleted. Therefore, a new key with this name cannot be created.\nYes: Item2 can be restored within the 90-day period. The fact that purge protection is disabled simply means that it could also be permanently deleted before that period ends.",
+    "comments": [
+      {
+        "comment_id": "1811628",
+        "author": "rkrau",
+        "date_title": "November 25, 2026 10:32 am",
+        "text": "Solution: No / No / Yes\nNo: Soft delete protects keys, secrets, and certificates, but not access policies. Policy1 must be recreated.\nNo: Item1 has been soft-deleted. Its name remains reserved until it is either restored or permanently deleted. Therefore, a new key with this name cannot be created.\nYes: Item2 can be restored within the 90-day period. The fact that purge protection is disabled simply means that it could also be permanently deleted before that period ends.",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent"
+        ],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/433502-exam-sc-500-topic-1-question-179-discussion/",
+    "question_type": "hotspot",
+    "raw_html": "\r\n                  HOTSPOT<br>\n<br/>\r\nYou have an Azure key vault named sk2311 configured as shown in the following exhibit.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/sc-500/image248.png\"/><br/>\n<br/>\r\nSk2311 contains the items shown in the following table.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/sc-500/image249.png\"/><br/>\n<br/>\r\nIn Sk2311, the following events occur in sequence:<br/>\n<br/>\r\n•\tItem1 is deleted.<br/>\r\n•\tItem2 and Policy1 are deleted.<br/>\n<br/>\r\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.<br/>\n<br/>\r\nNOTE: Each correct selection is worth one point.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/sc-500/image250.png\"/><br/>\n</br>",
+    "exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/sc-500/433502_0.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/sc-500/image248.png",
+        "local_path": "assets/exhibits/sc-500/433502_0.png",
+        "downloaded": true
+      },
+      {
+        "kind": "image",
+        "src": "assets/exhibits/sc-500/433502_1.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/sc-500/image249.png",
+        "local_path": "assets/exhibits/sc-500/433502_1.png",
+        "downloaded": true
+      },
+      {
+        "kind": "image",
+        "src": "assets/exhibits/sc-500/433502_2.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/sc-500/image250.png",
+        "local_path": "assets/exhibits/sc-500/433502_2.png",
+        "downloaded": true
+      }
+    ],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "_backfill_source": {
+      "comment_id": "1811628",
+      "score": 124.0,
+      "pattern": "loose:label_pair",
+      "upvotes": 1
+    },
+    "skill_area": 1,
+    "skill_area_label": "Manage identity, access, and governance"
+  },
+  {
     "discussion_id": "435201",
     "exam": "sc-500",
     "topic": 1,
@@ -11322,6 +11794,57 @@
     "skill_area_label": "Manage and monitor security posture"
   },
   {
+    "discussion_id": "433410",
+    "exam": "sc-500",
+    "topic": 1,
+    "question_number": 183,
+    "question_id": "433410",
+    "question_text": "HOTSPOT\nYou have an Azure subscription.\nYou plan to deploy a virtual machine named VM1.\nYou need to use confidential disk encryption on VM1.\nWhich virtual machine series should you use for VM1, and which type of disks can by encrypted by using confidential disk encryption? To answer, select the appropriate options in the answer area?",
+    "choices": [],
+    "correct_answers": [],
+    "voted_answers_tally": [],
+    "most_voted_answer": "VM series: ECasv5. Confidential Disk Encryption is available only on Confidential VMs, and the ECasv5 series falls into this category. The Ddsv5, Lsv2, and NVadsA10v5 series are standard (non-confidential) series.\nDisks: The OS disk only. This encryption binds the OS disk's keys to the VM's virtual TPM. Data disks are not included.",
+    "comments": [
+      {
+        "comment_id": "1811633",
+        "author": "rkrau",
+        "date_title": "November 25, 2026 10:57 am",
+        "text": "VM series: ECasv5. Confidential Disk Encryption is available only on Confidential VMs, and the ECasv5 series falls into this category. The Ddsv5, Lsv2, and NVadsA10v5 series are standard (non-confidential) series.\nDisks: The OS disk only. This encryption binds the OS disk's keys to the VM's virtual TPM. Data disks are not included.",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent"
+        ],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/433410-exam-sc-500-topic-1-question-183-discussion/",
+    "question_type": "hotspot",
+    "raw_html": "\r\n                  HOTSPOT<br>\n<br/>\r\nYou have an Azure subscription.<br/>\n<br/>\r\nYou plan to deploy a virtual machine named VM1.<br/>\n<br/>\r\nYou need to use confidential disk encryption on VM1.<br/>\n<br/>\r\nWhich virtual machine series should you use for VM1, and which type of disks can by encrypted by using confidential disk encryption? To answer, select the appropriate options in the answer area?<br/>\n<br/>\n<img src=\"https://img.examtopics.com/sc-500/image258.png\"/><br/>\n</br>",
+    "exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/sc-500/433410_0.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/sc-500/image258.png",
+        "local_path": "assets/exhibits/sc-500/433410_0.png",
+        "downloaded": true
+      }
+    ],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "_backfill_source": {
+      "comment_id": "1811633",
+      "score": 120.0,
+      "pattern": "loose:label_pair",
+      "upvotes": 1
+    },
+    "skill_area": 2,
+    "skill_area_label": "Secure storage, databases, and networking"
+  },
+  {
     "discussion_id": "433379",
     "exam": "sc-500",
     "topic": 1,
@@ -11441,6 +11964,81 @@
     "drag_drop_error": null,
     "skill_area": 4,
     "skill_area_label": "Manage and monitor security posture"
+  },
+  {
+    "discussion_id": "433457",
+    "exam": "sc-500",
+    "topic": 1,
+    "question_number": 187,
+    "question_id": "433457",
+    "question_text": "HOTSPOT\nYou have an Azure subscription that contains a virtual network named VNet1. Vnet1 contains the subnets shown in the following table.\nThe subscription contains the virtual machines shown in the following table.\nVM3 contains a service that listens for connections on port 8080.\nFor VM1, you configure just-in-time (JIT) VM access as shown in the following exhibit.\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.\nNOTE: Each correct selection is worth one point.",
+    "choices": [],
+    "correct_answers": [],
+    "voted_answers_tally": [],
+    "most_voted_answer": "Solution: No / No / No. JIT applies only to inbound connections to VM1. The RDP port 3389 opens only after a request is made, and then only for the 10.10.0.0/24 (Subnet1) and 192.168.10.0/24 (Subnet3) ranges.\nNo: VM3 has no JIT rule. An RDP connection from VM1 to VM3 is governed by standard NSG rules and is not subject to a three-hour time limit.\nNo: VM2 is located in the 172.16.0.0/24 range, which is not among the permitted ranges. Consequently, it cannot access VM1, even after a request is made.\nNo: Although VM3 is within a permitted range, the port remains closed unless a request is made.",
+    "comments": [
+      {
+        "comment_id": "1811636",
+        "author": "rkrau",
+        "date_title": "November 25, 2026 12:14 pm",
+        "text": "Solution: No / No / No. JIT applies only to inbound connections to VM1. The RDP port 3389 opens only after a request is made, and then only for the 10.10.0.0/24 (Subnet1) and 192.168.10.0/24 (Subnet3) ranges.\nNo: VM3 has no JIT rule. An RDP connection from VM1 to VM3 is governed by standard NSG rules and is not subject to a three-hour time limit.\nNo: VM2 is located in the 172.16.0.0/24 range, which is not among the permitted ranges. Consequently, it cannot access VM1, even after a request is made.\nNo: Although VM3 is within a permitted range, the port remains closed unless a request is made.",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent"
+        ],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/433457-exam-sc-500-topic-1-question-187-discussion/",
+    "question_type": "hotspot",
+    "raw_html": "\r\n                  HOTSPOT<br>\n<br/>\r\nYou have an Azure subscription that contains a virtual network named VNet1. Vnet1 contains the subnets shown in the following table.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/sc-500/image262.png\"/><br/>\n<br/>\r\nThe subscription contains the virtual machines shown in the following table.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/sc-500/image263.png\"/><br/>\n<br/>\r\nVM3 contains a service that listens for connections on port 8080.<br/>\n<br/>\r\nFor VM1, you configure just-in-time (JIT) VM access as shown in the following exhibit.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/sc-500/image264.png\"/><br/>\n<br/>\r\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.<br/>\n<br/>\r\nNOTE: Each correct selection is worth one point.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/sc-500/image265.png\"/><br/>\n</br>",
+    "exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/sc-500/433457_0.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/sc-500/image262.png",
+        "local_path": "assets/exhibits/sc-500/433457_0.png",
+        "downloaded": true
+      },
+      {
+        "kind": "image",
+        "src": "assets/exhibits/sc-500/433457_1.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/sc-500/image263.png",
+        "local_path": "assets/exhibits/sc-500/433457_1.png",
+        "downloaded": true
+      },
+      {
+        "kind": "image",
+        "src": "assets/exhibits/sc-500/433457_2.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/sc-500/image264.png",
+        "local_path": "assets/exhibits/sc-500/433457_2.png",
+        "downloaded": true
+      },
+      {
+        "kind": "image",
+        "src": "assets/exhibits/sc-500/433457_3.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/sc-500/image265.png",
+        "local_path": "assets/exhibits/sc-500/433457_3.png",
+        "downloaded": true
+      }
+    ],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "_backfill_source": {
+      "comment_id": "1811636",
+      "score": 124.0,
+      "pattern": "loose:label_pair",
+      "upvotes": 1
+    },
+    "skill_area": 2,
+    "skill_area_label": "Secure storage, databases, and networking"
   },
   {
     "discussion_id": "433388",
@@ -11871,6 +12469,165 @@
     "drag_drop_error": null,
     "skill_area": 4,
     "skill_area_label": "Manage and monitor security posture"
+  },
+  {
+    "discussion_id": "433387",
+    "exam": "sc-500",
+    "topic": 1,
+    "question_number": 204,
+    "question_id": "433387",
+    "question_text": "You have an Azure subscription named Sub1 that contains a resource group named RG1. RG1 contains an Azure logic app named App1.\nYou need to ensure that a user named User1 can add App1 as a playbook in Microsoft Sentinel. The solution must follow the principle of least privilege.\nWhich role should you assign to User1?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "Logic App Operator for RG1",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "B",
+        "text": "Microsoft Sentinel Contributor for Sub1",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "C",
+        "text": "Logic App Operator for Sub1",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "D",
+        "text": "Microsoft Sentinel Contributor for RG1",
+        "correct": false,
+        "text_html": ""
+      },
+      {
+        "letter": "E",
+        "text": "Logic App Contributor for RG1",
+        "correct": true,
+        "text_html": ""
+      }
+    ],
+    "correct_answers": [
+      "E"
+    ],
+    "voted_answers_tally": [
+      {
+        "voted_answers": "E",
+        "vote_count": 2,
+        "is_most_voted": true
+      }
+    ],
+    "most_voted_answer": "E",
+    "comments": [
+      {
+        "comment_id": "1812933",
+        "author": "ACSC",
+        "date_title": "December 04, 2026 05:35 am",
+        "text": "According to https://learn.microsoft.com/en-us/azure/sentinel/roles#built-in-azure-roles-for-microsoft-sentinel only Logic App contributor can create or edit a playbook in Microsoft Sentinel.",
+        "upvotes": 2,
+        "badges": [
+          "Most Recent",
+          "Selected Answer: E"
+        ],
+        "selected_answer": "E",
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "1811829",
+        "author": "rkrau",
+        "date_title": "November 26, 2026 09:27 am",
+        "text": "Solution: E, Logic App Contributor for RG1. A playbook is a Logic App. According to the Microsoft Learn roles page, the Logic App Contributor role is required to create and edit playbooks. RG1 is the smallest appropriate scope, as App1 is located there.\nA and C are incorrect: The Logic App Operator role only allows for reading, starting, or enabling/disabling Logic Apps; it does not permit editing.\nB and D are incorrect: According to the roles table, the Microsoft Sentinel Contributor role has no permissions for playbooks. Furthermore, Sub1 would be an excessively broad scope.",
+        "upvotes": 1,
+        "badges": [
+          "Selected Answer: E"
+        ],
+        "selected_answer": "E",
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/433387-exam-sc-500-topic-1-question-204-discussion/",
+    "question_type": "single",
+    "raw_html": "\r\n                  You have an Azure subscription named Sub1 that contains a resource group named RG1. RG1 contains an Azure logic app named App1.<br>\n<br/>\nYou need to ensure that a user named User1 can add App1 as a playbook in Microsoft Sentinel. The solution must follow the principle of least privilege.<br/>\n<br/>\nWhich role should you assign to User1?",
+    "exhibits": [],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "skill_area": 4,
+    "skill_area_label": "Manage and monitor security posture"
+  },
+  {
+    "discussion_id": "433358",
+    "exam": "sc-500",
+    "topic": 1,
+    "question_number": 205,
+    "question_id": "433358",
+    "question_text": "HOTSPOT\nYou have a management group named MG1 that contains an Azure subscription named Sub1. Sub1 contains the resources shown in the following table.\nYou need to protect the resources in Sub1 by using Microsoft Defender for Servers Plan1 and Microsoft Defender for Key Vault.\nFrom the Azure portal, on which resources can you enable Defender for Servers Plan 1, and on which resources can you enable Defender for Key Vault? To answer, select the appropriate options in the answer area.\nNOTE: Each correct selection is worth one point.",
+    "choices": [],
+    "correct_answers": [],
+    "voted_answers_tally": [],
+    "most_voted_answer": "Solution: \"Sub1 only\" in both cases.\nDefender for Servers Plan 1: Sub1 only. In the Azure portal, Defender plans are enabled on a per-subscription basis. According to Microsoft Learn, while Plan 1 can be enabled for individual VMs, this is only possible via the REST API, a script, or Azure Policy—not through the portal. At the workspace level, only Plan 2 is available.\nDefender for Key Vault: Sub1 only. This plan is enabled for the entire subscription, protecting all Key Vaults contained within it. It is not possible to select individual vaults, resource groups, or management groups via the portal.",
+    "comments": [
+      {
+        "comment_id": "1813813",
+        "author": "ACSC",
+        "date_title": "December 08, 2026 06:45 pm",
+        "text": "The answer is correct. Sub1 and VM1 only / Sub1 only. https://learn.microsoft.com/en-us/azure/defender-for-cloud/plan-defender-for-servers-select-plan#decide-on-deployment-scope\nhttps://learn.microsoft.com/en-us/azure/defender-for-cloud/tutorial-enable-key-vault-plan",
+        "upvotes": 1,
+        "badges": [
+          "Most Recent"
+        ],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      },
+      {
+        "comment_id": "1811832",
+        "author": "rkrau",
+        "date_title": "November 26, 2026 09:35 am",
+        "text": "Solution: \"Sub1 only\" in both cases.\nDefender for Servers Plan 1: Sub1 only. In the Azure portal, Defender plans are enabled on a per-subscription basis. According to Microsoft Learn, while Plan 1 can be enabled for individual VMs, this is only possible via the REST API, a script, or Azure Policy—not through the portal. At the workspace level, only Plan 2 is available.\nDefender for Key Vault: Sub1 only. This plan is enabled for the entire subscription, protecting all Key Vaults contained within it. It is not possible to select individual vaults, resource groups, or management groups via the portal.",
+        "upvotes": 2,
+        "badges": [],
+        "selected_answer": null,
+        "is_reply": false,
+        "parent_id": null
+      }
+    ],
+    "url": "https://www.examtopics.com/discussions/microsoft/view/433358-exam-sc-500-topic-1-question-205-discussion/",
+    "question_type": "hotspot",
+    "raw_html": "\r\n                  HOTSPOT<br>\n<br/>\r\nYou have a management group named MG1 that contains an Azure subscription named Sub1. Sub1 contains the resources shown in the following table.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/sc-500/image285.png\"/><br/>\n<br/>\r\nYou need to protect the resources in Sub1 by using Microsoft Defender for Servers Plan1 and Microsoft Defender for Key Vault.<br/>\n<br/>\r\nFrom the Azure portal, on which resources can you enable Defender for Servers Plan 1, and on which resources can you enable Defender for Key Vault? To answer, select the appropriate options in the answer area.<br/>\n<br/>\r\nNOTE: Each correct selection is worth one point.<br/>\n<br/>\n<img src=\"https://img.examtopics.com/sc-500/image286.png\"/><br/>\n</br>",
+    "exhibits": [
+      {
+        "kind": "image",
+        "src": "assets/exhibits/sc-500/433358_0.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/sc-500/image285.png",
+        "local_path": "assets/exhibits/sc-500/433358_0.png",
+        "downloaded": true
+      },
+      {
+        "kind": "image",
+        "src": "assets/exhibits/sc-500/433358_1.png",
+        "alt": "",
+        "original_url": "https://img.examtopics.com/sc-500/image286.png",
+        "local_path": "assets/exhibits/sc-500/433358_1.png",
+        "downloaded": true
+      }
+    ],
+    "drag_drop_items": [],
+    "drag_drop_targets": [],
+    "drag_drop_error": null,
+    "_backfill_source": {
+      "comment_id": "1811832",
+      "score": 126.0,
+      "pattern": "loose:label_pair",
+      "upvotes": 2
+    },
+    "skill_area": 1,
+    "skill_area_label": "Manage identity, access, and governance"
   },
   {
     "discussion_id": "433620",
